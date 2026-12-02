@@ -57,9 +57,17 @@ After completing this lab, you should be able to: Explain the functional divisio
     -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLScz-Kt_9ArkXOl8sG99549xqGK7W7vAqoY4lbbc3ph03zvFaw/viewform?usp=publish-editor) (DL: 23:59, Oct.7)
 
 - **LAB5 : From Initial Access to RRC Connection Setup**
-    -  Assignment Information: [Lab4](https://github.com/zongyi0311/WC-course-2026/tree/main/Lab5)
+    -  Assignment Information: [Lab5](https://github.com/zongyi0311/WC-course-2026/tree/main/Lab5)
     -  **Deadline : 12:00, Oct. 5**
     - Goal:
 In Lab 1, you observed UE registration with the 5GC and the establishment of data service. This lab moves the observation point earlier: before registering with the Core network, how does a UE find a gNB, obtain cell system information, perform Random Access, and finally establish an RRC connection.
     - - delivery: [侯偉信 Assignment Lab5](https://hackmd.io/@andrewbartholomeo/S1JlasmJQe).
+    -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLScz-Kt_9ArkXOl8sG99549xqGK7W7vAqoY4lbbc3ph03zvFaw/viewform?usp=publish-editor) (DL: 23:59, Oct.7)
+ 
+  - **LAB6 : NTN Initial Access and RRC Connection Setup**
+    -  Assignment Information: [Lab6](https://github.com/zongyi0311/WC-course-2026/tree/main/Lab6)
+    -  **Deadline : 12:00, Oct. 5**
+    - Goal:
+In this lab, you will use the OAI RFsimulator to create a transparent LEO satellite channel and observe how a UE performs synchronization, reads system information, completes Random Access, and establishes an RRC connection in an NTN environment with long propagation delay and Doppler shift.
+    - - delivery: [侯偉信 Assignment Lab6](https://hackmd.io/@andrewbartholomeo/rkQOwJakmx).
     -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLScz-Kt_9ArkXOl8sG99549xqGK7W7vAqoY4lbbc3ph03zvFaw/viewform?usp=publish-editor) (DL: 23:59, Oct.7)
