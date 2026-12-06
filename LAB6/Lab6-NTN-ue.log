@@ -1,0 +1,1432 @@
+CMDLINE: "./cmake_targets/ran_build/build/nr-uesoftmodem" "-O" "lab6-artifacts/ue-ntn-leo.conf" "--band" "254" "-C" "2488400000" "--CO" "-873500000" "-r" "25" "--numerology" "0" "--ssb" "60" "--rfsim" "--rfsimulator.[0].serveraddr" "127.0.0.1" "--rfsimulator.[0].prop_delay" "20" "--rfsimulator.[0].options" "chanmod" "--time-sync-I" "0.1" "--ntn-initial-time-drift" "-46" "--initial-fo" "57340" "--cont-fo-comp" "2" 
+[CONFIG] function config_libconfig_init returned 0
+[UTIL]   running in SA mode (no --phy-test, --do-ra, --nsa option present)
+[0m[UTIL]   threadCreate() for Tpool0_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool1_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool2_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool3_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool4_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool5_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool6_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool7_-1: creating thread with affinity ffffffff, priority 97
+[0m[OPT]    OPT disabled
+[0m[HW]     Version: Branch: develop Abrev. Hash: 31ffb21a82 Date: Fri Jul 17 12:12:19 2026 +0200
+[0m[NR_RRC] create TASK_RRC_NRUE 
+[0m[UTIL]   threadCreate() for TASK_RRC_NRUE: creating thread with affinity ffffffff, priority 50
+[0m[UTIL]   threadCreate() for TASK_NAS_NRUE: creating thread with affinity ffffffff, priority 50
+[0m[SIM]    UICC simulation: IMSI=001010000000001, IMEISV=6754567890123413, Ki=fec86ba6eb707ed08905757b1bb44b8f, OPc=C42449363BBAD02B66D16BC975D77CC1
+[0m[SIM]    overriding potential uicc0.dnn/nssai_sst/nssai_sd from uicc0.pdu_sessions
+[0m[SIM]    will request PDU session ID 1, type 1, DNN oai, NSSAI 1.ffffff
+[0m[NR_MAC] [UE0] Initializing MAC
+[0m[NR_MAC] Initializing dl and ul config_request. num_slots = 10
+[0m[RLC]    Activated srb0 for UE 0
+[0m[UTIL]   threadCreate() for time source iq samples: creating thread with affinity ffffffff, priority 2
+[0m[UTIL]   time manager configuration: [time source: iq_samples] [mode: standalone] [server IP: 127.0.0.1} [server port: 7374] (server IP/port not used)
+[0m[PHY]    Set UE nb_rx_antenna 1, nb_tx_antenna 1, threequarter_fs 0, ofdm_offset_divisor 8
+[0m[PHY]    SA init parameters. DL freq 2488400000 UL offset -873500000 SSB numerology 0 N_RB_DL 25
+[0m[PHY]    Init: N_RB_DL 25, first_carrier_offset 362, nb_prefix_samples 36,nb_prefix_samples0 40, ofdm_symbol_size 512
+[0m[93m[PHY]    samples_per_subframe 7680/per second 7680000, wCP 7168
+[0m[PHY]    Set UE_fo_compensation 0, UE_scan_carrier 0, UE_no_timing_correction 0 
+, chest-freq 0, chest-time 0
+[0m[UTIL]   threadCreate() for SYNC__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for UL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for UL__actor: creating thread with affinity ffffffff, priority 97
+[0m[PHY]    Initializing UE vars for gNB TXant 1, UE RXant 1
+[0m[PHY]    prs_config configuration NOT found..!! Skipped configuring UE for the PRS reception
+[0m[PHY]    HW: Configuring ru_id 0, sample_rate 7680000.000000, tx/rx num_channels 1/1, duplex_mode FDD
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_freq 1614900000 Hz, rx_freq 2488400000 Hz, tune_offset 0
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_gain 0, rx_gain 110
+[0m[UTIL]   threadCreate() for ru_start_thread: creating thread with affinity ffffffff, priority 97
+[0m[OCM]    Channel Model (inside of new_channel_desc_scm)=33
+
+[0m[OCM]    [CHANNEL] Getting new channel descriptor, nb_tx 1, nb_rx 1, nb_taps 1, channel_length 1
+[0mSAT_LEO_TRANS: satellite orbit height 600.000000 km
+[OCM]    Model rfsimu_channel_enB0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+[0m[OCM]    Channel Model (inside of new_channel_desc_scm)=33
+
+[0m[OCM]    [CHANNEL] Getting new channel descriptor, nb_tx 1, nb_rx 1, nb_taps 1, channel_length 1
+[0mSAT_LEO_TRANS: satellite orbit height 600.000000 km
+[OCM]    Model rfsimu_channel_ue0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+[0m[HW]     propagation delay 20.000000 ms, 153600 samples
+[0m[HW]     Running as client: will connect to a rfsimulator server side
+[0mInitializing random number generator, seed 16132946108236714317
+[HW]     [RAU] has loaded RFSIMULATOR device.
+[0m[HW]     Trying to connect to 127.0.0.1:4043
+[0m[HW]     Connection to 127.0.0.1:4043 established
+[0m[HW]     Random channel rfsimu_channel_enB0 in rfsimulator activated
+[0m[32m[HW]     RFsim: Number of antennas changed from 0 to 1
+[0m[PHY]    Intializing UE Threads for instance 0 ...
+[0m[UTIL]   threadCreate() for UEthread_0: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for L1_UE_stats_0: creating thread with affinity ffffffff, priority 1
+[0mTYPE <CTRL-C> TO TERMINATE
+[HW]     Satellite orbit: time -385.360820 s, Position = (0.000000, -2828715.761900, 6378828.697212), Velocity = (0.000000, 6909.115846, 3063.873608)
+[0m[HW]     Downlink delay 18.871161 ms, Doppler shift SAT->UE 57.341456 kHz
+[0m[93m[PHY]    SSB position provided
+[0m[93m[NR_PHY] Starting sync detection
+[0m[PHY]    [UE thread Synch] Running Initial Synch 
+[0m[NR_PHY] Starting cell search with center freq: 2488400000, bandwidth: 25. Scanning for 1 number of GSCN.
+[0m[NR_PHY] Scanning GSCN: 0, with SSB offset: 60, SSB Freq: 0.000000
+[0m[32m[PHY]    Initial sync: pbch decoded sucessfully, ssb index 0
+[0m[PHY]    pbch rx ok. rsrp:51 dB/RE, adjust_rxgain:-1 dB
+[0m[NR_PHY] Cell Detected with GSCN: 0, SSB SC offset: 60, SSB Ref: 0.000000, PSS Corr peak: 90 dB, PSS Corr Average: 63
+[0m[PHY]    [UE0] In synch, rx_offset 14124 samples
+[0m[PHY]    [UE 0] Measured Carrier Frequency offset 57340 Hz
+[0m[32m[PHY]    Initial sync successful, PCI: 0
+[0m[PHY]    Got synch: hw_slot_offset 4, carrier off 57340 Hz
+[0m[NR_RRC] [UE 0] BCCH update: phyCellID 0->0, arfcn_ssb 0->497770
+[0m[32m[PHY]    UE synchronized! decoded_frame_rx=448 UE->init_sync_frame=1 trashed_frames=2
+[0m[PHY]    Resynchronizing RX by 14124 samples
+[0m[HW]     received write reorder clear context
+[0m[PHY]    max_pos_acc = -35, shiftForNextFrame = 17
+[0m[32m[NR_RRC] SIB1 decoded
+[0m[NR_MAC] [UE 0] Initial cell selection: dl_frequency=2486150 kHz (from command-line, band=254, scs=0)
+[0m[NR_MAC] Computing frequency (nrarfcn 322530 => 1612650 KHz, NR band 254
+[0m[NR_MAC] Initial cell selection: uplink_frequency=1612650 kHz (from absoluteFrequencyPointA=322530, band=254, scs=0)
+[0m[PHY]    N_TA_offset changed from 0 to 100
+[0m[NR_RRC] [UE 0] 464:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB2
+[0m[HW]     Satellite orbit: time -384.360922 s, Position = (0.000000, -2821805.696459, 6381888.515278), Velocity = (0.000000, 6912.430034, 3056.389092)
+[0m[HW]     Downlink delay 18.825080 ms, Doppler shift SAT->UE 57.341402 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 0, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 18.825072ms, drift: -46.086200µs/s, variant: 0.000160µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.583068 m, pos_sat_0 = {0.000000, -2821804.700000, 6381888.500000}, pos_sat_90 = {0.000000, 6381903.382240, 2821771.041585}
+[0m[NR_MAC] Satellite velocity 7557.960337 m/s, angular velocity = 1.083128e-06 rad/ms, vel_sat_0 = {0.000000, 6912.420000, 3056.340000}, vel_sat_90 = {-0.000000, 3056.376456, -6912.403881}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 18.825072ms, drift: -46.086200µs/s, variant: 0.000160µs/s², timing_advance_ntn: 289121 samples, DL Doppler shift: 57.341315kHz, UL Doppler shift: 37.212006kHz
+[0m[MAC]    Initialization of 4-Step CBRA procedure
+[0m[NR_MAC] [UE 0] selected PRACH occasion: start_symbol 8 fdm 0 slot 4 format 161
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 481, Slot 4, Symbol 8, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 481.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 12, first_nonzero_root_idx 0, preambleIndex = 48
+[0mEntering ITTI signals handler
+TYPE <CTRL-C> TO TERMINATE
+[93m[MAC]    [UE 0] RAR reception failed
+[0m[NR_MAC] [UE 0] selected PRACH occasion: start_symbol 8 fdm 0 slot 4 format 161
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 495, Slot 4, Symbol 8, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 495.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 41
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 0041] Got RAPID RAR subPDU
+[0m[32m[NR_MAC] [UE 0][RAPROC][496.1] Found RAR with the intended RAPID 41
+[0m[93m[MAC]    received TA command 31
+[0m[32m[NR_MAC] [RAPROC][500.9] RA-Msg3 transmitted
+[0m[32m[NR_MAC] [UE 0][501.8][RAPROC] 4-Step RA procedure succeeded. CBRA: Contention Resolution is successful.
+[0m[NR_RRC] [UE0][RAPROC] Logical Channel DL-CCCH (SRB0), Received NR_RRCSetup
+[0m[RLC]    Added srb 1 to UE 0
+[0m[NR_RRC] State = NR_RRC_CONNECTED
+[0m[NAS]    Generate Initial NAS Message: Registration Request
+[0m[NAS]    [UE 0] Received NR_NAS_CONN_ESTABLISH_IND: asCause 0
+[0m[NR_RRC] [UE 0][RAPROC] Logical Channel UL-DCCH (SRB1), Generating RRCSetupComplete (bytes33)
+[0m[MAC]    [UE 0] Applying CellGroupConfig from gNodeB
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 1/0
+    UL harq: 3/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 6.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -383.360969 s, Position = (0.000000, -2814891.934914, 6384941.018111), Velocity = (0.000000, 6915.736298, 3048.900573)
+[0m[HW]     Downlink delay 18.778996 ms, Doppler shift SAT->UE 57.341279 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 3/0
+    UL harq: 18/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 6.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -382.361015 s, Position = (0.000000, -2807974.867711, 6387986.032570), Velocity = (0.000000, 6919.034452, 3041.408474)
+[0m[HW]     Downlink delay 18.732913 ms, Doppler shift SAT->UE 57.341089 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 0, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 18.707094ms, drift: -46.086000µs/s, variant: 0.000240µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.494527 m, pos_sat_0 = {0.000000, -2804097.400000, 6389688.500000}, pos_sat_90 = {0.000000, 6389682.728701, 2804110.551006}
+[0m[NR_MAC] Satellite velocity 7557.931814 m/s, angular velocity = 1.083124e-06 rad/ms, vel_sat_0 = {0.000000, 6920.820000, 3037.200000}, vel_sat_90 = {-0.000000, 3037.185756, -6920.826251}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 18.707094ms, drift: -46.086000µs/s, variant: 0.000240µs/s², timing_advance_ntn: 287309 samples, DL Doppler shift: 57.340456kHz, UL Doppler shift: 37.211448kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 4/0
+    UL harq: 31/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.6, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -381.361061 s, Position = (0.000000, -2801054.505662, 6391023.553885), Velocity = (0.000000, 6922.324490, 3033.912806)
+[0m[HW]     Downlink delay 18.686829 ms, Doppler shift SAT->UE 57.340830 kHz
+[0m[HW]     Satellite orbit: time -380.361107 s, Position = (0.000000, -2794130.859590, 6394053.577308), Velocity = (0.000000, 6925.606406, 3026.413581)
+[0m[HW]     Downlink delay 18.640746 ms, Doppler shift SAT->UE 57.340501 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 5/0
+    UL harq: 44/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.4, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -379.361153 s, Position = (0.000000, -2787203.933109, 6397076.101256), Velocity = (0.000000, 6928.880200, 3018.910802)
+[0m[HW]     Downlink delay 18.594663 ms, Doppler shift SAT->UE 57.340102 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 0, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 18.589116ms, drift: -46.085200µs/s, variant: 0.000320µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.462889 m, pos_sat_0 = {0.000000, -2786369.300000, 6397439.100000}, pos_sat_90 = {0.000000, 6397433.535395, 2786382.076168}
+[0m[NR_MAC] Satellite velocity 7557.937140 m/s, angular velocity = 1.083125e-06 rad/ms, vel_sat_0 = {0.000000, 6929.220000, 3018.000000}, vel_sat_90 = {-0.000000, 3017.986162, -6929.226027}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 18.589116ms, drift: -46.085200µs/s, variant: 0.000320µs/s², timing_advance_ntn: 285496 samples, DL Doppler shift: 57.339586kHz, UL Doppler shift: 37.210884kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 7/0
+    UL harq: 57/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.3, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -378.361199 s, Position = (0.000000, -2780273.740658, 6400091.119430), Velocity = (0.000000, 6932.145864, 3011.404487)
+[0m[HW]     Downlink delay 18.548581 ms, Doppler shift SAT->UE 57.339632 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 8/0
+    UL harq: 69/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.3, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -377.361245 s, Position = (0.000000, -2773340.283148, 6403098.631434), Velocity = (0.000000, 6935.403397, 3003.894634)
+[0m[HW]     Downlink delay 18.502499 ms, Doppler shift SAT->UE 57.339092 kHz
+[0m[NR_MAC] [176.1] Received TA_COMMAND 32 TAGID 0 CC_id 0 
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 1, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 18.471142ms, drift: -46.084200µs/s, variant: 0.000380µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.482078 m, pos_sat_0 = {0.000000, -2768620.400000, 6405140.300000}, pos_sat_90 = {0.000000, 6405146.584898, 2768605.859985}
+[0m[NR_MAC] Satellite velocity 7557.921695 m/s, angular velocity = 1.083123e-06 rad/ms, vel_sat_0 = {0.000000, 6937.560000, 2998.740000}, vel_sat_90 = {-0.000000, 2998.755749, -6937.553193}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 18.471142ms, drift: -46.084200µs/s, variant: 0.000380µs/s², timing_advance_ntn: 283684 samples, DL Doppler shift: 57.338204kHz, UL Doppler shift: 37.209987kHz
+[0m[HW]     Satellite orbit: time -376.361292 s, Position = (0.000000, -2766403.576838, 6406098.630216), Velocity = (0.000000, 6938.652793, 2996.381263)
+[0m[HW]     Downlink delay 18.456417 ms, Doppler shift SAT->UE 57.338480 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 9/0
+    UL harq: 82/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.2, nb symbols 13.0)
+[0m[NR_MAC] [276.1] Received TA_COMMAND 30 TAGID 0 CC_id 0 
+[0m[HW]     Satellite orbit: time -375.361337 s, Position = (0.000000, -2759463.620833, 6409091.116165), Velocity = (0.000000, 6941.894051, 2988.864372)
+[0m[HW]     Downlink delay 18.410336 ms, Doppler shift SAT->UE 57.337796 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 11/0
+    UL harq: 95/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.2, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -374.361384 s, Position = (0.000000, -2752520.430502, 6412076.082648), Velocity = (0.000000, 6945.127165, 2981.343978)
+[0m[HW]     Downlink delay 18.364255 ms, Doppler shift SAT->UE 57.337039 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 1, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 18.353168ms, drift: -46.082600µs/s, variant: 0.000460µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.034760 m, pos_sat_0 = {0.000000, -2750849.400000, 6412792.100000}, pos_sat_90 = {0.000000, 6412809.784252, 2750808.174028}
+[0m[NR_MAC] Satellite velocity 7557.964533 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 6945.900000, 2979.480000}, vel_sat_90 = {-0.000000, 2979.524653, -6945.880846}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 18.353168ms, drift: -46.082600µs/s, variant: 0.000460µs/s², timing_advance_ntn: 281873 samples, DL Doppler shift: 57.336794kHz, UL Doppler shift: 37.209072kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 12/0
+    UL harq: 108/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.2, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -373.361429 s, Position = (0.000000, -2745574.007662, 6415053.528884), Velocity = (0.000000, 6948.352134, 2973.820082)
+[0m[HW]     Downlink delay 18.318175 ms, Doppler shift SAT->UE 57.336209 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 13/0
+    UL harq: 121/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.2, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -372.361476 s, Position = (0.000000, -2738624.368601, 6418023.447893), Velocity = (0.000000, 6951.568949, 2966.292703)
+[0m[HW]     Downlink delay 18.272096 ms, Doppler shift SAT->UE 57.335306 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 1, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 18.235198ms, drift: -46.080800µs/s, variant: 0.000540µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.323409 m, pos_sat_0 = {0.000000, -2733056.300000, 6420395.800000}, pos_sat_90 = {0.000000, 6420407.067322, 2733029.831068}
+[0m[NR_MAC] Satellite velocity 7557.955241 m/s, angular velocity = 1.083128e-06 rad/ms, vel_sat_0 = {0.000000, 6954.120000, 2960.220000}, vel_sat_90 = {-0.000000, 2960.248669, -6954.107796}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 18.235198ms, drift: -46.080800µs/s, variant: 0.000540µs/s², timing_advance_ntn: 280061 samples, DL Doppler shift: 57.334336kHz, UL Doppler shift: 37.207477kHz
+[0m[HW]     Satellite orbit: time -371.361522 s, Position = (0.000000, -2731671.513328, 6420985.839672), Velocity = (0.000000, 6954.777611, 2958.761841)
+[0m[HW]     Downlink delay 18.226017 ms, Doppler shift SAT->UE 57.334327 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 14/0
+    UL harq: 133/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -370.361568 s, Position = (0.000000, -2724715.455430, 6423940.698430), Velocity = (0.000000, 6957.978115, 2951.227509)
+[0m[HW]     Downlink delay 18.179940 ms, Doppler shift SAT->UE 57.333274 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 16/0
+    UL harq: 146/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -369.361614 s, Position = (0.000000, -2717756.202164, 6426888.021088), Velocity = (0.000000, 6961.170455, 2943.689717)
+[0m[HW]     Downlink delay 18.133863 ms, Doppler shift SAT->UE 57.332146 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 1, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 18.117236ms, drift: -46.078600µs/s, variant: 0.000620µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.976469 m, pos_sat_0 = {0.000000, -2715243.700000, 6427948.800000}, pos_sat_90 = {0.000000, 6427946.050948, 2715250.207977}
+[0m[NR_MAC] Satellite velocity 7557.948698 m/s, angular velocity = 1.083127e-06 rad/ms, vel_sat_0 = {0.000000, 6962.280000, 2940.960000}, vel_sat_90 = {-0.000000, 2940.952951, -6962.282978}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 18.117236ms, drift: -46.078600µs/s, variant: 0.000620µs/s², timing_advance_ntn: 278249 samples, DL Doppler shift: 57.331342kHz, UL Doppler shift: 37.205534kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 17/0
+    UL harq: 159/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -368.361660 s, Position = (0.000000, -2710793.758974, 6429827.805339), Velocity = (0.000000, 6964.354631, 2936.148469)
+[0m[HW]     Downlink delay 18.087787 ms, Doppler shift SAT->UE 57.330941 kHz
+[0m[NR_MAC] [52.1] Received TA_COMMAND 32 TAGID 0 CC_id 0 
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 18/0
+    UL harq: 172/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -367.361706 s, Position = (0.000000, -2703828.138560, 6432760.045823), Velocity = (0.000000, 6967.530635, 2928.603780)
+[0m[HW]     Downlink delay 18.041712 ms, Doppler shift SAT->UE 57.329659 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 2, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 17.999278ms, drift: -46.076000µs/s, variant: 0.000700µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.873987 m, pos_sat_0 = {0.000000, -2697410.300000, 6435453.700000}, pos_sat_90 = {0.000000, 6435456.651332, 2697403.258732}
+[0m[NR_MAC] Satellite velocity 7557.976851 m/s, angular velocity = 1.083131e-06 rad/ms, vel_sat_0 = {0.000000, 6970.440000, 2921.640000}, vel_sat_90 = {-0.000000, 2921.647627, -6970.436803}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 17.999278ms, drift: -46.076000µs/s, variant: 0.000700µs/s², timing_advance_ntn: 276437 samples, DL Doppler shift: 57.328283kHz, UL Doppler shift: 37.203549kHz
+[0m[HW]     Satellite orbit: time -366.361752 s, Position = (0.000000, -2696859.342745, 6435684.741770), Velocity = (0.000000, 6970.698468, 2921.055652)
+[0m[HW]     Downlink delay 17.995638 ms, Doppler shift SAT->UE 57.328300 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 20/0
+    UL harq: 185/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -365.361798 s, Position = (0.000000, -2689887.386054, 6438601.887083), Velocity = (0.000000, 6973.858123, 2913.504100)
+[0m[HW]     Downlink delay 17.949566 ms, Doppler shift SAT->UE 57.326863 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 21/0
+    UL harq: 197/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -364.360844 s, Position = (0.000000, -2682905.296025, 6441514.385807), Velocity = (0.000000, 6977.012744, 2905.941572)
+[0m[HW]     Downlink delay 17.903448 ms, Doppler shift SAT->UE 57.325346 kHz
+[0m[NR_MAC] [452.1] Received TA_COMMAND 30 TAGID 0 CC_id 0 
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 2, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 17.881329ms, drift: -46.072800µs/s, variant: 0.000800µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.120372 m, pos_sat_0 = {0.000000, -2679554.800000, 6442907.900000}, pos_sat_90 = {0.000000, 6442919.367328, 2679527.226992}
+[0m[NR_MAC] Satellite velocity 7557.929360 m/s, angular velocity = 1.083124e-06 rad/ms, vel_sat_0 = {0.000000, 6978.480000, 2902.260000}, vel_sat_90 = {-0.000000, 2902.289865, -6978.467579}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 17.881329ms, drift: -46.072800µs/s, variant: 0.000800µs/s², timing_advance_ntn: 274626 samples, DL Doppler shift: 57.324182kHz, UL Doppler shift: 37.200888kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 22/0
+    UL harq: 210/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -363.360890 s, Position = (0.000000, -2675927.030810, 6444416.415455), Velocity = (0.000000, 6980.156027, 2898.383187)
+[0m[HW]     Downlink delay 17.857378 ms, Doppler shift SAT->UE 57.323751 kHz
+[0m[HW]     Satellite orbit: time -362.360936 s, Position = (0.000000, -2668945.628368, 6447310.884611), Velocity = (0.000000, 6983.291120, 2890.821404)
+[0m[HW]     Downlink delay 17.811309 ms, Doppler shift SAT->UE 57.322077 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 23/0
+    UL harq: 223/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[NR_MAC] [652.1] Received TA_COMMAND 32 TAGID 0 CC_id 0 
+[0m[HW]     Satellite orbit: time -361.360983 s, Position = (0.000000, -2661961.096892, 6450197.789885), Velocity = (0.000000, 6986.418020, 2883.256232)
+[0m[HW]     Downlink delay 17.765241 ms, Doppler shift SAT->UE 57.320321 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 2, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 17.763387ms, drift: -46.069400µs/s, variant: 0.000880µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.916258 m, pos_sat_0 = {0.000000, -2661679.800000, 6450312.700000}, pos_sat_90 = {0.000000, 6450313.439926, 2661678.006862}
+[0m[NR_MAC] Satellite velocity 7557.963003 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 6986.520000, 2882.940000}, vel_sat_90 = {-0.000000, 2882.941942, -6986.519199}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 17.763387ms, drift: -46.069400µs/s, variant: 0.000880µs/s², timing_advance_ntn: 272814 samples, DL Doppler shift: 57.319986kHz, UL Doppler shift: 37.198165kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 25/0
+    UL harq: 236/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -360.361029 s, Position = (0.000000, -2654973.440028, 6453077.129769), Velocity = (0.000000, 6989.536727, 2875.687675)
+[0m[HW]     Downlink delay 17.719175 ms, Doppler shift SAT->UE 57.318485 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 26/0
+    UL harq: 249/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -359.361075 s, Position = (0.000000, -2647982.669610, 6455948.899383), Velocity = (0.000000, 6992.647233, 2868.115745)
+[0m[HW]     Downlink delay 17.673111 ms, Doppler shift SAT->UE 57.316566 kHz
+[0m[NR_MAC] [952.1] Received TA_COMMAND 30 TAGID 0 CC_id 0 
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 2, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 17.645458ms, drift: -46.065400µs/s, variant: 0.000960µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.761691 m, pos_sat_0 = {0.000000, -2643784.000000, 6457668.100000}, pos_sat_90 = {0.000000, 6457669.459697, 2643780.678821}
+[0m[NR_MAC] Satellite velocity 7557.976325 m/s, angular velocity = 1.083131e-06 rad/ms, vel_sat_0 = {0.000000, 6994.500000, 2863.560000}, vel_sat_90 = {-0.000000, 2863.563597, -6994.498527}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 17.645458ms, drift: -46.065400µs/s, variant: 0.000960µs/s², timing_advance_ntn: 271003 samples, DL Doppler shift: 57.315212kHz, UL Doppler shift: 37.195067kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 27/0
+    UL harq: 261/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -358.361121 s, Position = (0.000000, -2640988.792019, 6458813.096106), Velocity = (0.000000, 6995.749537, 2860.540450)
+[0m[HW]     Downlink delay 17.627048 ms, Doppler shift SAT->UE 57.314565 kHz
+[0m[HW]     Satellite orbit: time -357.361167 s, Position = (0.000000, -2633991.819103, 6461669.715089), Velocity = (0.000000, 6998.843634, 2852.961802)
+[0m[HW]     Downlink delay 17.580986 ms, Doppler shift SAT->UE 57.312481 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 28/0
+    UL harq: 274/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -356.361213 s, Position = (0.000000, -2626991.751780, 6464518.755954), Velocity = (0.000000, 7001.929522, 2845.379803)
+[0m[HW]     Downlink delay 17.534927 ms, Doppler shift SAT->UE 57.310313 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 3, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 17.527537ms, drift: -46.061200µs/s, variant: 0.001060µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.660489 m, pos_sat_0 = {0.000000, -2625867.400000, 6464974.100000}, pos_sat_90 = {0.000000, 6464987.257541, 2625835.005458}
+[0m[NR_MAC] Satellite velocity 7557.969597 m/s, angular velocity = 1.083130e-06 rad/ms, vel_sat_0 = {0.000000, 7002.420000, 2844.120000}, vel_sat_90 = {-0.000000, 2844.155087, -7002.405749}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 17.527537ms, drift: -46.061200µs/s, variant: 0.001060µs/s², timing_advance_ntn: 269191 samples, DL Doppler shift: 57.309849kHz, UL Doppler shift: 37.191586kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 30/0
+    UL harq: 287/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -355.361259 s, Position = (0.000000, -2619988.606465, 6467360.212018), Velocity = (0.000000, 7005.007195, 2837.794469)
+[0m[HW]     Downlink delay 17.488869 ms, Doppler shift SAT->UE 57.308060 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 31/0
+    UL harq: 300/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -354.361305 s, Position = (0.000000, -2612982.386815, 6470194.081803), Velocity = (0.000000, 7008.076651, 2830.205806)
+[0m[HW]     Downlink delay 17.442813 ms, Doppler shift SAT->UE 57.305722 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 3, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 17.409628ms, drift: -46.056400µs/s, variant: 0.001160µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.103566 m, pos_sat_0 = {0.000000, -2607931.300000, 6472230.700000}, pos_sat_90 = {0.000000, 6472247.909463, 2607888.590028}
+[0m[NR_MAC] Satellite velocity 7557.965519 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 7010.280000, 2824.680000}, vel_sat_90 = {-0.000000, 2824.726260, -7010.261360}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 17.409628ms, drift: -46.056400µs/s, variant: 0.001160µs/s², timing_advance_ntn: 267380 samples, DL Doppler shift: 57.303872kHz, UL Doppler shift: 37.187708kHz
+[0m[HW]     Satellite orbit: time -353.361351 s, Position = (0.000000, -2605973.101046, 6473020.361981), Velocity = (0.000000, 7011.137887, 2822.613822)
+[0m[HW]     Downlink delay 17.396759 ms, Doppler shift SAT->UE 57.303298 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 32/0
+    UL harq: 313/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[NR_MAC] [528.1] Received TA_COMMAND 32 TAGID 0 CC_id 0 
+[0m[HW]     Satellite orbit: time -352.361397 s, Position = (0.000000, -2598960.758295, 6475839.048868), Velocity = (0.000000, 7014.190898, 2815.018526)
+[0m[HW]     Downlink delay 17.350706 ms, Doppler shift SAT->UE 57.300787 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 34/0
+    UL harq: 325/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -351.361443 s, Position = (0.000000, -2591945.367701, 6478650.138791), Velocity = (0.000000, 7017.235680, 2807.419930)
+[0m[HW]     Downlink delay 17.304656 ms, Doppler shift SAT->UE 57.298188 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 3, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 17.291732ms, drift: -46.051000µs/s, variant: 0.001240µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.880036 m, pos_sat_0 = {0.000000, -2589975.700000, 6479436.600000}, pos_sat_90 = {0.000000, 6479450.445512, 2589941.061910}
+[0m[NR_MAC] Satellite velocity 7557.963902 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 7018.080000, 2805.240000}, vel_sat_90 = {-0.000000, 2805.277518, -7018.065004}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 17.291732ms, drift: -46.051000µs/s, variant: 0.001240µs/s², timing_advance_ntn: 265569 samples, DL Doppler shift: 57.297276kHz, UL Doppler shift: 37.183428kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 35/0
+    UL harq: 338/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -350.361489 s, Position = (0.000000, -2584926.936580, 6481453.628820), Velocity = (0.000000, 7020.272231, 2799.818040)
+[0m[HW]     Downlink delay 17.258608 ms, Doppler shift SAT->UE 57.295501 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 36/0
+    UL harq: 351/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -349.361535 s, Position = (0.000000, -2577905.472250, 6484249.516031), Velocity = (0.000000, 7023.300547, 2792.212864)
+[0m[HW]     Downlink delay 17.212563 ms, Doppler shift SAT->UE 57.292725 kHz
+[0m[NR_MAC] [928.1] Received TA_COMMAND 30 TAGID 0 CC_id 0 
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 3, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 17.173847ms, drift: -46.045400µs/s, variant: 0.001340µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.712662 m, pos_sat_0 = {0.000000, -2571999.300000, 6486593.100000}, pos_sat_90 = {0.000000, 6486595.687857, 2571992.773403}
+[0m[NR_MAC] Satellite velocity 7557.964561 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 7025.820000, 2785.800000}, vel_sat_90 = {-0.000000, 2785.807069, -7025.817197}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 17.173847ms, drift: -46.045400µs/s, variant: 0.001340µs/s², timing_advance_ntn: 263759 samples, DL Doppler shift: 57.290043kHz, UL Doppler shift: 37.178734kHz
+[0m[HW]     Satellite orbit: time -348.361581 s, Position = (0.000000, -2570880.985693, 6487037.796052), Velocity = (0.000000, 7026.320624, 2784.604416)
+[0m[HW]     Downlink delay 17.166519 ms, Doppler shift SAT->UE 57.289859 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 37/0
+    UL harq: 364/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -347.361627 s, Position = (0.000000, -2563853.481489, 6489818.467065), Velocity = (0.000000, 7029.332458, 2776.992698)
+[0m[HW]     Downlink delay 17.120478 ms, Doppler shift SAT->UE 57.286902 kHz
+[0m[NR_MAC] [104.1] Received TA_COMMAND 32 TAGID 0 CC_id 0 
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 39/0
+    UL harq: 377/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.1, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -346.361673 s, Position = (0.000000, -2556822.968795, 6492591.525442), Velocity = (0.000000, 7032.336048, 2769.377722)
+[0m[HW]     Downlink delay 17.074439 ms, Doppler shift SAT->UE 57.283855 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 4, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 17.055983ms, drift: -46.039200µs/s, variant: 0.001440µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.086021 m, pos_sat_0 = {0.000000, -2554003.400000, 6493700.200000}, pos_sat_90 = {0.000000, 6493703.108105, 2553996.005964}
+[0m[NR_MAC] Satellite velocity 7557.945352 m/s, angular velocity = 1.083126e-06 rad/ms, vel_sat_0 = {0.000000, 7033.500000, 2766.300000}, vel_sat_90 = {-0.000000, 2766.308009, -7033.496850}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 17.055983ms, drift: -46.039200µs/s, variant: 0.001440µs/s², timing_advance_ntn: 261948 samples, DL Doppler shift: 57.282173kHz, UL Doppler shift: 37.173626kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 40/0
+    UL harq: 389/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -345.361719 s, Position = (0.000000, -2549789.458606, 6495356.966848), Velocity = (0.000000, 7035.331387, 2761.759500)
+[0m[HW]     Downlink delay 17.028403 ms, Doppler shift SAT->UE 57.280714 kHz
+[0m[HW]     Satellite orbit: time -344.361765 s, Position = (0.000000, -2542752.956425, 6498114.789121), Velocity = (0.000000, 7038.318473, 2754.138037)
+[0m[HW]     Downlink delay 16.982369 ms, Doppler shift SAT->UE 57.277481 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 41/0
+    UL harq: 402/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 4, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 16.938131ms, drift: -46.032600µs/s, variant: 0.001540µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.788933 m, pos_sat_0 = {0.000000, -2535988.000000, 6500756.600000}, pos_sat_90 = {0.000000, 6500759.954311, 2535979.401535}
+[0m[NR_MAC] Satellite velocity 7557.984257 m/s, angular velocity = 1.083132e-06 rad/ms, vel_sat_0 = {0.000000, 7041.180000, 2746.800000}, vel_sat_90 = {-0.000000, 2746.809313, -7041.176367}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 16.938131ms, drift: -46.032600µs/s, variant: 0.001540µs/s², timing_advance_ntn: 260138 samples, DL Doppler shift: 57.274144kHz, UL Doppler shift: 37.168416kHz
+[0m[HW]     Satellite orbit: time -343.361811 s, Position = (0.000000, -2535713.473257, 6500864.987949), Velocity = (0.000000, 7041.297303, 2746.513344)
+[0m[HW]     Downlink delay 16.936338 ms, Doppler shift SAT->UE 57.274154 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 43/0
+    UL harq: 415/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -342.360857 s, Position = (0.000000, -2528663.968505, 6503610.300778), Velocity = (0.000000, 7044.270840, 2738.877798)
+[0m[HW]     Downlink delay 16.890264 ms, Doppler shift SAT->UE 57.270729 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 44/0
+    UL harq: 428/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -341.360903 s, Position = (0.000000, -2521618.540593, 6506345.237208), Velocity = (0.000000, 7047.233138, 2731.246667)
+[0m[HW]     Downlink delay 16.844238 ms, Doppler shift SAT->UE 57.267211 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 4, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 16.820300ms, drift: -46.025400µs/s, variant: 0.001640µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.561932 m, pos_sat_0 = {0.000000, -2517951.800000, 6507763.600000}, pos_sat_90 = {0.000000, 6507770.970227, 2517932.751221}
+[0m[NR_MAC] Satellite velocity 7557.947711 m/s, angular velocity = 1.083127e-06 rad/ms, vel_sat_0 = {0.000000, 7048.740000, 2727.240000}, vel_sat_90 = {-0.000000, 2727.260632, -7048.732017}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 16.820300ms, drift: -46.025400µs/s, variant: 0.001640µs/s², timing_advance_ntn: 258328 samples, DL Doppler shift: 57.264957kHz, UL Doppler shift: 37.162454kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 45/0
+    UL harq: 441/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -340.360949 s, Position = (0.000000, -2514570.153734, 6509072.541611), Velocity = (0.000000, 7050.187170, 2723.612331)
+[0m[HW]     Downlink delay 16.798215 ms, Doppler shift SAT->UE 57.263598 kHz
+[0m[HW]     Satellite orbit: time -339.360995 s, Position = (0.000000, -2507518.818032, 6511792.210077), Velocity = (0.000000, 7053.132931, 2715.974801)
+[0m[HW]     Downlink delay 16.752196 ms, Doppler shift SAT->UE 57.259886 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 46/0
+    UL harq: 453/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -338.361041 s, Position = (0.000000, -2500464.540841, 6514504.239771), Velocity = (0.000000, 7056.070418, 2708.334085)
+[0m[HW]     Downlink delay 16.706179 ms, Doppler shift SAT->UE 57.256077 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 4, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 16.702485ms, drift: -46.017600µs/s, variant: 0.001740µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.348963 m, pos_sat_0 = {0.000000, -2499897.400000, 6514721.200000}, pos_sat_90 = {0.000000, 6514732.847661, 2499867.046038}
+[0m[NR_MAC] Satellite velocity 7557.969348 m/s, angular velocity = 1.083130e-06 rad/ms, vel_sat_0 = {0.000000, 7056.300000, 2707.680000}, vel_sat_90 = {-0.000000, 2707.712877, -7056.287384}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 16.702485ms, drift: -46.017600µs/s, variant: 0.001740µs/s², timing_advance_ntn: 256519 samples, DL Doppler shift: 57.255571kHz, UL Doppler shift: 37.156363kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 48/0
+    UL harq: 466/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -337.361088 s, Position = (0.000000, -2493407.330436, 6517208.627513), Velocity = (0.000000, 7058.999628, 2700.690192)
+[0m[HW]     Downlink delay 16.660165 ms, Doppler shift SAT->UE 57.252169 kHz
+[0m[NR_MAC] [80.1] Received TA_COMMAND 30 TAGID 0 CC_id 0 
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 49/0
+    UL harq: 479/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -336.361134 s, Position = (0.000000, -2486347.194177, 6519905.370479), Velocity = (0.000000, 7061.920557, 2693.043130)
+[0m[HW]     Downlink delay 16.614155 ms, Doppler shift SAT->UE 57.248161 kHz
+[0m[NR_MAC] [180.1] Received TA_COMMAND 32 TAGID 0 CC_id 0 
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 5, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 16.584690ms, drift: -46.009400µs/s, variant: 0.001860µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.466162 m, pos_sat_0 = {0.000000, -2481823.500000, 6521628.100000}, pos_sat_90 = {0.000000, 6521629.841263, 2481818.924379}
+[0m[NR_MAC] Satellite velocity 7557.937015 m/s, angular velocity = 1.083125e-06 rad/ms, vel_sat_0 = {0.000000, 7063.740000, 2688.120000}, vel_sat_90 = {-0.000000, 2688.124956, -7063.738114}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 16.584690ms, drift: -46.009400µs/s, variant: 0.001860µs/s², timing_advance_ntn: 254709 samples, DL Doppler shift: 57.244985kHz, UL Doppler shift: 37.149494kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 50/0
+    UL harq: 492/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -335.361179 s, Position = (0.000000, -2479284.140345, 6522594.465505), Velocity = (0.000000, 7064.833203, 2685.392907)
+[0m[HW]     Downlink delay 16.568148 ms, Doppler shift SAT->UE 57.244051 kHz
+[0m[HW]     Satellite orbit: time -334.361226 s, Position = (0.000000, -2472218.180904, 6525275.908037), Velocity = (0.000000, 7067.737560, 2677.739538)
+[0m[HW]     Downlink delay 16.522144 ms, Doppler shift SAT->UE 57.239840 kHz
+[0m[NR_MAC] [380.1] Received TA_COMMAND 30 TAGID 0 CC_id 0 
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 52/0
+    UL harq: 505/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -333.361272 s, Position = (0.000000, -2465149.319544, 6527949.696678), Velocity = (0.000000, 7070.633627, 2670.083025)
+[0m[HW]     Downlink delay 16.476143 ms, Doppler shift SAT->UE 57.235527 kHz
+[0m[NR_MAC] [480.1] Received TA_COMMAND 32 TAGID 0 CC_id 0 
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 5, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 16.466920ms, drift: -46.000800µs/s, variant: 0.001960µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.373500 m, pos_sat_0 = {0.000000, -2463731.400000, 6528484.300000}, pos_sat_90 = {0.000000, 6528494.944004, 2463703.194951}
+[0m[NR_MAC] Satellite velocity 7557.941442 m/s, angular velocity = 1.083126e-06 rad/ms, vel_sat_0 = {0.000000, 7071.180000, 2668.500000}, vel_sat_90 = {-0.000000, 2668.530550, -7071.168471}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 16.466920ms, drift: -46.000800µs/s, variant: 0.001960µs/s², timing_advance_ntn: 252900 samples, DL Doppler shift: 57.234210kHz, UL Doppler shift: 37.142501kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 53/0
+    UL harq: 517/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -332.361317 s, Position = (0.000000, -2458077.566396, 6530615.827591), Velocity = (0.000000, 7073.521400, 2662.423381)
+[0m[HW]     Downlink delay 16.430146 ms, Doppler shift SAT->UE 57.231109 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 54/0
+    UL harq: 530/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -331.361363 s, Position = (0.000000, -2451002.929757, 6533274.297649), Velocity = (0.000000, 7076.400875, 2654.760613)
+[0m[HW]     Downlink delay 16.384153 ms, Doppler shift SAT->UE 57.226587 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 5, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 16.349174ms, drift: -45.991400µs/s, variant: 0.002080µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.825011 m, pos_sat_0 = {0.000000, -2445619.800000, 6535291.100000}, pos_sat_90 = {0.000000, 6535303.370193, 2445587.010810}
+[0m[NR_MAC] Satellite velocity 7557.947931 m/s, angular velocity = 1.083126e-06 rad/ms, vel_sat_0 = {0.000000, 7078.560000, 2648.880000}, vel_sat_90 = {-0.000000, 2648.915515, -7078.546710}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 16.349174ms, drift: -45.991400µs/s, variant: 0.002080µs/s², timing_advance_ntn: 251092 samples, DL Doppler shift: 57.222689kHz, UL Doppler shift: 37.135025kHz
+[0m[HW]     Satellite orbit: time -330.361410 s, Position = (0.000000, -2443925.418848, 6535925.103389), Velocity = (0.000000, 7079.272049, 2647.094731)
+[0m[HW]     Downlink delay 16.338163 ms, Doppler shift SAT->UE 57.221959 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 55/0
+    UL harq: 543/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[NR_MAC] [780.1] Received TA_COMMAND 30 TAGID 0 CC_id 0 
+[0m[HW]     Satellite orbit: time -329.361455 s, Position = (0.000000, -2436845.038282, 6538568.243079), Velocity = (0.000000, 7082.134919, 2639.425742)
+[0m[HW]     Downlink delay 16.292177 ms, Doppler shift SAT->UE 57.217225 kHz
+[0m[NR_MAC] [880.1] Received TA_COMMAND 32 TAGID 0 CC_id 0 
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 57/0
+    UL harq: 556/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -328.361501 s, Position = (0.000000, -2429761.802821, 6541203.711210), Velocity = (0.000000, 7084.989480, 2631.753660)
+[0m[HW]     Downlink delay 16.246195 ms, Doppler shift SAT->UE 57.212383 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 5, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 16.231448ms, drift: -45.981600µs/s, variant: 0.002200µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.609170 m, pos_sat_0 = {0.000000, -2427488.700000, 6542047.200000}, pos_sat_90 = {0.000000, 6542054.132277, 2427470.017532}
+[0m[NR_MAC] Satellite velocity 7557.956306 m/s, angular velocity = 1.083128e-06 rad/ms, vel_sat_0 = {0.000000, 7085.880000, 2629.260000}, vel_sat_90 = {-0.000000, 2629.280235, -7085.872491}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 16.231448ms, drift: -45.981600µs/s, variant: 0.002200µs/s², timing_advance_ntn: 249283 samples, DL Doppler shift: 57.210417kHz, UL Doppler shift: 37.127061kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 58/0
+    UL harq: 569/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -327.361548 s, Position = (0.000000, -2422675.717085, 6543831.506071), Velocity = (0.000000, 7087.835729, 2624.078492)
+[0m[HW]     Downlink delay 16.200217 ms, Doppler shift SAT->UE 57.207432 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 59/0
+    UL harq: 581/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -326.361594 s, Position = (0.000000, -2415586.787543, 6546451.625259), Velocity = (0.000000, 7090.673665, 2616.400243)
+[0m[HW]     Downlink delay 16.154243 ms, Doppler shift SAT->UE 57.202372 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 6, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 16.113751ms, drift: -45.971200µs/s, variant: 0.002320µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.179581 m, pos_sat_0 = {0.000000, -2409339.400000, 6548752.600000}, pos_sat_90 = {0.000000, 6548765.750745, 2409303.655057}
+[0m[NR_MAC] Satellite velocity 7557.945676 m/s, angular velocity = 1.083126e-06 rad/ms, vel_sat_0 = {0.000000, 7093.140000, 2609.580000}, vel_sat_90 = {-0.000000, 2609.618716, -7093.125756}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 16.113751ms, drift: -45.971200µs/s, variant: 0.002320µs/s², timing_advance_ntn: 247475 samples, DL Doppler shift: 57.197405kHz, UL Doppler shift: 37.118617kHz
+[0m[HW]     Satellite orbit: time -325.361639 s, Position = (0.000000, -2408495.023429, 6549064.065355), Velocity = (0.000000, 7093.503284, 2608.718923)
+[0m[HW]     Downlink delay 16.108273 ms, Doppler shift SAT->UE 57.197200 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 60/0
+    UL harq: 594/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[NR_MAC] [256.1] Received TA_COMMAND 30 TAGID 0 CC_id 0 
+[0m[HW]     Satellite orbit: time -324.361685 s, Position = (0.000000, -2401400.433987, 6551668.822953), Velocity = (0.000000, 7096.324581, 2601.034544)
+[0m[HW]     Downlink delay 16.062307 ms, Doppler shift SAT->UE 57.191917 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 62/0
+    UL harq: 607/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -323.361731 s, Position = (0.000000, -2394303.028463, 6554265.894659), Velocity = (0.000000, 7099.137553, 2593.347114)
+[0m[HW]     Downlink delay 16.016346 ms, Doppler shift SAT->UE 57.186521 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 6, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 15.996078ms, drift: -45.960200µs/s, variant: 0.002440µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.532097 m, pos_sat_0 = {0.000000, -2391171.900000, 6555407.300000}, pos_sat_90 = {0.000000, 6555420.182045, 2391136.583527}
+[0m[NR_MAC] Satellite velocity 7557.936896 m/s, angular velocity = 1.083125e-06 rad/ms, vel_sat_0 = {0.000000, 7100.340000, 2589.900000}, vel_sat_90 = {-0.000000, 2589.938252, -7100.326047}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 15.996078ms, drift: -45.960200µs/s, variant: 0.002440µs/s², timing_advance_ntn: 245667 samples, DL Doppler shift: 57.183614kHz, UL Doppler shift: 37.109668kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 63/0
+    UL harq: 620/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -322.361777 s, Position = (0.000000, -2387202.815183, 6556855.277431), Velocity = (0.000000, 7101.942198, 2585.656643)
+[0m[HW]     Downlink delay 15.970389 ms, Doppler shift SAT->UE 57.181011 kHz
+[0m[HW]     Satellite orbit: time -321.360823 s, Position = (0.000000, -2380092.695889, 6559439.546865), Velocity = (0.000000, 7104.741304, 2577.955443)
+[0m[HW]     Downlink delay 15.924390 ms, Doppler shift SAT->UE 57.175380 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 64/0
+    UL harq: 633/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -320.360869 s, Position = (0.000000, -2372986.885603, 6562013.536313), Velocity = (0.000000, 7107.529275, 2570.258910)
+[0m[HW]     Downlink delay 15.878442 ms, Doppler shift SAT->UE 57.169639 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 6, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 15.878438ms, drift: -45.948600µs/s, variant: 0.002560µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.886337 m, pos_sat_0 = {0.000000, -2372986.200000, 6562012.600000}, pos_sat_90 = {0.000000, 6562018.716287, 2372969.286579}
+[0m[NR_MAC] Satellite velocity 7557.929796 m/s, angular velocity = 1.083124e-06 rad/ms, vel_sat_0 = {0.000000, 7107.480000, 2570.220000}, vel_sat_90 = {-0.000000, 2570.238319, -7107.473375}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 15.878438ms, drift: -45.948600µs/s, variant: 0.002560µs/s², timing_advance_ntn: 243861 samples, DL Doppler shift: 57.169010kHz, UL Doppler shift: 37.100190kHz
+[0m[NR_MAC] [756.1] Received TA_COMMAND 32 TAGID 0 CC_id 0 
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 66/0
+    UL harq: 645/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -319.360915 s, Position = (0.000000, -2365878.291642, 6564579.828072), Velocity = (0.000000, 7110.308908, 2562.559362)
+[0m[HW]     Downlink delay 15.832499 ms, Doppler shift SAT->UE 57.163780 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 67/0
+    UL harq: 658/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -318.360961 s, Position = (0.000000, -2358766.922345, 6567138.419133), Velocity = (0.000000, 7113.080201, 2554.856807)
+[0m[HW]     Downlink delay 15.786560 ms, Doppler shift SAT->UE 57.157802 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 6, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 15.760827ms, drift: -45.936400µs/s, variant: 0.002700µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.581871 m, pos_sat_0 = {0.000000, -2354781.000000, 6568567.200000}, pos_sat_90 = {0.000000, 6568566.245025, 2354783.663862}
+[0m[NR_MAC] Satellite velocity 7557.980685 m/s, angular velocity = 1.083131e-06 rad/ms, vel_sat_0 = {0.000000, 7114.620000, 2550.540000}, vel_sat_90 = {-0.000000, 2550.537115, -7114.621034}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 15.760827ms, drift: -45.936400µs/s, variant: 0.002700µs/s², timing_advance_ntn: 242055 samples, DL Doppler shift: 57.154070kHz, UL Doppler shift: 37.090495kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 68/0
+    UL harq: 671/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -317.361007 s, Position = (0.000000, -2351652.786980, 6569689.306161), Velocity = (0.000000, 7115.843150, 2547.151257)
+[0m[HW]     Downlink delay 15.740626 ms, Doppler shift SAT->UE 57.151705 kHz
+[0m[HW]     Satellite orbit: time -316.361053 s, Position = (0.000000, -2344535.893894, 6572232.486168), Velocity = (0.000000, 7118.597750, 2539.442720)
+[0m[HW]     Downlink delay 15.694697 ms, Doppler shift SAT->UE 57.145486 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 69/0
+    UL harq: 684/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -315.361099 s, Position = (0.000000, -2337416.247727, 6574767.957492), Velocity = (0.000000, 7121.344001, 2531.731201)
+[0m[HW]     Downlink delay 15.648774 ms, Doppler shift SAT->UE 57.139146 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 7, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 15.643248ms, drift: -45.923400µs/s, variant: 0.002820µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.724015 m, pos_sat_0 = {0.000000, -2336558.900000, 6575072.400000}, pos_sat_90 = {0.000000, 6575069.657312, 2336566.617903}
+[0m[NR_MAC] Satellite velocity 7557.956399 m/s, angular velocity = 1.083128e-06 rad/ms, vel_sat_0 = {0.000000, 7121.640000, 2530.800000}, vel_sat_90 = {-0.000000, 2530.791641, -7121.642971}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 15.643248ms, drift: -45.923400µs/s, variant: 0.002820µs/s², timing_advance_ntn: 240249 samples, DL Doppler shift: 57.137815kHz, UL Doppler shift: 37.079947kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 71/0
+    UL harq: 697/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -314.361145 s, Position = (0.000000, -2330293.861466, 6577295.715506), Velocity = (0.000000, 7124.081898, 2524.016713)
+[0m[HW]     Downlink delay 15.602855 ms, Doppler shift SAT->UE 57.132682 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 72/0
+    UL harq: 709/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -313.361191 s, Position = (0.000000, -2323168.741613, 6579815.757906), Velocity = (0.000000, 7126.811437, 2516.299265)
+[0m[HW]     Downlink delay 15.556942 ms, Doppler shift SAT->UE 57.126094 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 7, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 15.525701ms, drift: -45.910000µs/s, variant: 0.002960µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.422789 m, pos_sat_0 = {0.000000, -2318318.600000, 6581525.600000}, pos_sat_90 = {0.000000, 6581538.536433, 2318281.874151}
+[0m[NR_MAC] Satellite velocity 7557.970256 m/s, angular velocity = 1.083130e-06 rad/ms, vel_sat_0 = {0.000000, 7128.660000, 2511.000000}, vel_sat_90 = {-0.000000, 2511.039779, -7128.645988}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 15.525701ms, drift: -45.910000µs/s, variant: 0.002960µs/s², timing_advance_ntn: 238443 samples, DL Doppler shift: 57.121248kHz, UL Doppler shift: 37.069196kHz
+[0m[HW]     Satellite orbit: time -312.361237 s, Position = (0.000000, -2316040.896525, 6582328.081737), Velocity = (0.000000, 7129.532617, 2508.578866)
+[0m[HW]     Downlink delay 15.511034 ms, Doppler shift SAT->UE 57.119379 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 73/0
+    UL harq: 722/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -311.361282 s, Position = (0.000000, -2308910.334565, 6584832.684051), Velocity = (0.000000, 7132.245432, 2500.855523)
+[0m[HW]     Downlink delay 15.465131 ms, Doppler shift SAT->UE 57.112538 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 75/0
+    UL harq: 735/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -310.361328 s, Position = (0.000000, -2301777.062238, 6587329.562558), Velocity = (0.000000, 7134.949882, 2493.129245)
+[0m[HW]     Downlink delay 15.419234 ms, Doppler shift SAT->UE 57.105568 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 7, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 15.408196ms, drift: -45.895800µs/s, variant: 0.003100µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.903996 m, pos_sat_0 = {0.000000, -2300060.100000, 6587928.100000}, pos_sat_90 = {0.000000, 6587927.013558, 2300063.211829}
+[0m[NR_MAC] Satellite velocity 7557.948988 m/s, angular velocity = 1.083127e-06 rad/ms, vel_sat_0 = {0.000000, 7135.560000, 2491.260000}, vel_sat_90 = {-0.000000, 2491.256629, -7135.561177}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 15.408196ms, drift: -45.895800µs/s, variant: 0.003100µs/s², timing_advance_ntn: 236638 samples, DL Doppler shift: 57.103254kHz, UL Doppler shift: 37.057519kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 76/0
+    UL harq: 748/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -309.361374 s, Position = (0.000000, -2294641.091628, 6589818.713031), Velocity = (0.000000, 7137.645962, 2485.400044)
+[0m[HW]     Downlink delay 15.373342 ms, Doppler shift SAT->UE 57.098468 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 77/0
+    UL harq: 761/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -308.361420 s, Position = (0.000000, -2287502.429248, 6592300.133200), Velocity = (0.000000, 7140.333668, 2477.667928)
+[0m[HW]     Downlink delay 15.327457 ms, Doppler shift SAT->UE 57.091237 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 7, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 15.290722ms, drift: -45.881000µs/s, variant: 0.003240µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.824577 m, pos_sat_0 = {0.000000, -2281784.700000, 6594281.200000}, pos_sat_90 = {0.000000, 6594283.524834, 2281777.981296}
+[0m[NR_MAC] Satellite velocity 7557.965955 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 7142.460000, 2471.460000}, vel_sat_90 = {-0.000000, 2471.467277, -7142.457482}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 15.290722ms, drift: -45.881000µs/s, variant: 0.003240µs/s², timing_advance_ntn: 234834 samples, DL Doppler shift: 57.084877kHz, UL Doppler shift: 37.045593kHz
+[0m[HW]     Satellite orbit: time -307.361466 s, Position = (0.000000, -2280361.082543, 6594773.820475), Velocity = (0.000000, 7143.012999, 2469.932904)
+[0m[HW]     Downlink delay 15.281577 ms, Doppler shift SAT->UE 57.083873 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 78/0
+    UL harq: 773/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -306.361512 s, Position = (0.000000, -2273217.060819, 6597239.771632), Velocity = (0.000000, 7145.683951, 2462.194983)
+[0m[HW]     Downlink delay 15.235703 ms, Doppler shift SAT->UE 57.076376 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 80/0
+    UL harq: 786/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -305.361558 s, Position = (0.000000, -2266070.374318, 6599697.983138), Velocity = (0.000000, 7148.346519, 2454.454176)
+[0m[HW]     Downlink delay 15.189835 ms, Doppler shift SAT->UE 57.068743 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 8, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 15.173286ms, drift: -45.865400µs/s, variant: 0.003380µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.301283 m, pos_sat_0 = {0.000000, -2263491.100000, 6600582.300000}, pos_sat_90 = {0.000000, 6600582.013285, 2263491.936090}
+[0m[NR_MAC] Satellite velocity 7557.984337 m/s, angular velocity = 1.083132e-06 rad/ms, vel_sat_0 = {0.000000, 7149.300000, 2451.660000}, vel_sat_90 = {-0.000000, 2451.659094, -7149.300311}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 15.173286ms, drift: -45.865400µs/s, variant: 0.003380µs/s², timing_advance_ntn: 233030 samples, DL Doppler shift: 57.065581kHz, UL Doppler shift: 37.033071kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 81/0
+    UL harq: 799/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -304.361604 s, Position = (0.000000, -2258921.026771, 6602148.453709), Velocity = (0.000000, 7151.000703, 2446.710486)
+[0m[HW]     Downlink delay 15.143974 ms, Doppler shift SAT->UE 57.060974 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 82/0
+    UL harq: 812/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -303.361649 s, Position = (0.000000, -2251769.029354, 6604591.179508), Velocity = (0.000000, 7153.646498, 2438.963926)
+[0m[HW]     Downlink delay 15.098119 ms, Doppler shift SAT->UE 57.053066 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 8, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 15.055894ms, drift: -45.849200µs/s, variant: 0.003540µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.985540 m, pos_sat_0 = {0.000000, -2245180.600000, 6606832.700000}, pos_sat_90 = {0.000000, 6606835.318911, 2245172.893386}
+[0m[NR_MAC] Satellite velocity 7557.927856 m/s, angular velocity = 1.083124e-06 rad/ms, vel_sat_0 = {0.000000, 7156.020000, 2431.800000}, vel_sat_90 = {-0.000000, 2431.808347, -7156.017163}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 15.055894ms, drift: -45.849200µs/s, variant: 0.003540µs/s², timing_advance_ntn: 231227 samples, DL Doppler shift: 57.044881kHz, UL Doppler shift: 37.019638kHz
+[0m[HW]     Satellite orbit: time -302.361695 s, Position = (0.000000, -2244614.394186, 6607026.156404), Velocity = (0.000000, 7156.283901, 2431.214509)
+[0m[HW]     Downlink delay 15.052270 ms, Doppler shift SAT->UE 57.045019 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 84/0
+    UL harq: 825/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -301.361741 s, Position = (0.000000, -2237457.123138, 6609453.383762), Velocity = (0.000000, 7158.912909, 2423.462237)
+[0m[HW]     Downlink delay 15.006427 ms, Doppler shift SAT->UE 57.036831 kHz
+[0m[NR_MAC] [608.1] Received TA_COMMAND 30 TAGID 0 CC_id 0 
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 85/0
+    UL harq: 837/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -300.361787 s, Position = (0.000000, -2230297.227401, 6611872.857780), Velocity = (0.000000, 7161.533520, 2415.707122)
+[0m[HW]     Downlink delay 14.960592 ms, Doppler shift SAT->UE 57.028500 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 8, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 14.938547ms, drift: -45.832000µs/s, variant: 0.003700µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.691302 m, pos_sat_0 = {0.000000, -2226851.900000, 6613033.700000}, pos_sat_90 = {0.000000, 6613038.795450, 2226836.768094}
+[0m[NR_MAC] Satellite velocity 7557.929536 m/s, angular velocity = 1.083124e-06 rad/ms, vel_sat_0 = {0.000000, 7162.740000, 2411.940000}, vel_sat_90 = {-0.000000, 2411.956390, -7162.734481}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 14.938547ms, drift: -45.832000µs/s, variant: 0.003700µs/s², timing_advance_ntn: 229425 samples, DL Doppler shift: 57.023680kHz, UL Doppler shift: 37.005879kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 86/0
+    UL harq: 850/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -299.360833 s, Position = (0.000000, -2223127.550293, 6614286.983880), Velocity = (0.000000, 7164.148338, 2407.941413)
+[0m[HW]     Downlink delay 14.914717 ms, Doppler shift SAT->UE 57.020016 kHz
+[0m[HW]     Satellite orbit: time -298.360879 s, Position = (0.000000, -2215962.427772, 6616690.934954), Velocity = (0.000000, 7166.752135, 2400.180637)
+[0m[HW]     Downlink delay 14.868895 ms, Doppler shift SAT->UE 57.011396 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 87/0
+    UL harq: 863/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -297.360924 s, Position = (0.000000, -2208794.703910, 6619087.124822), Velocity = (0.000000, 7169.347526, 2392.417043)
+[0m[HW]     Downlink delay 14.823080 ms, Doppler shift SAT->UE 57.002628 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 8, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 14.821241ms, drift: -45.814200µs/s, variant: 0.003860µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.375394 m, pos_sat_0 = {0.000000, -2208506.300000, 6619182.700000}, pos_sat_90 = {0.000000, 6619184.815358, 2208499.959986}
+[0m[NR_MAC] Satellite velocity 7557.932461 m/s, angular velocity = 1.083124e-06 rad/ms, vel_sat_0 = {0.000000, 7169.400000, 2392.080000}, vel_sat_90 = {-0.000000, 2392.086867, -7169.397709}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 14.821241ms, drift: -45.814200µs/s, variant: 0.003860µs/s², timing_advance_ntn: 227621 samples, DL Doppler shift: 57.001467kHz, UL Doppler shift: 36.991465kHz
+[0m[NR_MAC] [1008.1] Received TA_COMMAND 32 TAGID 0 CC_id 0 
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 89/0
+    UL harq: 876/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -296.360970 s, Position = (0.000000, -2201624.390847, 6621475.549424), Velocity = (0.000000, 7171.934506, 2384.650645)
+[0m[HW]     Downlink delay 14.777272 ms, Doppler shift SAT->UE 56.993711 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 90/0
+    UL harq: 889/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -295.361016 s, Position = (0.000000, -2194451.496064, 6623856.206276), Velocity = (0.000000, 7174.513073, 2376.881450)
+[0m[HW]     Downlink delay 14.731471 ms, Doppler shift SAT->UE 56.984643 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 9, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 14.703984ms, drift: -45.795800µs/s, variant: 0.004020µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.267949 m, pos_sat_0 = {0.000000, -2190143.800000, 6625281.000000}, pos_sat_90 = {0.000000, 6625291.188181, 2190112.980066}
+[0m[NR_MAC] Satellite velocity 7557.917641 m/s, angular velocity = 1.083122e-06 rad/ms, vel_sat_0 = {0.000000, 7176.000000, 2372.160000}, vel_sat_90 = {-0.000000, 2372.193382, -7175.988965}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 14.703984ms, drift: -45.795800µs/s, variant: 0.004020µs/s², timing_advance_ntn: 225821 samples, DL Doppler shift: 56.978300kHz, UL Doppler shift: 36.976431kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 91/0
+    UL harq: 901/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -294.361062 s, Position = (0.000000, -2187276.025171, 6626229.093513), Velocity = (0.000000, 7177.083223, 2369.109465)
+[0m[HW]     Downlink delay 14.685678 ms, Doppler shift SAT->UE 56.975424 kHz
+[0m[HW]     Satellite orbit: time -293.361108 s, Position = (0.000000, -2180097.989388, 6628594.207422), Velocity = (0.000000, 7179.644955, 2361.334702)
+[0m[HW]     Downlink delay 14.639892 ms, Doppler shift SAT->UE 56.966050 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 92/0
+    UL harq: 914/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -292.361153 s, Position = (0.000000, -2172917.396202, 6630951.545539), Velocity = (0.000000, 7182.198264, 2353.557170)
+[0m[HW]     Downlink delay 14.594114 ms, Doppler shift SAT->UE 56.956522 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 9, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 14.586771ms, drift: -45.776400µs/s, variant: 0.004180µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.774063 m, pos_sat_0 = {0.000000, -2171765.700000, 6631328.600000}, pos_sat_90 = {0.000000, 6631330.661081, 2171759.406630}
+[0m[NR_MAC] Satellite velocity 7557.979760 m/s, angular velocity = 1.083131e-06 rad/ms, vel_sat_0 = {0.000000, 7182.600000, 2352.300000}, vel_sat_90 = {-0.000000, 2352.306817, -7182.597768}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 14.586771ms, drift: -45.776400µs/s, variant: 0.004180µs/s², timing_advance_ntn: 224021 samples, DL Doppler shift: 56.954510kHz, UL Doppler shift: 36.960992kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 94/0
+    UL harq: 927/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -291.361199 s, Position = (0.000000, -2165734.252165, 6633301.105709), Velocity = (0.000000, 7184.743149, 2345.776874)
+[0m[HW]     Downlink delay 14.548343 ms, Doppler shift SAT->UE 56.946836 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 95/0
+    UL harq: 940/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -290.361245 s, Position = (0.000000, -2158548.569445, 6635642.883952), Velocity = (0.000000, 7187.279605, 2337.993828)
+[0m[HW]     Downlink delay 14.502580 ms, Doppler shift SAT->UE 56.936991 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 9, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 14.469612ms, drift: -45.756200µs/s, variant: 0.004360µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.846269 m, pos_sat_0 = {0.000000, -2153369.400000, 6637324.200000}, pos_sat_90 = {0.000000, 6637323.492341, 2153371.581213}
+[0m[NR_MAC] Satellite velocity 7557.967168 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 7189.080000, 2332.380000}, vel_sat_90 = {-0.000000, 2332.377637, -7189.080766}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 14.469612ms, drift: -45.756200µs/s, variant: 0.004360µs/s², timing_advance_ntn: 222222 samples, DL Doppler shift: 56.929193kHz, UL Doppler shift: 36.944563kHz
+[0m[HW]     Satellite orbit: time -289.361291 s, Position = (0.000000, -2151360.355536, 6637976.877832), Velocity = (0.000000, 7189.807629, 2330.208041)
+[0m[HW]     Downlink delay 14.456825 ms, Doppler shift SAT->UE 56.926985 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 96/0
+    UL harq: 953/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -288.361337 s, Position = (0.000000, -2144169.616063, 6640303.085519), Velocity = (0.000000, 7192.327220, 2322.419518)
+[0m[HW]     Downlink delay 14.411079 ms, Doppler shift SAT->UE 56.916817 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 98/0
+    UL harq: 965/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -287.361382 s, Position = (0.000000, -2136976.360396, 6642621.503978), Velocity = (0.000000, 7194.838374, 2314.628270)
+[0m[HW]     Downlink delay 14.365340 ms, Doppler shift SAT->UE 56.906484 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 9, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 14.352505ms, drift: -45.735000µs/s, variant: 0.004540µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.765282 m, pos_sat_0 = {0.000000, -2134957.500000, 6643270.400000}, pos_sat_90 = {0.000000, 6643278.019398, 2134933.790849}
+[0m[NR_MAC] Satellite velocity 7557.937153 m/s, angular velocity = 1.083125e-06 rad/ms, vel_sat_0 = {0.000000, 7195.500000, 2312.400000}, vel_sat_90 = {-0.000000, 2312.425680, -7195.491747}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 14.352505ms, drift: -45.735000µs/s, variant: 0.004540µs/s², timing_advance_ntn: 220422 samples, DL Doppler shift: 56.902788kHz, UL Doppler shift: 36.927428kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 99/0
+    UL harq: 978/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -286.361428 s, Position = (0.000000, -2129780.598845, 6644932.129885), Velocity = (0.000000, 7197.341088, 2306.834308)
+[0m[HW]     Downlink delay 14.319610 ms, Doppler shift SAT->UE 56.895985 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 100/0
+    UL harq: 991/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -285.361473 s, Position = (0.000000, -2122582.338917, 6647234.960833), Velocity = (0.000000, 7199.835358, 2299.037640)
+[0m[HW]     Downlink delay 14.273889 ms, Doppler shift SAT->UE 56.885318 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 10, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 14.235455ms, drift: -45.713200µs/s, variant: 0.004720µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.656474 m, pos_sat_0 = {0.000000, -2116528.700000, 6649164.600000}, pos_sat_90 = {0.000000, 6649164.339658, 2116529.517876}
+[0m[NR_MAC] Satellite velocity 7557.983609 m/s, angular velocity = 1.083132e-06 rad/ms, vel_sat_0 = {0.000000, 7201.920000, 2292.480000}, vel_sat_90 = {-0.000000, 2292.479114, -7201.920282}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 14.235455ms, drift: -45.713200µs/s, variant: 0.004720µs/s², timing_advance_ntn: 218625 samples, DL Doppler shift: 56.875697kHz, UL Doppler shift: 36.909847kHz
+[0m[HW]     Satellite orbit: time -284.361519 s, Position = (0.000000, -2115381.589992, 6649529.993821), Velocity = (0.000000, 7202.321183, 2291.238275)
+[0m[HW]     Downlink delay 14.228176 ms, Doppler shift SAT->UE 56.874481 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 101/0
+    UL harq: 1004/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -283.361565 s, Position = (0.000000, -2108178.359580, 6651817.226458), Velocity = (0.000000, 7204.798559, 2283.436223)
+[0m[HW]     Downlink delay 14.182472 ms, Doppler shift SAT->UE 56.863472 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 103/0
+    UL harq: 1017/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -282.361611 s, Position = (0.000000, -2100972.655193, 6654096.656356), Velocity = (0.000000, 7207.267483, 2275.631492)
+[0m[HW]     Downlink delay 14.136776 ms, Doppler shift SAT->UE 56.852289 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 10, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 14.118463ms, drift: -45.690400µs/s, variant: 0.004920µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.521972 m, pos_sat_0 = {0.000000, -2098083.000000, 6655006.800000}, pos_sat_90 = {0.000000, 6655004.448414, 2098090.459090}
+[0m[NR_MAC] Satellite velocity 7557.955532 m/s, angular velocity = 1.083128e-06 rad/ms, vel_sat_0 = {0.000000, 7208.220000, 2272.500000}, vel_sat_90 = {-0.000000, 2272.491921, -7208.222547}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 14.118463ms, drift: -45.690400µs/s, variant: 0.004920µs/s², timing_advance_ntn: 216828 samples, DL Doppler shift: 56.846990kHz, UL Doppler shift: 36.891218kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 104/0
+    UL harq: 1029/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -281.361656 s, Position = (0.000000, -2093764.485283, 6656368.280840), Velocity = (0.000000, 7209.727953, 2267.824090)
+[0m[HW]     Downlink delay 14.091090 ms, Doppler shift SAT->UE 56.840930 kHz
+[0m[HW]     Satellite orbit: time -280.361702 s, Position = (0.000000, -2086553.859243, 6658632.096946), Velocity = (0.000000, 7212.179965, 2260.014027)
+[0m[HW]     Downlink delay 14.045413 ms, Doppler shift SAT->UE 56.829393 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 105/0
+    UL harq: 1042/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 10, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 14.001527ms, drift: -45.666600µs/s, variant: 0.005120µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.234474 m, pos_sat_0 = {0.000000, -2079621.700000, 6660799.600000}, pos_sat_90 = {0.000000, 6660810.943853, 2079585.366537}
+[0m[NR_MAC] Satellite velocity 7557.967642 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 7214.520000, 2252.460000}, vel_sat_90 = {-0.000000, 2252.499354, -7214.507713}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 14.001527ms, drift: -45.666600µs/s, variant: 0.005120µs/s², timing_advance_ntn: 215032 samples, DL Doppler shift: 56.817607kHz, UL Doppler shift: 36.872150kHz
+[0m[HW]     Satellite orbit: time -279.361748 s, Position = (0.000000, -2079340.786471, 6660888.101726), Velocity = (0.000000, 7214.623517, 2252.201314)
+[0m[HW]     Downlink delay 13.999746 ms, Doppler shift SAT->UE 56.817676 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 107/0
+    UL harq: 1055/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -278.361793 s, Position = (0.000000, -2072125.274491, 6663136.292829), Velocity = (0.000000, 7217.058606, 2244.385960)
+[0m[HW]     Downlink delay 13.954088 ms, Doppler shift SAT->UE 56.805777 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 108/0
+    UL harq: 1068/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -277.360839 s, Position = (0.000000, -2064900.113220, 6665378.903890), Velocity = (0.000000, 7219.487650, 2236.560154)
+[0m[HW]     Downlink delay 13.908393 ms, Doppler shift SAT->UE 56.793681 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 10, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 13.884657ms, drift: -45.641800µs/s, variant: 0.005320µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.310781 m, pos_sat_0 = {0.000000, -2061144.800000, 6666540.400000}, pos_sat_90 = {0.000000, 6666540.014850, 2061146.045723}
+[0m[NR_MAC] Satellite velocity 7557.941217 m/s, angular velocity = 1.083126e-06 rad/ms, vel_sat_0 = {0.000000, 7220.700000, 2232.480000}, vel_sat_90 = {-0.000000, 2232.478651, -7220.700417}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 13.884657ms, drift: -45.641800µs/s, variant: 0.005320µs/s², timing_advance_ntn: 213237 samples, DL Doppler shift: 56.786423kHz, UL Doppler shift: 36.851914kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 109/0
+    UL harq: 1081/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -276.360885 s, Position = (0.000000, -2057679.742978, 6667611.452787), Velocity = (0.000000, 7221.905796, 2228.739537)
+[0m[HW]     Downlink delay 13.862755 ms, Doppler shift SAT->UE 56.781411 kHz
+[0m[HW]     Satellite orbit: time -275.360930 s, Position = (0.000000, -2050456.962699, 6669836.178957), Velocity = (0.000000, 7224.315469, 2220.916310)
+[0m[HW]     Downlink delay 13.817126 ms, Doppler shift SAT->UE 56.768952 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 110/0
+    UL harq: 1093/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -274.360976 s, Position = (0.000000, -2043231.776152, 6672053.081243), Velocity = (0.000000, 7226.716668, 2213.090477)
+[0m[HW]     Downlink delay 13.771507 ms, Doppler shift SAT->UE 56.756302 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 11, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 13.767847ms, drift: -45.616000µs/s, variant: 0.005520µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.746473 m, pos_sat_0 = {0.000000, -2042652.300000, 6672229.200000}, pos_sat_90 = {0.000000, 6672232.929167, 2042640.118807}
+[0m[NR_MAC] Satellite velocity 7557.955100 m/s, angular velocity = 1.083128e-06 rad/ms, vel_sat_0 = {0.000000, 7226.880000, 2212.440000}, vel_sat_90 = {-0.000000, 2212.453194, -7226.875961}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 13.767847ms, drift: -45.616000µs/s, variant: 0.005520µs/s², timing_advance_ntn: 211443 samples, DL Doppler shift: 56.754524kHz, UL Doppler shift: 36.831213kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 112/0
+    UL harq: 1106/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -273.361022 s, Position = (0.000000, -2036004.190873, 6674262.157329), Velocity = (0.000000, 7229.109390, 2205.262045)
+[0m[HW]     Downlink delay 13.725899 ms, Doppler shift SAT->UE 56.743458 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 113/0
+    UL harq: 1119/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -272.361067 s, Position = (0.000000, -2028774.218162, 6676463.403758), Velocity = (0.000000, 7231.493631, 2197.431028)
+[0m[HW]     Downlink delay 13.680301 ms, Doppler shift SAT->UE 56.730420 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 11, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 13.651107ms, drift: -45.589400µs/s, variant: 0.005740µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.649500 m, pos_sat_0 = {0.000000, -2024142.900000, 6677868.600000}, pos_sat_90 = {0.000000, 6677871.151421, 2024134.482563}
+[0m[NR_MAC] Satellite velocity 7557.969751 m/s, angular velocity = 1.083130e-06 rad/ms, vel_sat_0 = {0.000000, 7233.000000, 2192.400000}, vel_sat_90 = {-0.000000, 2192.409117, -7232.997236}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 13.651107ms, drift: -45.589400µs/s, variant: 0.005740µs/s², timing_advance_ntn: 209650 samples, DL Doppler shift: 56.721273kHz, UL Doppler shift: 36.809635kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 114/0
+    UL harq: 1132/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -271.361113 s, Position = (0.000000, -2021541.867443, 6678656.817667), Velocity = (0.000000, 7233.869389, 2189.597434)
+[0m[HW]     Downlink delay 13.634713 ms, Doppler shift SAT->UE 56.717183 kHz
+[0m[HW]     Satellite orbit: time -270.361159 s, Position = (0.000000, -2014307.143433, 6680842.397626), Velocity = (0.000000, 7236.236661, 2181.761271)
+[0m[HW]     Downlink delay 13.589137 ms, Doppler shift SAT->UE 56.703746 kHz
+[0m[NR_MAC] [636.1] Received TA_COMMAND 30 TAGID 0 CC_id 0 
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 116/0
+    UL harq: 1145/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -269.361204 s, Position = (0.000000, -2007070.054618, 6683020.141063), Velocity = (0.000000, 7238.595445, 2173.922545)
+[0m[HW]     Downlink delay 13.543571 ms, Doppler shift SAT->UE 56.690106 kHz
+[0m[NR_MAC] [736.1] Received TA_COMMAND 32 TAGID 0 CC_id 0 
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 11, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 13.534440ms, drift: -45.561600µs/s, variant: 0.005960µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.046444 m, pos_sat_0 = {0.000000, -2005619.200000, 6683454.700000}, pos_sat_90 = {0.000000, 6683467.214608, 2005577.496290}
+[0m[NR_MAC] Satellite velocity 7557.967781 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 7239.060000, 2172.300000}, vel_sat_90 = {-0.000000, 2172.345171, -7239.046445}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 13.534440ms, drift: -45.561600µs/s, variant: 0.005960µs/s², timing_advance_ntn: 207857 samples, DL Doppler shift: 56.686745kHz, UL Doppler shift: 36.787228kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 117/0
+    UL harq: 1157/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -268.361249 s, Position = (0.000000, -1999830.613256, 6685190.044291), Velocity = (0.000000, 7240.945738, 2166.081272)
+[0m[HW]     Downlink delay 13.498016 ms, Doppler shift SAT->UE 56.676261 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 118/0
+    UL harq: 1170/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -267.361295 s, Position = (0.000000, -1992588.826899, 6687352.105050), Velocity = (0.000000, 7243.287536, 2158.237459)
+[0m[HW]     Downlink delay 13.452472 ms, Doppler shift SAT->UE 56.662209 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 11, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 13.417843ms, drift: -45.532800µs/s, variant: 0.006180µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.675137 m, pos_sat_0 = {0.000000, -1987078.600000, 6688990.100000}, pos_sat_90 = {0.000000, 6688992.279617, 1987071.262864}
+[0m[NR_MAC] Satellite velocity 7557.983693 m/s, angular velocity = 1.083132e-06 rad/ms, vel_sat_0 = {0.000000, 7245.060000, 2152.260000}, vel_sat_90 = {-0.000000, 2152.267947, -7245.057639}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 13.417843ms, drift: -45.532800µs/s, variant: 0.006180µs/s², timing_advance_ntn: 206066 samples, DL Doppler shift: 56.650738kHz, UL Doppler shift: 36.763862kHz
+[0m[HW]     Satellite orbit: time -266.361341 s, Position = (0.000000, -1985344.701211, 6689506.321648), Velocity = (0.000000, 7245.620838, 2150.391112)
+[0m[HW]     Downlink delay 13.406940 ms, Doppler shift SAT->UE 56.647946 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 119/0
+    UL harq: 1183/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -265.361386 s, Position = (0.000000, -1978098.246578, 6691652.690994), Velocity = (0.000000, 7247.945640, 2142.542242)
+[0m[HW]     Downlink delay 13.361419 ms, Doppler shift SAT->UE 56.633470 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 121/0
+    UL harq: 1196/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -264.361431 s, Position = (0.000000, -1970849.471499, 6693791.210569), Velocity = (0.000000, 7250.261939, 2134.690859)
+[0m[HW]     Downlink delay 13.315910 ms, Doppler shift SAT->UE 56.618779 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 12, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 13.301318ms, drift: -45.502800µs/s, variant: 0.006420µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.283115 m, pos_sat_0 = {0.000000, -1968523.700000, 6694474.800000}, pos_sat_90 = {0.000000, 6694477.560583, 1968514.311898}
+[0m[NR_MAC] Satellite velocity 7557.983016 m/s, angular velocity = 1.083132e-06 rad/ms, vel_sat_0 = {0.000000, 7251.000000, 2132.160000}, vel_sat_90 = {-0.000000, 2132.170169, -7250.997010}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 13.301318ms, drift: -45.502800µs/s, variant: 0.006420µs/s², timing_advance_ntn: 204276 samples, DL Doppler shift: 56.613351kHz, UL Doppler shift: 36.739600kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 122/0
+    UL harq: 1209/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -263.361477 s, Position = (0.000000, -1963598.387310, 6695921.877035), Velocity = (0.000000, 7252.569733, 2126.836975)
+[0m[HW]     Downlink delay 13.270413 ms, Doppler shift SAT->UE 56.603870 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 123/0
+    UL harq: 1221/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -262.361523 s, Position = (0.000000, -1956344.996853, 6698044.689556), Velocity = (0.000000, 7254.869020, 2118.980593)
+[0m[HW]     Downlink delay 13.224928 ms, Doppler shift SAT->UE 56.588740 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 12, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 13.184875ms, drift: -45.471600µs/s, variant: 0.006660µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.616692 m, pos_sat_0 = {0.000000, -1949954.500000, 6699907.500000}, pos_sat_90 = {0.000000, 6699921.593225, 1949906.076012}
+[0m[NR_MAC] Satellite velocity 7557.966084 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 7256.880000, 2112.000000}, vel_sat_90 = {-0.000000, 2112.052449, -7256.864735}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 13.184875ms, drift: -45.471600µs/s, variant: 0.006660µs/s², timing_advance_ntn: 202488 samples, DL Doppler shift: 56.574575kHz, UL Doppler shift: 36.714437kHz
+[0m[HW]     Satellite orbit: time -261.361568 s, Position = (0.000000, -1949089.309578, 6700159.645358), Velocity = (0.000000, 7257.159797, 2111.121724)
+[0m[HW]     Downlink delay 13.179455 ms, Doppler shift SAT->UE 56.573386 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 124/0
+    UL harq: 1234/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -260.361613 s, Position = (0.000000, -1941831.337776, 6702266.740859), Velocity = (0.000000, 7259.442061, 2103.260379)
+[0m[HW]     Downlink delay 13.133995 ms, Doppler shift SAT->UE 56.557806 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 126/0
+    UL harq: 1247/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -259.361659 s, Position = (0.000000, -1934571.089018, 6704365.973866), Velocity = (0.000000, 7261.715808, 2095.396569)
+[0m[HW]     Downlink delay 13.088547 ms, Doppler shift SAT->UE 56.541996 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 12, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 13.068514ms, drift: -45.439400µs/s, variant: 0.006920µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.948937 m, pos_sat_0 = {0.000000, -1931368.400000, 6705288.200000}, pos_sat_90 = {0.000000, 6705293.945622, 1931348.452345}
+[0m[NR_MAC] Satellite velocity 7557.966453 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 7262.700000, 2091.900000}, vel_sat_90 = {-0.000000, 2091.921606, -7262.693777}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 13.068514ms, drift: -45.439400µs/s, variant: 0.006920µs/s², timing_advance_ntn: 200701 samples, DL Doppler shift: 56.534168kHz, UL Doppler shift: 36.688215kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 127/0
+    UL harq: 1260/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -258.361704 s, Position = (0.000000, -1927308.570875, 6706457.342191), Velocity = (0.000000, 7263.981037, 2087.530300)
+[0m[HW]     Downlink delay 13.043112 ms, Doppler shift SAT->UE 56.525955 kHz
+[0m[HW]     Satellite orbit: time -257.361750 s, Position = (0.000000, -1920043.790920, 6708540.843652), Velocity = (0.000000, 7266.237745, 2079.661582)
+[0m[HW]     Downlink delay 12.997690 ms, Doppler shift SAT->UE 56.509678 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 128/0
+    UL harq: 1273/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -256.361795 s, Position = (0.000000, -1912776.757676, 6710616.475801), Velocity = (0.000000, 7268.485929, 2071.790423)
+[0m[HW]     Downlink delay 12.952282 ms, Doppler shift SAT->UE 56.493163 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 12, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 12.952234ms, drift: -45.405800µs/s, variant: 0.007180µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.613866 m, pos_sat_0 = {0.000000, -1912769.300000, 6710618.200000}, pos_sat_90 = {0.000000, 6710626.577918, 1912739.907289}
+[0m[NR_MAC] Satellite velocity 7557.950608 m/s, angular velocity = 1.083127e-06 rad/ms, vel_sat_0 = {0.000000, 7268.460000, 2071.740000}, vel_sat_90 = {-0.000000, 2071.771836, -7268.450926}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 12.952234ms, drift: -45.405800µs/s, variant: 0.007180µs/s², timing_advance_ntn: 198915 samples, DL Doppler shift: 56.492248kHz, UL Doppler shift: 36.661011kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 130/0
+    UL harq: 1285/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -255.360841 s, Position = (0.000000, -1905500.210831, 6712686.299576), Velocity = (0.000000, 7270.727822, 2063.908960)
+[0m[HW]     Downlink delay 12.906841 ms, Doppler shift SAT->UE 56.476390 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 131/0
+    UL harq: 1298/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -254.360886 s, Position = (0.000000, -1898228.695297, 6714746.177656), Velocity = (0.000000, 7272.958943, 2056.032946)
+[0m[HW]     Downlink delay 12.861459 ms, Doppler shift SAT->UE 56.459389 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 13, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 12.836043ms, drift: -45.371000µs/s, variant: 0.007440µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.642290 m, pos_sat_0 = {0.000000, -1894154.600000, 6715896.200000}, pos_sat_90 = {0.000000, 6715902.855156, 1894131.003385}
+[0m[NR_MAC] Satellite velocity 7557.935181 m/s, angular velocity = 1.083125e-06 rad/ms, vel_sat_0 = {0.000000, 7274.160000, 2051.580000}, vel_sat_90 = {-0.000000, 2051.605558, -7274.152792}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 12.836043ms, drift: -45.371000µs/s, variant: 0.007440µs/s², timing_advance_ntn: 197130 samples, DL Doppler shift: 56.448694kHz, UL Doppler shift: 36.632747kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 132/0
+    UL harq: 1311/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -253.360932 s, Position = (0.000000, -1890954.956797, 6716798.177805), Velocity = (0.000000, 7275.181530, 2048.154524)
+[0m[HW]     Downlink delay 12.816091 ms, Doppler shift SAT->UE 56.442141 kHz
+[0m[HW]     Satellite orbit: time -252.360977 s, Position = (0.000000, -1883678.995340, 6718842.300018), Velocity = (0.000000, 7277.395585, 2040.273695)
+[0m[HW]     Downlink delay 12.770737 ms, Doppler shift SAT->UE 56.424642 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 133/0
+    UL harq: 1324/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -251.361022 s, Position = (0.000000, -1876400.826091, 6720878.540031), Velocity = (0.000000, 7279.601103, 2032.390474)
+[0m[HW]     Downlink delay 12.725397 ms, Doppler shift SAT->UE 56.406889 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 13, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 12.719947ms, drift: -45.334800µs/s, variant: 0.007720µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.390475 m, pos_sat_0 = {0.000000, -1875525.600000, 6721122.200000}, pos_sat_90 = {0.000000, 6721127.240427, 1875507.537061}
+[0m[NR_MAC] Satellite velocity 7557.977827 m/s, angular velocity = 1.083131e-06 rad/ms, vel_sat_0 = {0.000000, 7279.860000, 2031.420000}, vel_sat_90 = {-0.000000, 2031.439565, -7279.854541}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 12.719947ms, drift: -45.334800µs/s, variant: 0.007720µs/s², timing_advance_ntn: 195347 samples, DL Doppler shift: 56.403945kHz, UL Doppler shift: 36.603707kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 135/0
+    UL harq: 1337/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -250.361067 s, Position = (0.000000, -1869120.457590, 6722906.895459), Velocity = (0.000000, 7281.798080, 2024.504871)
+[0m[HW]     Downlink delay 12.680071 ms, Doppler shift SAT->UE 56.388878 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 136/0
+    UL harq: 1349/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -249.361113 s, Position = (0.000000, -1861837.894586, 6724927.364982), Velocity = (0.000000, 7283.986516, 2016.616892)
+[0m[HW]     Downlink delay 12.634760 ms, Doppler shift SAT->UE 56.370608 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 13, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 12.603939ms, drift: -45.297400µs/s, variant: 0.008020µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.510174 m, pos_sat_0 = {0.000000, -1856881.000000, 6726296.200000}, pos_sat_90 = {0.000000, 6726305.642839, 1856846.794274}
+[0m[NR_MAC] Satellite velocity 7557.946906 m/s, angular velocity = 1.083127e-06 rad/ms, vel_sat_0 = {0.000000, 7285.440000, 2011.200000}, vel_sat_90 = {-0.000000, 2011.237049, -7285.429772}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 12.603939ms, drift: -45.297400µs/s, variant: 0.008020µs/s², timing_advance_ntn: 193565 samples, DL Doppler shift: 56.357050kHz, UL Doppler shift: 36.573276kHz
+[0m[HW]     Satellite orbit: time -248.361158 s, Position = (0.000000, -1854553.145620, 6726939.946222), Velocity = (0.000000, 7286.166408, 2008.726544)
+[0m[HW]     Downlink delay 12.589464 ms, Doppler shift SAT->UE 56.352073 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 137/0
+    UL harq: 1362/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -247.361203 s, Position = (0.000000, -1847266.224929, 6728944.635248), Velocity = (0.000000, 7288.337752, 2000.833845)
+[0m[HW]     Downlink delay 12.544183 ms, Doppler shift SAT->UE 56.333270 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 139/0
+    UL harq: 1375/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -246.361248 s, Position = (0.000000, -1839977.133471, 6730941.431799), Velocity = (0.000000, 7290.500547, 1992.938794)
+[0m[HW]     Downlink delay 12.498917 ms, Doppler shift SAT->UE 56.314197 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 13, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 12.488034ms, drift: -45.258400µs/s, variant: 0.008320µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.949776 m, pos_sat_0 = {0.000000, -1838223.400000, 6731419.500000}, pos_sat_90 = {0.000000, 6731415.589175, 1838237.721051}
+[0m[NR_MAC] Satellite velocity 7557.932125 m/s, angular velocity = 1.083124e-06 rad/ms, vel_sat_0 = {0.000000, 7290.960000, 1991.040000}, vel_sat_90 = {-0.000000, 1991.024489, -7290.964236}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 12.488034ms, drift: -45.258400µs/s, variant: 0.008320µs/s², timing_advance_ntn: 191785 samples, DL Doppler shift: 56.308248kHz, UL Doppler shift: 36.541606kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 140/0
+    UL harq: 1388/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -245.361294 s, Position = (0.000000, -1832685.884540, 6732930.332226), Velocity = (0.000000, 7292.654789, 1985.041406)
+[0m[HW]     Downlink delay 12.453666 ms, Doppler shift SAT->UE 56.294848 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 141/0
+    UL harq: 1401/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -244.361339 s, Position = (0.000000, -1825392.486692, 6734911.334200), Velocity = (0.000000, 7294.800476, 1977.141691)
+[0m[HW]     Downlink delay 12.408432 ms, Doppler shift SAT->UE 56.275221 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 14, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 12.372226ms, drift: -45.218200µs/s, variant: 0.008620µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.107872 m, pos_sat_0 = {0.000000, -1819551.500000, 6736490.800000}, pos_sat_90 = {0.000000, 6736501.651233, 1819511.325212}
+[0m[NR_MAC] Satellite velocity 7557.943858 m/s, angular velocity = 1.083126e-06 rad/ms, vel_sat_0 = {0.000000, 7296.480000, 1970.760000}, vel_sat_90 = {-0.000000, 1970.803514, -7296.468247}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 12.372226ms, drift: -45.218200µs/s, variant: 0.008620µs/s², timing_advance_ntn: 190006 samples, DL Doppler shift: 56.258264kHz, UL Doppler shift: 36.509169kHz
+[0m[HW]     Satellite orbit: time -243.361384 s, Position = (0.000000, -1818096.948481, 6736884.435399), Velocity = (0.000000, 7296.937606, 1969.239657)
+[0m[HW]     Downlink delay 12.363213 ms, Doppler shift SAT->UE 56.255313 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 142/0
+    UL harq: 1413/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -242.361429 s, Position = (0.000000, -1810799.273716, 6738849.634790), Velocity = (0.000000, 7299.066177, 1961.335309)
+[0m[HW]     Downlink delay 12.318010 ms, Doppler shift SAT->UE 56.235118 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 144/0
+    UL harq: 1426/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -241.361475 s, Position = (0.000000, -1803499.476658, 6740806.928528), Velocity = (0.000000, 7301.186186, 1953.428663)
+[0m[HW]     Downlink delay 12.272823 ms, Doppler shift SAT->UE 56.214633 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 14, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 12.256529ms, drift: -45.176400µs/s, variant: 0.008940µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.985880 m, pos_sat_0 = {0.000000, -1800865.300000, 6741510.100000}, pos_sat_90 = {0.000000, 6741517.791809, 1800836.505591}
+[0m[NR_MAC] Satellite velocity 7557.971557 m/s, angular velocity = 1.083130e-06 rad/ms, vel_sat_0 = {0.000000, 7301.940000, 1950.540000}, vel_sat_90 = {-0.000000, 1950.571188, -7301.931669}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 12.256529ms, drift: -45.176400µs/s, variant: 0.008940µs/s², timing_advance_ntn: 188229 samples, DL Doppler shift: 56.206259kHz, UL Doppler shift: 36.475421kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 145/0
+    UL harq: 1439/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -240.361520 s, Position = (0.000000, -1796197.563969, 6742756.314831), Velocity = (0.000000, 7303.297629, 1945.519725)
+[0m[HW]     Downlink delay 12.227653 ms, Doppler shift SAT->UE 56.193854 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 146/0
+    UL harq: 1452/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -239.361565 s, Position = (0.000000, -1788893.546117, 6744697.790907), Velocity = (0.000000, 7305.400504, 1937.608507)
+[0m[HW]     Downlink delay 12.182500 ms, Doppler shift SAT->UE 56.172778 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 14, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 12.140937ms, drift: -45.133000µs/s, variant: 0.009280µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.918493 m, pos_sat_0 = {0.000000, -1782166.100000, 6746477.400000}, pos_sat_90 = {0.000000, 6746474.914369, 1782175.509452}
+[0m[NR_MAC] Satellite velocity 7557.941274 m/s, angular velocity = 1.083126e-06 rad/ms, vel_sat_0 = {0.000000, 7307.280000, 1930.320000}, vel_sat_90 = {-0.000000, 1930.309808, -7307.282692}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 12.140937ms, drift: -45.133000µs/s, variant: 0.009280µs/s², timing_advance_ntn: 186453 samples, DL Doppler shift: 56.151755kHz, UL Doppler shift: 36.440051kHz
+[0m[HW]     Satellite orbit: time -238.361610 s, Position = (0.000000, -1781587.425013, 6746631.356243), Velocity = (0.000000, 7307.494812, 1929.695010)
+[0m[HW]     Downlink delay 12.137364 ms, Doppler shift SAT->UE 56.151400 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 148/0
+    UL harq: 1465/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -237.361655 s, Position = (0.000000, -1774279.216836, 6748557.006554), Velocity = (0.000000, 7309.580546, 1921.779254)
+[0m[HW]     Downlink delay 12.092245 ms, Doppler shift SAT->UE 56.129715 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 149/0
+    UL harq: 1477/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -236.361700 s, Position = (0.000000, -1766968.926354, 6750474.740587), Velocity = (0.000000, 7311.657706, 1913.861241)
+[0m[HW]     Downlink delay 12.047144 ms, Doppler shift SAT->UE 56.107721 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 14, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 12.025459ms, drift: -45.088000µs/s, variant: 0.009620µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.828436 m, pos_sat_0 = {0.000000, -1763452.600000, 6751394.000000}, pos_sat_90 = {0.000000, 6751394.874594, 1763449.251605}
+[0m[NR_MAC] Satellite velocity 7557.953696 m/s, angular velocity = 1.083127e-06 rad/ms, vel_sat_0 = {0.000000, 7312.620000, 1910.040000}, vel_sat_90 = {-0.000000, 1910.043627, -7312.619053}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 12.025459ms, drift: -45.088000µs/s, variant: 0.009620µs/s², timing_advance_ntn: 184679 samples, DL Doppler shift: 56.095779kHz, UL Doppler shift: 36.403726kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 150/0
+    UL harq: 1490/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -235.361745 s, Position = (0.000000, -1759656.563094, 6752384.555841), Velocity = (0.000000, 7313.726288, 1905.940984)
+[0m[HW]     Downlink delay 12.002061 ms, Doppler shift SAT->UE 56.085412 kHz
+[0m[HW]     Satellite orbit: time -234.361791 s, Position = (0.000000, -1752342.137540, 6754286.449582), Velocity = (0.000000, 7315.786291, 1898.018493)
+[0m[HW]     Downlink delay 11.956995 ms, Doppler shift SAT->UE 56.062784 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 151/0
+    UL harq: 1503/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -233.360835 s, Position = (0.000000, -1745018.335669, 6756182.310905), Velocity = (0.000000, 7317.839760, 1890.085846)
+[0m[HW]     Downlink delay 11.911903 ms, Doppler shift SAT->UE 56.039809 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 15, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 11.910099ms, drift: -45.041200µs/s, variant: 0.009980µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.206175 m, pos_sat_0 = {0.000000, -1744724.800000, 6756257.300000}, pos_sat_90 = {0.000000, 6756257.856402, 1744722.645392}
+[0m[NR_MAC] Satellite velocity 7557.966212 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 7317.900000, 1889.760000}, vel_sat_90 = {-0.000000, 1889.762334, -7317.899397}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 11.910099ms, drift: -45.041200µs/s, variant: 0.009980µs/s², timing_advance_ntn: 182907 samples, DL Doppler shift: 56.037690kHz, UL Doppler shift: 36.366029kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 153/0
+    UL harq: 1516/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -232.360880 s, Position = (0.000000, -1737699.802556, 6758068.348737), Velocity = (0.000000, 7319.882588, 1882.158906)
+[0m[HW]     Downlink delay 11.866875 ms, Doppler shift SAT->UE 56.016529 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 154/0
+    UL harq: 1529/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -231.360926 s, Position = (0.000000, -1730379.232906, 6759946.458392), Velocity = (0.000000, 7321.916830, 1874.229760)
+[0m[HW]     Downlink delay 11.821865 ms, Doppler shift SAT->UE 55.992917 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 15, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 11.794862ms, drift: -44.993000µs/s, variant: 0.010340µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.636564 m, pos_sat_0 = {0.000000, -1725984.000000, 6761068.600000}, pos_sat_90 = {0.000000, 6761078.780881, 1725944.118703}
+[0m[NR_MAC] Satellite velocity 7557.963857 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 7323.120000, 1869.420000}, vel_sat_90 = {-0.000000, 1869.463197, -7323.108973}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 11.794862ms, drift: -44.993000µs/s, variant: 0.010340µs/s², timing_advance_ntn: 181138 samples, DL Doppler shift: 55.977525kHz, UL Doppler shift: 36.326986kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 155/0
+    UL harq: 1541/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -230.360971 s, Position = (0.000000, -1723056.632448, 6761816.638403), Velocity = (0.000000, 7323.942482, 1866.298414)
+[0m[HW]     Downlink delay 11.776875 ms, Doppler shift SAT->UE 55.968968 kHz
+[0m[HW]     Satellite orbit: time -229.361016 s, Position = (0.000000, -1715732.010723, 6763678.886330), Velocity = (0.000000, 7325.959543, 1858.364879)
+[0m[HW]     Downlink delay 11.731903 ms, Doppler shift SAT->UE 55.944676 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 156/0
+    UL harq: 1554/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -228.361060 s, Position = (0.000000, -1708405.373462, 6765533.200711), Velocity = (0.000000, 7327.968011, 1850.429161)
+[0m[HW]     Downlink delay 11.686952 ms, Doppler shift SAT->UE 55.920038 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 15, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 11.679750ms, drift: -44.942800µs/s, variant: 0.010720µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.377274 m, pos_sat_0 = {0.000000, -1707230.200000, 6765829.200000}, pos_sat_90 = {0.000000, 6765832.292210, 1707217.945387}
+[0m[NR_MAC] Satellite velocity 7557.976349 m/s, angular velocity = 1.083131e-06 rad/ms, vel_sat_0 = {0.000000, 7328.280000, 1849.140000}, vel_sat_90 = {-0.000000, 1849.153273, -7328.276651}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 11.679750ms, drift: -44.942800µs/s, variant: 0.010720µs/s², timing_advance_ntn: 179370 samples, DL Doppler shift: 55.914924kHz, UL Doppler shift: 36.286361kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 158/0
+    UL harq: 1567/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -227.361106 s, Position = (0.000000, -1701076.735939, 6767379.577683), Velocity = (0.000000, 7329.967882, 1842.491277)
+[0m[HW]     Downlink delay 11.642020 ms, Doppler shift SAT->UE 55.895047 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 159/0
+    UL harq: 1580/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -226.361150 s, Position = (0.000000, -1693746.100070, 6769218.016765), Velocity = (0.000000, 7331.959155, 1834.551228)
+[0m[HW]     Downlink delay 11.597109 ms, Doppler shift SAT->UE 55.869700 kHz
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 15, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 11.564769ms, drift: -44.890800µs/s, variant: 0.011120µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.906617 m, pos_sat_0 = {0.000000, -1688463.400000, 6770536.500000}, pos_sat_90 = {0.000000, 6770542.473334, 1688439.447463}
+[0m[NR_MAC] Satellite velocity 7557.974045 m/s, angular velocity = 1.083130e-06 rad/ms, vel_sat_0 = {0.000000, 7333.380000, 1828.800000}, vel_sat_90 = {-0.000000, 1828.825944, -7333.373530}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 11.564769ms, drift: -44.890800µs/s, variant: 0.011120µs/s², timing_advance_ntn: 177604 samples, DL Doppler shift: 55.850084kHz, UL Doppler shift: 36.244284kHz
+[0m[HW]     Satellite orbit: time -225.361195 s, Position = (0.000000, -1686413.479227, 6771048.514601), Velocity = (0.000000, 7333.941826, 1826.609029)
+[0m[HW]     Downlink delay 11.552218 ms, Doppler shift SAT->UE 55.843991 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 160/0
+    UL harq: 1593/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -224.361240 s, Position = (0.000000, -1679078.878193, 6772871.069997), Velocity = (0.000000, 7335.915895, 1818.664685)
+[0m[HW]     Downlink delay 11.507348 ms, Doppler shift SAT->UE 55.817914 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 162/0
+    UL harq: 1605/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -223.361285 s, Position = (0.000000, -1671742.306526, 6774685.680574), Velocity = (0.000000, 7337.881359, 1810.718207)
+[0m[HW]     Downlink delay 11.462499 ms, Doppler shift SAT->UE 55.791465 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 16, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 11.449922ms, drift: -44.836800µs/s, variant: 0.011540µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.746084 m, pos_sat_0 = {0.000000, -1669683.600000, 6775193.100000}, pos_sat_90 = {0.000000, 6775198.602712, 1669661.271099}
+[0m[NR_MAC] Satellite velocity 7557.971664 m/s, angular velocity = 1.083130e-06 rad/ms, vel_sat_0 = {0.000000, 7338.420000, 1808.460000}, vel_sat_90 = {-0.000000, 1808.484185, -7338.414040}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 11.449922ms, drift: -44.836800µs/s, variant: 0.011540µs/s², timing_advance_ntn: 175840 samples, DL Doppler shift: 55.782768kHz, UL Doppler shift: 36.200600kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 163/0
+    UL harq: 1618/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -222.361329 s, Position = (0.000000, -1664403.773786, 6776492.343964), Velocity = (0.000000, 7339.838214, 1802.769604)
+[0m[HW]     Downlink delay 11.417672 ms, Doppler shift SAT->UE 55.764638 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 384.0, cumulated bad DCI 0
+    DL harq: 164/0
+    UL harq: 1631/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -221.361374 s, Position = (0.000000, -1657063.290495, 6778291.057582), Velocity = (0.000000, 7341.786459, 1794.818889)
+[0m[HW]     Downlink delay 11.372866 ms, Doppler shift SAT->UE 55.737427 kHz
+[0m[NR_RRC] [UE 0] 481:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 481 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 16, Epoch SFN: 481, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 11.335218ms, drift: -44.780800µs/s, variant: 0.011960µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.372947 m, pos_sat_0 = {0.000000, -1650890.800000, 6779796.400000}, pos_sat_90 = {0.000000, 6779798.339602, 1650882.834519}
+[0m[NR_MAC] Satellite velocity 7557.969085 m/s, angular velocity = 1.083130e-06 rad/ms, vel_sat_0 = {0.000000, 7343.400000, 1788.120000}, vel_sat_90 = {-0.000000, 1788.128628, -7343.397899}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 11.335218ms, drift: -44.780800µs/s, variant: 0.011960µs/s², timing_advance_ntn: 174078 samples, DL Doppler shift: 55.712924kHz, UL Doppler shift: 36.155275kHz
+[0m[HW]     Satellite orbit: time -220.361419 s, Position = (0.000000, -1649720.862396, 6780081.820021), Velocity = (0.000000, 7343.726092, 1786.866068)
+[0m[HW]     Downlink delay 11.328083 ms, Doppler shift SAT->UE 55.709827 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 512.0, cumulated bad DCI 0
+    DL harq: 165/0
+    UL harq: 1644/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -219.361464 s, Position = (0.000000, -1642376.499059, 6781864.628945), Velocity = (0.000000, 7345.657110, 1778.911150)
+[0m[HW]     Downlink delay 11.283321 ms, Doppler shift SAT->UE 55.681832 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 640.0, cumulated bad DCI 0
+    DL harq: 167/0
+    UL harq: 1657/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -218.361509 s, Position = (0.000000, -1635030.211011, 6783639.481803), Velocity = (0.000000, 7347.579510, 1770.954148)
+[0m[HW]     Downlink delay 11.238582 ms, Doppler shift SAT->UE 55.653436 kHz
+[0m[NR_RRC] [UE 0] 737:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 737 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 16, Epoch SFN: 737, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 11.220661ms, drift: -44.722800µs/s, variant: 0.012400µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.050697 m, pos_sat_0 = {0.000000, -1632085.000000, 6784347.700000}, pos_sat_90 = {0.000000, 6784355.613942, 1632052.102505}
+[0m[NR_MAC] Satellite velocity 7557.952158 m/s, angular velocity = 1.083127e-06 rad/ms, vel_sat_0 = {0.000000, 7348.320000, 1767.720000}, vel_sat_90 = {-0.000000, 1767.755632, -7348.311428}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 11.220661ms, drift: -44.722800µs/s, variant: 0.012400µs/s², timing_advance_ntn: 172319 samples, DL Doppler shift: 55.640556kHz, UL Doppler shift: 36.108313kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 768.0, cumulated bad DCI 0
+    DL harq: 168/0
+    UL harq: 1669/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -217.361553 s, Position = (0.000000, -1627681.999216, 6785406.378355), Velocity = (0.000000, 7349.493293, 1762.995062)
+[0m[HW]     Downlink delay 11.193867 ms, Doppler shift SAT->UE 55.624634 kHz
+[0m[HW]     Satellite orbit: time -216.361598 s, Position = (0.000000, -1620331.882820, 6787165.313996), Velocity = (0.000000, 7351.398453, 1755.033913)
+[0m[HW]     Downlink delay 11.149174 ms, Doppler shift SAT->UE 55.595418 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 896.0, cumulated bad DCI 0
+    DL harq: 169/0
+    UL harq: 1682/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[NR_RRC] [UE 0] 993:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 993 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 16, Epoch SFN: 993, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 11.106254ms, drift: -44.662800µs/s, variant: 0.012880µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.083246 m, pos_sat_0 = {0.000000, -1613267.500000, 6788847.000000}, pos_sat_90 = {0.000000, 6788845.496345, 1613273.827569}
+[0m[NR_MAC] Satellite velocity 7557.948993 m/s, angular velocity = 1.083127e-06 rad/ms, vel_sat_0 = {0.000000, 7353.180000, 1747.380000}, vel_sat_90 = {-0.000000, 1747.373146, -7353.181629}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 11.106254ms, drift: -44.662800µs/s, variant: 0.012880µs/s², timing_advance_ntn: 170561 samples, DL Doppler shift: 55.565300kHz, UL Doppler shift: 36.059475kHz
+[0m[HW]     Satellite orbit: time -215.361643 s, Position = (0.000000, -1612979.863746, 6788916.288271), Velocity = (0.000000, 7353.294990, 1747.070703)
+[0m[HW]     Downlink delay 11.104505 ms, Doppler shift SAT->UE 55.565784 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 0.0, cumulated bad DCI 0
+    DL harq: 171/0
+    UL harq: 1695/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -214.361687 s, Position = (0.000000, -1605625.951575, 6790659.298892), Velocity = (0.000000, 7355.182902, 1739.105443)
+[0m[HW]     Downlink delay 11.059861 ms, Doppler shift SAT->UE 55.535725 kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 128.0, cumulated bad DCI 0
+    DL harq: 172/0
+    UL harq: 1708/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -213.361732 s, Position = (0.000000, -1598270.156848, 6792394.343362), Velocity = (0.000000, 7357.062184, 1731.138143)
+[0m[HW]     Downlink delay 11.015240 ms, Doppler shift SAT->UE 55.505233 kHz
+[0m[NR_RRC] [UE 0] 225:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 225 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 17, Epoch SFN: 225, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 10.992002ms, drift: -44.600400µs/s, variant: 0.013360µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977899.167614 m, pos_sat_0 = {0.000000, -1594437.000000, 6793294.300000}, pos_sat_90 = {0.000000, 6793292.853869, 1594443.161408}
+[0m[NR_MAC] Satellite velocity 7557.931569 m/s, angular velocity = 1.083124e-06 rad/ms, vel_sat_0 = {0.000000, 7357.980000, 1726.980000}, vel_sat_90 = {-0.000000, 1726.973326, -7357.981566}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 10.992002ms, drift: -44.600400µs/s, variant: 0.013360µs/s², timing_advance_ntn: 168806 samples, DL Doppler shift: 55.487344kHz, UL Doppler shift: 36.008887kHz
+[0m[NR_MAC] UE 0 RNTI 38e7 stats sfn: 256.0, cumulated bad DCI 0
+    DL harq: 173/0
+    UL harq: 1721/0 avg code rate 0.1, avg bit/symbol 2.1, avg per TB: (nb RBs 5.0, nb symbols 13.0)
+[0m[HW]     Satellite orbit: time -212.361777 s, Position = (0.000000, -1590912.488195, 6794121.419647), Velocity = (0.000000, 7358.932837, 1723.168814)
+[0m[HW]     Downlink delay 10.970644 ms, Doppler shift SAT->UE 55.474304 kHz
+[0m

@@ -1,0 +1,2356 @@
+CMDLINE: "./cmake_targets/ran_build/build/nr-softmodem" "-O" "ci-scripts/conf_files/gnb.sa.band254.u0.25prb.rfsim.ntn-leo.conf" "--rfsim" "--gNBs.[0].plmn_list.[0].mcc" "208" "--gNBs.[0].plmn_list.[0].mnc" "95" "--gNBs.[0].tracking_area_code" "40960" "--gNBs.[0].amf_ip_address.[0].ipv4" "192.168.70.133" "--gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NG_AMF" "192.168.70.129" "--gNBs.[0].NETWORK_INTERFACES.GNB_IPV4_ADDRESS_FOR_NGU" "192.168.70.129" "--T_stdout" "2" 
+[CONFIG] function config_libconfig_init returned 0
+[UTIL]   running in SA mode (no --phy-test, --do-ra, --nsa option present)
+[0mT tracer: waiting for remote tracer on port 2021
+T tracer: waiting for connection on 0.0.0.0:2021
+T tracer: connected
+T tracer: got mess 1
+[OPT]    OPT disabled
+[0m[HW]     Version: Branch: develop Abrev. Hash: 31ffb21a82 Date: Fri Jul 17 12:12:19 2026 +0200
+[0m[GNB_APP] Initialized RAN Context: RC.nb_nr_inst = 1, RC.nb_nr_macrlc_inst = 1, RC.nb_nr_L1_inst = 1, RC.nb_RU = 1, RC.nb_nr_CC[0] = 1
+[0m[NR_PHY] Initializing gNB RAN context: RC.nb_nr_L1_inst = 1 
+[0m[NR_PHY] Registered with MAC interface module (0x563835f125c0)
+[0m[NR_PHY] Initializing NR L1: RC.nb_nr_L1_inst = 1
+[0m[NR_PHY] thread cores for L1_RX -1 L1_TX -1
+[0m[NR_PHY] TX_AMP = 519 (-36 dBFS)
+[0m[PHY]    No prs_config configuration found..!!
+[0m[GNB_APP] pdsch_AntennaPorts N1 1 N2 1 XP 1 pusch_AntennaPorts 1
+[0m[GNB_APP] minTXRXTIME 6
+[0m[GNB_APP] CSI-RS 0, SRS none, report type 0 (ssb_rsrp), 256 QAM may be on, delta_MCS off, maxMIMO_Layers -1, HARQ feedback enabled, num DLHARQ:32, num ULHARQ:32
+[0m[GNB_APP] No RedCap configuration found
+[0m[GNB_APP] No PTRS configuration found
+[0m[GNB_APP] sr_ProhibitTimer 0, sr_TransMax 64, sr_ProhibitTimer_v1700 512, t300 2000, t301 2000, t310 2000, n310 10, t311 3000, n311 1, t319 2000
+[0m[NR_MAC] Candidates per PDCCH aggregation level on UESS: L1: 0, L2: 2, L4: 0, L8: 0, L16: 0
+[0m[RRC]    Read in ServingCellConfigCommon (PhysCellId 0, ABSFREQSSB 497770, DLBand 254, ABSFREQPOINTA 497230, DLBW 25,RACH_TargetReceivedPower -118
+[0m[NR_MAC] Computing frequency (nrarfcn 497770 => 2488850 KHz, NR band 254
+[0m[RRC]    absoluteFrequencySSB 497770 corresponds to 2488850000 Hz
+[0m[NR_MAC] Computing frequency (nrarfcn 497230 => 2486150 KHz, NR band 254
+[0m[NR_MAC] PUSCH Target 150 RSSI thresh 0 Failure 10, PUCCH Target 200 RSSI thresh 0 Failure 10
+[0m[UTIL]   threadCreate() for MAC_STATS: creating thread with affinity ffffffff, priority 2
+[0m[NR_PHY] Copying 0 blacklisted PRB to L1 context
+[0m[NR_MAC] Computing frequency (nrarfcn 497230 => 2486150 KHz, NR band 254
+[0m[NR_MAC] Computing frequency (nrarfcn 322530 => 1612650 KHz, NR band 254
+[0m[NR_MAC] Set TX antenna number to 1, Set RX antenna number to 1 (num ssb 1: 80000000,0)
+[0m[NR_MAC] Command line parameters for OAI UE: -C 2488400000 --CO -873500000 -r 25 --numerology 0 --band 254 --ssb 60 
+[0m[PHY]    DL frequency 2488400000 Hz, UL frequency 1614900000 Hz: uldl offset -873500000 Hz
+[0m[PHY]    Initializing frame parms for mu 0, N_RB 25, Ncp 0
+[0m[PHY]    Init: N_RB_DL 25, first_carrier_offset 362, nb_prefix_samples 36,nb_prefix_samples0 40, ofdm_symbol_size 512
+[0m[NR_MAC] TDA index 0: start 0 length 13 k2 6
+[0m[GNB_APP] activate SIB19 at DU
+[0m[NR_RRC] SIB1 freq: offsetToPointA 5
+[0m[GNB_APP] F1AP: gNB idx 0 gNB_DU_id 3584, gNB_DU_name 5G-GOA-gNB, TAC 40960 MCC/MNC/length 208/95/2 cellID 12345678
+[0m[GNB_APP] ngran_DU: Configuring Cell 0 for FDD
+[0m[GNB_APP] Configured DU: cell ID 12345678, PCI 0
+[0m[GNB_APP] gNB 0: neighbour_list has 0 serving cell(s)
+[0m[GNB_APP] activate SIB2 at CU
+[0m[GNB_APP] SDAP UL/DL headers in RRC are present
+[0m[GNB_APP] gNB 0 SIB2 config: q_Hyst=0 dB, cellReselPrio=0, q_RxLevMin=-56 dBm, t_ReselectionNR=1 s
+[0m[GNB_APP] Parsed IPv4 address for NG AMF: 192.168.70.129
+[0m[UTIL]   threadCreate() for TASK_SCTP: creating thread with affinity ffffffff, priority 50
+[0m[X2AP]   X2AP is disabled.
+[0m[UTIL]   threadCreate() for TASK_NGAP: creating thread with affinity ffffffff, priority 50
+[0m[UTIL]   threadCreate() for TASK_RRC_GNB: creating thread with affinity ffffffff, priority 50
+[0m[GTPU]   Configuring GTPu
+[0m[GTPU]   SA mode 
+[0m[GTPU]   Configuring GTPu address : 192.168.70.129, port : 2152
+[0m[GTPU]   Initializing UDP for local address 192.168.70.129 with port 2152
+[0m[GTPU]   Created gtpu instance id: 81
+[0m[UTIL]   threadCreate() for GTPrx_81: creating thread with affinity ffffffff, priority 50
+[0m[NR_RRC] Entering main loop of NR_RRC message task
+[0m[NGAP]   Registered new gNB[0] and macro gNB id 3584
+[0m[NGAP]   [gNB 0] check the amf registration state
+[0m[UTIL]   threadCreate() for TASK_GNB_APP: creating thread with affinity ffffffff, priority 50
+[0m[NR_RRC] Accepting new CU-UP ID 3584 name 5G-GOA-gNB (assoc_id -1)
+[0m[1;31m[SCTP]   Connect failed: Connection refused
+[0m[93m[NGAP]   Received unsuccessful result for SCTP association (3), instance 0, cnx_id 1
+[0m[UTIL]   threadCreate() for TASK_GTPV1_U: creating thread with affinity ffffffff, priority 50
+[0m[GNB_APP] [gNB 0] Received NGAP_REGISTER_GNB_CNF: associated AMF 0
+[0m[NR_RRC] Received F1 Setup Request from gNB_DU 3584 (5G-GOA-gNB) on assoc_id -1
+[0m[NR_RRC] Accepting DU 3584 (5G-GOA-gNB) (RRC version 17.3.0)
+[0m[NR_RRC] Added cell 12345678 to DU cells array (total cells = 1)
+[0m[NR_RRC] DU 3584: Added cell 12345678
+[0m[NR_RRC] DU 3584: added SIB2 to F1 Setup Response (cell 12345678)
+[0m[NR_RRC] DU 3584 (5G-GOA-gNB): sending F1 Setup Response
+[0m[MAC]    received F1 Setup Response from CU (null)
+[0m[MAC]    CU uses RRC version 17.3.0
+[0m[MAC]    Clearing the DU's UE states before, if any.
+[0m[NR_RRC] update system information of DU 3584
+[0m[NR_RRC] cell PLMN 208.95 Cell ID 12345678 is in service
+[0m[MAC]    received gNB-DU configuration update acknowledge
+[0m[UTIL]   threadCreate() for time source iq samples: creating thread with affinity ffffffff, priority 2
+[0m[UTIL]   time manager configuration: [time source: iq_samples] [mode: standalone] [server IP: 127.0.0.1} [server port: 7374] (server IP/port not used)
+[0m[PHY]    RU clock source set as internal
+[0m[PHY]    number of L1 instances 1, number of RU 1, number of CPU cores 8
+[0m[PHY]    Initialized RU proc 0 (,synch_to_ext_device),
+[0m[PHY]    RU thread-pool core string -1,-1 (size 2)
+[0m[UTIL]   threadCreate() for Tpool0_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool1_-1: creating thread with affinity ffffffff, priority 97
+[0mE2 agent is DISABLED (for activation, define .e2_agent.{near_ric_ip_addr,sm_dir} parameters)
+[UTIL]   threadCreate() for ru_thread: creating thread with affinity ffffffff, priority 97
+[0m[PHY]    Starting RU 0 (,synch_to_ext_device) on cpu 2
+[0m[PHY]    Initializing frame parms for mu 0, N_RB 25, Ncp 0
+[0m[PHY]    Init: N_RB_DL 25, first_carrier_offset 362, nb_prefix_samples 36,nb_prefix_samples0 40, ofdm_symbol_size 512
+[0m[PHY]    fp->scs=15000
+[0m[PHY]    fp->ofdm_symbol_size=512
+[0m[PHY]    fp->nb_prefix_samples0=40
+[0m[PHY]    fp->nb_prefix_samples=36
+[0m[PHY]    fp->slots_per_subframe=1
+[0m[PHY]    fp->samples_per_subframe_wCP=7168
+[0m[PHY]    fp->samples_per_frame_wCP=71680
+[0m[PHY]    fp->samples_per_subframe=7680
+[0m[PHY]    fp->samples_per_frame=76800
+[0m[PHY]    fp->dl_CarrierFreq=2488400000
+[0m[PHY]    fp->ul_CarrierFreq=1614900000
+[0m[PHY]    fp->Nid_cell=0
+[0m[PHY]    fp->first_carrier_offset=362
+[0m[PHY]    fp->ssb_start_subcarrier=0
+[0m[PHY]    fp->Ncp=0
+[0m[PHY]    fp->N_RB_DL=25
+[0m[PHY]    fp->numerology_index=0
+[0m[PHY]    fp->ofdm_offset_divisor=8
+[0m[PHY]    fp->threequarter_fs=0
+[0m[PHY]    fp->sl_CarrierFreq=0
+[0m[PHY]    fp->N_RB_SL=0
+[0m[NR_PHY] nb_tx_streams 1, nb_rx_streams 1
+[0m[PHY]    Setting RF config for N_RB 25, NB_RX 1, NB_TX 1
+[0m[PHY]    tune_offset 0 Hz, sample_rate 7680000 Hz
+[0m[PHY]    Channel 0: setting tx_gain offset 0, tx_freq 2488400000 Hz
+[0m[PHY]    Channel 0: setting rx_gain offset 114, rx_freq 1614900000 Hz
+[0m[OCM]    Channel Model (inside of new_channel_desc_scm)=33
+
+[0m[OCM]    [CHANNEL] Getting new channel descriptor, nb_tx 1, nb_rx 1, nb_taps 1, channel_length 1
+[0mSAT_LEO_TRANS: satellite orbit height 600.000000 km
+[OCM]    Model rfsimu_channel_enB0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+[0m[OCM]    Channel Model (inside of new_channel_desc_scm)=33
+
+[0m[OCM]    [CHANNEL] Getting new channel descriptor, nb_tx 1, nb_rx 1, nb_taps 1, channel_length 1
+[0mSAT_LEO_TRANS: satellite orbit height 600.000000 km
+[OCM]    Model rfsimu_channel_ue0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+[0m[HW]     propagation delay 20.000000 ms, 153600 samples
+[0m[HW]     Running as server waiting opposite rfsimulators to connect
+[0mInitializing random number generator, seed 17938884681476766182
+[HW]     [RAU] has loaded RFSIMULATOR device.
+[0m[PHY]    RU 0 Setting N_TA_offset to 100 samples (UL Freq 1612650, N_RB 25, mu 0)
+[0m[PHY]    Signaling main thread that RU 0 is ready, sl_ahead 6
+[0m[PHY]    L1 configured without analog beamforming
+[0m[PHY]    Attaching RU 0 antenna 0 to gNB antenna 0
+[0m[UTIL]   threadCreate() for Tpool0_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool1_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool2_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool3_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool4_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool5_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool6_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool7_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for L1_rx_thread: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for L1_tx_thread: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for L1_stats: creating thread with affinity ffffffff, priority 1
+[0mTYPE <CTRL-C> TO TERMINATE
+[PHY]    got sync (ru_thread)
+[0m[PHY]    got sync (L1_stats_thread)
+[0m[PHY]    RU 0 rf device ready
+[0m[PHY]    RU 0 RF started cpu_meas_enabled 0
+[0m[HW]     No connected device, generating void samples...
+[0m[32m[PHY]    Command line parameters for OAI UE: -C 2488400000 --CO -873500000 -r 25 --numerology 0 --ssb 60 
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[NR_MAC] Frame.Slot 512.0
+
+[0m[NR_MAC] Frame.Slot 640.0
+
+[0m[NR_MAC] Frame.Slot 768.0
+
+[0m[NR_MAC] Frame.Slot 896.0
+
+[0m[NR_MAC] Frame.Slot 0.0
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+
+[0m[NR_MAC] Frame.Slot 256.0
+
+[0m[HW]     Random channel rfsimu_channel_ue0 in rfsimulator activated
+[0m[HW]     Client connects from ::ffff:127.0.0.1:18087
+[0m[32m[HW]     RFsim: Number of antennas changed from 0 to 1
+[0m[HW]     Satellite orbit: time -385.361820 s, Position = (0.000000, -2828722.671014, 6378825.633335), Velocity = (0.000000, 6909.112527, 3063.881091)
+[0m[HW]     Uplink delay 18.871207 ms, Doppler shift UE->SAT 37.212097 kHz
+[0m[HW]     Satellite velocity towards gNB: 6908.179175 m/s, acceleration towards gNB: 0.021977 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+
+[0m[HW]     Satellite orbit: time -384.361820 s, Position = (0.000000, -2821811.900544, 6381885.772086), Velocity = (0.000000, 6912.427063, 3056.395812)
+[0m[HW]     Uplink delay 18.825121 ms, Doppler shift UE->SAT 37.212062 kHz
+[0m[HW]     Satellite velocity towards gNB: 6908.173176 m/s, acceleration towards gNB: 0.026208 m/s²
+[0m[32m[NR_PHY] [RAPROC] 495.4 Initiating RA procedure with preamble 41, energy 40.2 dB (I0 0, thres 150), delay 0 start symbol 8 freq index 0
+[0m[32m[NR_MAC] 495.4 UE RA-RNTI 0041 TC-RNTI 38e7: initiating RA procedure
+[0m[NR_MAC] UE 38e7: Sync beam index 0
+[0m[NR_MAC] UE 38e7: Msg3 scheduled at 500.9 (496.1 TDA 0) start 0 RBs 8
+[0m[32m[NR_MAC] UE 38e7: 496.1 Generating RA-Msg2 DCI, RA RNTI 0x41, state 1, preamble_index(RAPID) 41, timing_offset = 0 (estimated distance 0.0 [m])
+[0m[32m[NR_MAC]  500. 9 PUSCH with TC_RNTI 0x38e7 received correctly
+[0m[MAC]    [RAPROC] Received SDU for CCCH length 6 for UE 38e7
+[0m[RLC]    Activated srb0 for UE 14567
+[0m[NR_RRC] SRS configured with 1 ports
+[0m[RLC]    Added srb 1 to UE 14567
+[0m[NR_MAC] Activating scheduling Msg4 for TC_RNTI 0x38e7 (state WAIT_Msg3)
+[0m[NR_RRC] Decoding CCCH: RNTI 38e7, payload_size 6
+[0m[32m[NR_RRC] [--] (cellID 0, UE ID 1 RNTI 38e7) Create UE context: CU UE ID 1 DU UE ID 14567 (rnti: 38e7, random ue id ae1ca1c419000000)
+[0m[NR_RRC] Adding new PCell (cell 12345678, assoc_id -1)
+[0m[RRC]    activate SRB 1 of UE 1
+[0m[32m[NR_RRC] [DL] (cellID bc614e, UE ID 1 RNTI 38e7) Send RRC Setup
+[0m[NR_MAC] UE 38e7 Generate Msg4: feedback at  506. 4, payload 201 bytes, next state nrRA_WAIT_Msg4_MsgB_ACK
+[0m[32m[NR_MAC]  506. 4 UE 38e7: Received Ack of Msg4. CBRA procedure succeeded (UE Connected)
+[0m[NR_MAC] Adding new UE context with RNTI 0x38e7
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 0 dB PCMAX 0 dBm
+UE 38e7: dlsch_rounds 1/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.10000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 2/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.10000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 0 SNR 49.0 (+34.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              0 RX              0 bytes
+
+[0m[32m[NR_RRC] [UL] (cellID bc614e, UE ID 1 RNTI 38e7) Received RRCSetupComplete (RRC_CONNECTED reached)
+[0m[NGAP]   Selected PLMN in the NG Initial UE Message: MCC=208 MNC=95
+[0m[93m[NGAP]   No AMF is associated to the gNB
+[0m[HW]     Satellite orbit: time -383.361820 s, Position = (0.000000, -2814897.819592, 6384938.423764), Velocity = (0.000000, 6915.733488, 3048.906947)
+[0m[HW]     Uplink delay 18.779036 ms, Doppler shift UE->SAT 37.211983 kHz
+[0m[HW]     Satellite velocity towards gNB: 6908.159002 m/s, acceleration towards gNB: 0.030472 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (31 meas)
+UE 38e7: dlsch_rounds 3/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.08100 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 17/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.02824 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 36.9 (+21.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -382.361820 s, Position = (0.000000, -2807980.436271, 6387983.584788), Velocity = (0.000000, 6919.031801, 3041.414505)
+[0m[HW]     Uplink delay 18.732950 ms, Doppler shift UE->SAT 37.211859 kHz
+[0m[HW]     Satellite velocity towards gNB: 6908.136590 m/s, acceleration towards gNB: 0.034767 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 4/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.07290 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 30/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00718 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 29.3 (+14.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -381.361820 s, Position = (0.000000, -2801059.758696, 6391021.251585), Velocity = (0.000000, 6922.321996, 3033.918495)
+[0m[HW]     Uplink delay 18.686864 ms, Doppler shift UE->SAT 37.211691 kHz
+[0m[HW]     Satellite velocity towards gNB: 6908.105881 m/s, acceleration towards gNB: 0.039096 m/s²
+[0m[HW]     Satellite orbit: time -380.361820 s, Position = (0.000000, -2794135.794986, 6394051.420592), Velocity = (0.000000, 6925.604070, 3026.418926)
+[0m[HW]     Uplink delay 18.640779 ms, Doppler shift UE->SAT 37.211478 kHz
+[0m[HW]     Satellite velocity towards gNB: 6908.066813 m/s, acceleration towards gNB: 0.043458 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 5/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.06561 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 43/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00182 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 24.0 (+9.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -379.361820 s, Position = (0.000000, -2787208.553264, 6397074.088254), Velocity = (0.000000, 6928.878020, 3018.915807)
+[0m[HW]     Uplink delay 18.594694 ms, Doppler shift UE->SAT 37.211219 kHz
+[0m[HW]     Satellite velocity towards gNB: 6908.019321 m/s, acceleration towards gNB: 0.047853 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 7/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.05314 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 56/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00046 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 20.2 (+5.2) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -378.361820 s, Position = (0.000000, -2780278.041656, 6400089.251025), Velocity = (0.000000, 6932.143840, 3011.409145)
+[0m[HW]     Uplink delay 18.548609 ms, Doppler shift UE->SAT 37.210914 kHz
+[0m[HW]     Satellite velocity towards gNB: 6907.963344 m/s, acceleration towards gNB: 0.052283 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 8/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.04783 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 68/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00013 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 18.5 (+3.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -377.361820 s, Position = (0.000000, -2773344.268295, 6403096.905367), Velocity = (0.000000, 6935.401528, 3003.898951)
+[0m[HW]     Uplink delay 18.502525 ms, Doppler shift UE->SAT 37.210564 kHz
+[0m[HW]     Satellite velocity towards gNB: 6907.898816 m/s, acceleration towards gNB: 0.056747 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 9/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.04305 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 81/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00003 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.5 (+2.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -376.361820 s, Position = (0.000000, -2766407.241313, 6406097.047751), Velocity = (0.000000, 6938.651079, 2996.385232)
+[0m[HW]     Uplink delay 18.456441 ms, Doppler shift UE->SAT 37.210167 kHz
+[0m[HW]     Satellite velocity towards gNB: 6907.825672 m/s, acceleration towards gNB: 0.061246 m/s²
+[0m[HW]     Satellite orbit: time -375.361820 s, Position = (0.000000, -2759466.968850, 6409089.674659), Velocity = (0.000000, 6941.892490, 2988.867998)
+[0m[HW]     Uplink delay 18.410358 ms, Doppler shift UE->SAT 37.209723 kHz
+[0m[HW]     Satellite velocity towards gNB: 6907.743847 m/s, acceleration towards gNB: 0.065780 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 11/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.03487 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 94/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00001 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -374.361820 s, Position = (0.000000, -2752523.459048, 6412074.782579), Velocity = (0.000000, 6945.125757, 2981.347258)
+[0m[HW]     Uplink delay 18.364275 ms, Doppler shift UE->SAT 37.209232 kHz
+[0m[HW]     Satellite velocity towards gNB: 6907.653274 m/s, acceleration towards gNB: 0.070351 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 12/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.03138 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 107/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -373.361820 s, Position = (0.000000, -2745576.720052, 6415052.368010), Velocity = (0.000000, 6948.350876, 2973.823020)
+[0m[HW]     Uplink delay 18.318193 ms, Doppler shift UE->SAT 37.208693 kHz
+[0m[HW]     Satellite velocity towards gNB: 6907.553884 m/s, acceleration towards gNB: 0.074957 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 13/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.02824 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 120/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.8 (+1.8) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -372.361820 s, Position = (0.000000, -2738626.760012, 6418022.427457), Velocity = (0.000000, 6951.567844, 2966.295294)
+[0m[HW]     Uplink delay 18.272112 ms, Doppler shift UE->SAT 37.208106 kHz
+[0m[HW]     Satellite velocity towards gNB: 6907.445611 m/s, acceleration towards gNB: 0.079600 m/s²
+[0m[HW]     Satellite orbit: time -371.361820 s, Position = (0.000000, -2731673.587083, 6420984.957437), Velocity = (0.000000, 6954.776656, 2958.764087)
+[0m[HW]     Uplink delay 18.226031 ms, Doppler shift UE->SAT 37.207472 kHz
+[0m[HW]     Satellite velocity towards gNB: 6907.328384 m/s, acceleration towards gNB: 0.084280 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 14/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.02542 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 132/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.8 (+2.8) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -370.361820 s, Position = (0.000000, -2724717.209420, 6423939.954474), Velocity = (0.000000, 6957.977309, 2951.229409)
+[0m[HW]     Uplink delay 18.179951 ms, Doppler shift UE->SAT 37.206788 kHz
+[0m[HW]     Satellite velocity towards gNB: 6907.202133 m/s, acceleration towards gNB: 0.088998 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 16/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.02059 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 145/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -369.361820 s, Position = (0.000000, -2717757.635186, 6426887.415101), Velocity = (0.000000, 6961.169799, 2943.691269)
+[0m[HW]     Uplink delay 18.133872 ms, Doppler shift UE->SAT 37.206056 kHz
+[0m[HW]     Satellite velocity towards gNB: 6907.066787 m/s, acceleration towards gNB: 0.093754 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 17/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.01853 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 158/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.1 (+1.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 2.3 dB
+[0m[PHY]    prach_I0 = 2.0 dB
+[0m[PHY]    prach_I0 = 1.7 dB
+[0m[PHY]    prach_I0 = 1.4 dB
+[0m[PHY]    prach_I0 = 1.2 dB
+[0m[PHY]    prach_I0 = 1.0 dB
+[0m[HW]     Satellite orbit: time -368.361820 s, Position = (0.000000, -2710794.872545, 6429827.335861), Velocity = (0.000000, 6964.354122, 2936.149675)
+[0m[HW]     Uplink delay 18.087794 ms, Doppler shift UE->SAT 37.205274 kHz
+[0m[HW]     Satellite velocity towards gNB: 6906.922275 m/s, acceleration towards gNB: 0.098549 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 18/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.01668 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 171/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.1 (+1.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -367.361820 s, Position = (0.000000, -2703828.929665, 6432759.713304), Velocity = (0.000000, 6967.530275, 2928.604637)
+[0m[HW]     Uplink delay 18.041717 ms, Doppler shift UE->SAT 37.204442 kHz
+[0m[HW]     Satellite velocity towards gNB: 6906.768524 m/s, acceleration towards gNB: 0.103383 m/s²
+[0m[HW]     Satellite orbit: time -366.361820 s, Position = (0.000000, -2696859.814719, 6435684.543990), Velocity = (0.000000, 6970.698254, 2921.056163)
+[0m[HW]     Uplink delay 17.995642 ms, Doppler shift UE->SAT 37.203560 kHz
+[0m[HW]     Satellite velocity towards gNB: 6906.605459 m/s, acceleration towards gNB: 0.108256 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 20/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.01351 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 184/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.2 (+1.2) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -365.361820 s, Position = (0.000000, -2689887.535883, 6438601.824488), Velocity = (0.000000, 6973.858055, 2913.504262)
+[0m[HW]     Uplink delay 17.949567 ms, Doppler shift UE->SAT 37.202628 kHz
+[0m[HW]     Satellite velocity towards gNB: 6906.433006 m/s, acceleration towards gNB: 0.113170 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 21/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.01216 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 196/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.2 (+2.2) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -364.361820 s, Position = (0.000000, -2682912.101337, 6441511.551375), Velocity = (0.000000, 6977.009674, 2905.948943)
+[0m[HW]     Uplink delay 17.903493 ms, Doppler shift UE->SAT 37.201644 kHz
+[0m[HW]     Satellite velocity towards gNB: 6906.251090 m/s, acceleration towards gNB: 0.118124 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 22/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.01094 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 209/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.3 (+2.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -363.361820 s, Position = (0.000000, -2675933.519263, 6444413.721238), Velocity = (0.000000, 6980.153108, 2898.390215)
+[0m[HW]     Uplink delay 17.857421 ms, Doppler shift UE->SAT 37.200609 kHz
+[0m[HW]     Satellite velocity towards gNB: 6906.059635 m/s, acceleration towards gNB: 0.123119 m/s²
+[0m[HW]     Satellite orbit: time -362.361820 s, Position = (0.000000, -2668951.797850, 6447308.330672), Velocity = (0.000000, 6983.288354, 2890.828087)
+[0m[HW]     Uplink delay 17.811350 ms, Doppler shift UE->SAT 37.199522 kHz
+[0m[HW]     Satellite velocity towards gNB: 6905.858561 m/s, acceleration towards gNB: 0.128156 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 23/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00985 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 222/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.5 (+1.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -361.361820 s, Position = (0.000000, -2661966.945287, 6450195.376281), Velocity = (0.000000, 6986.415406, 2883.262567)
+[0m[HW]     Uplink delay 17.765280 ms, Doppler shift UE->SAT 37.198383 kHz
+[0m[HW]     Satellite velocity towards gNB: 6905.647792 m/s, acceleration towards gNB: 0.133235 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 25/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00798 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 235/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.5 (+1.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -360.361820 s, Position = (0.000000, -2654978.969769, 6453074.854678), Velocity = (0.000000, 6989.534262, 2875.693664)
+[0m[HW]     Uplink delay 17.719212 ms, Doppler shift UE->SAT 37.197192 kHz
+[0m[HW]     Satellite velocity towards gNB: 6905.427247 m/s, acceleration towards gNB: 0.138357 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 26/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00718 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 248/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.6 (+1.6) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -359.361820 s, Position = (0.000000, -2647987.879495, 6455946.762485), Velocity = (0.000000, 6992.644919, 2868.121388)
+[0m[HW]     Uplink delay 17.673145 ms, Doppler shift UE->SAT 37.195947 kHz
+[0m[HW]     Satellite velocity towards gNB: 6905.196845 m/s, acceleration towards gNB: 0.143522 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 27/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00646 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 260/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.6 (+2.6) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -358.361820 s, Position = (0.000000, -2640993.682667, 6458811.096333), Velocity = (0.000000, 6995.747371, 2860.545747)
+[0m[HW]     Uplink delay 17.627080 ms, Doppler shift UE->SAT 37.194648 kHz
+[0m[HW]     Satellite velocity towards gNB: 6904.956506 m/s, acceleration towards gNB: 0.148731 m/s²
+[0m[HW]     Satellite orbit: time -357.361820 s, Position = (0.000000, -2633996.387488, 6461667.852861), Velocity = (0.000000, 6998.841617, 2852.966750)
+[0m[HW]     Uplink delay 17.581016 ms, Doppler shift UE->SAT 37.193295 kHz
+[0m[HW]     Satellite velocity towards gNB: 6904.706147 m/s, acceleration towards gNB: 0.153985 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 28/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00581 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 273/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.7 (+2.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -356.361820 s, Position = (0.000000, -2626996.002170, 6464517.028718), Velocity = (0.000000, 7001.927651, 2845.384406)
+[0m[HW]     Uplink delay 17.534955 ms, Doppler shift UE->SAT 37.191888 kHz
+[0m[HW]     Satellite velocity towards gNB: 6904.445684 m/s, acceleration towards gNB: 0.159283 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 30/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00471 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 286/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -355.361820 s, Position = (0.000000, -2619992.534924, 6467358.620561), Velocity = (0.000000, 7005.005472, 2837.798724)
+[0m[HW]     Uplink delay 17.488895 ms, Doppler shift UE->SAT 37.190426 kHz
+[0m[HW]     Satellite velocity towards gNB: 6904.175031 m/s, acceleration towards gNB: 0.164627 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 31/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00424 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 299/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -354.361820 s, Position = (0.000000, -2612985.993966, 6470192.625057), Velocity = (0.000000, 7008.075074, 2830.209713)
+[0m[HW]     Uplink delay 17.442836 ms, Doppler shift UE->SAT 37.188909 kHz
+[0m[HW]     Satellite velocity towards gNB: 6903.894104 m/s, acceleration towards gNB: 0.170018 m/s²
+[0m[HW]     Satellite orbit: time -353.361820 s, Position = (0.000000, -2605976.387517, 6473019.038880), Velocity = (0.000000, 7011.136454, 2822.617381)
+[0m[HW]     Uplink delay 17.396780 ms, Doppler shift UE->SAT 37.187336 kHz
+[0m[HW]     Satellite velocity towards gNB: 6903.602816 m/s, acceleration towards gNB: 0.175455 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 32/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00382 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 312/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.0 (+2.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -352.361820 s, Position = (0.000000, -2598963.723800, 6475837.858715), Velocity = (0.000000, 7014.189609, 2815.021738)
+[0m[HW]     Uplink delay 17.350726 ms, Doppler shift UE->SAT 37.185706 kHz
+[0m[HW]     Satellite velocity towards gNB: 6903.301077 m/s, acceleration towards gNB: 0.180940 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 34/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00309 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 324/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.0 (+2.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -351.361820 s, Position = (0.000000, -2591948.011042, 6478649.081256), Velocity = (0.000000, 7017.234535, 2807.422793)
+[0m[HW]     Uplink delay 17.304674 ms, Doppler shift UE->SAT 37.184020 kHz
+[0m[HW]     Satellite velocity towards gNB: 6902.988799 m/s, acceleration towards gNB: 0.186473 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 35/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00278 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 337/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.1 (+2.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -350.361820 s, Position = (0.000000, -2584929.257474, 6481452.703203), Velocity = (0.000000, 7020.271229, 2799.820553)
+[0m[HW]     Uplink delay 17.258624 ms, Doppler shift UE->SAT 37.182276 kHz
+[0m[HW]     Satellite velocity towards gNB: 6902.665892 m/s, acceleration towards gNB: 0.192054 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 36/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00250 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 350/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.3 (+1.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -349.361820 s, Position = (0.000000, -2577907.471330, 6484248.721268), Velocity = (0.000000, 7023.299686, 2792.215030)
+[0m[HW]     Uplink delay 17.212576 ms, Doppler shift UE->SAT 37.180474 kHz
+[0m[HW]     Satellite velocity towards gNB: 6902.332263 m/s, acceleration towards gNB: 0.197685 m/s²
+[0m[HW]     Satellite orbit: time -348.361820 s, Position = (0.000000, -2570882.660848, 6487037.132170), Velocity = (0.000000, 7026.319904, 2784.606230)
+[0m[HW]     Uplink delay 17.166530 ms, Doppler shift UE->SAT 37.178615 kHz
+[0m[HW]     Satellite velocity towards gNB: 6901.987820 m/s, acceleration towards gNB: 0.203366 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 37/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00225 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 363/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.3 (+1.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -347.361820 s, Position = (0.000000, -2563854.834269, 6489817.932638), Velocity = (0.000000, 7029.331879, 2776.994163)
+[0m[HW]     Uplink delay 17.120487 ms, Doppler shift UE->SAT 37.176696 kHz
+[0m[HW]     Satellite velocity towards gNB: 6901.632468 m/s, acceleration towards gNB: 0.209098 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 39/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00182 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 376/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.4 (+1.4) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -346.361820 s, Position = (0.000000, -2556823.999838, 6492591.119411), Velocity = (0.000000, 7032.335608, 2769.378839)
+[0m[HW]     Uplink delay 17.074446 ms, Doppler shift UE->SAT 37.174718 kHz
+[0m[HW]     Satellite velocity towards gNB: 6901.266113 m/s, acceleration towards gNB: 0.214881 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 40/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00164 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 388/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.4 (+2.4) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -345.361820 s, Position = (0.000000, -2549790.165803, 6495356.689234), Velocity = (0.000000, 7035.331086, 2761.760266)
+[0m[HW]     Uplink delay 17.028407 ms, Doppler shift UE->SAT 37.172680 kHz
+[0m[HW]     Satellite velocity towards gNB: 6900.888658 m/s, acceleration towards gNB: 0.220716 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 41/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00148 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 401/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.5 (+2.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -344.361820 s, Position = (0.000000, -2542753.340417, 6498114.638862), Velocity = (0.000000, 7038.318311, 2754.138452)
+[0m[HW]     Uplink delay 16.982372 ms, Doppler shift UE->SAT 37.170582 kHz
+[0m[HW]     Satellite velocity towards gNB: 6900.500005 m/s, acceleration towards gNB: 0.226604 m/s²
+[0m[HW]     Satellite orbit: time -343.361820 s, Position = (0.000000, -2535713.531934, 6500864.965062), Velocity = (0.000000, 7041.297278, 2746.513408)
+[0m[HW]     Uplink delay 16.936338 ms, Doppler shift UE->SAT 37.168423 kHz
+[0m[HW]     Satellite velocity towards gNB: 6900.100055 m/s, acceleration towards gNB: 0.232545 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 43/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00120 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 414/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -342.361820 s, Position = (0.000000, -2528670.748615, 6503607.664604), Velocity = (0.000000, 7044.267985, 2738.885141)
+[0m[HW]     Uplink delay 16.890308 ms, Doppler shift UE->SAT 37.166202 kHz
+[0m[HW]     Satellite velocity towards gNB: 6899.688706 m/s, acceleration towards gNB: 0.238541 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 44/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00108 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 427/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -341.361820 s, Position = (0.000000, -2521624.998720, 6506342.734273), Velocity = (0.000000, 7047.230427, 2731.253662)
+[0m[HW]     Uplink delay 16.844280 ms, Doppler shift UE->SAT 37.163919 kHz
+[0m[HW]     Satellite velocity towards gNB: 6899.265858 m/s, acceleration towards gNB: 0.244592 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 45/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00097 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 440/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.8 (+1.8) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -340.361820 s, Position = (0.000000, -2514576.290516, 6509070.170859), Velocity = (0.000000, 7050.184602, 2723.618978)
+[0m[HW]     Uplink delay 16.798255 ms, Doppler shift UE->SAT 37.161574 kHz
+[0m[HW]     Satellite velocity towards gNB: 6898.831408 m/s, acceleration towards gNB: 0.250698 m/s²
+[0m[HW]     Satellite orbit: time -339.361820 s, Position = (0.000000, -2507524.632273, 6511789.971163), Velocity = (0.000000, 7053.130506, 2715.981098)
+[0m[HW]     Uplink delay 16.752234 ms, Doppler shift UE->SAT 37.159166 kHz
+[0m[HW]     Satellite velocity towards gNB: 6898.385249 m/s, acceleration towards gNB: 0.256861 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 46/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00087 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 452/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.8 (+2.8) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -338.361820 s, Position = (0.000000, -2500470.032263, 6514502.131994), Velocity = (0.000000, 7056.068135, 2708.340033)
+[0m[HW]     Uplink delay 16.706215 ms, Doppler shift UE->SAT 37.156694 kHz
+[0m[HW]     Satellite velocity towards gNB: 6897.927278 m/s, acceleration towards gNB: 0.263081 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 48/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00071 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 465/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.2 dB
+[0m[PHY]    prach_I0 = 0.1 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -337.361820 s, Position = (0.000000, -2493412.498763, 6517206.650169), Velocity = (0.000000, 7058.997486, 2700.695790)
+[0m[HW]     Uplink delay 16.660199 ms, Doppler shift UE->SAT 37.154157 kHz
+[0m[HW]     Satellite velocity towards gNB: 6897.457385 m/s, acceleration towards gNB: 0.269359 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 49/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00064 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 478/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.1 (+1.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -336.361820 s, Position = (0.000000, -2486352.040052, 6519903.522517), Velocity = (0.000000, 7061.918556, 2693.048378)
+[0m[HW]     Uplink delay 16.614186 ms, Doppler shift UE->SAT 37.151556 kHz
+[0m[HW]     Satellite velocity towards gNB: 6896.975462 m/s, acceleration towards gNB: 0.275696 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 50/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00057 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 491/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.1 (+1.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -335.361820 s, Position = (0.000000, -2479288.664413, 6522592.745873), Velocity = (0.000000, 7064.831341, 2685.397807)
+[0m[HW]     Uplink delay 16.568177 ms, Doppler shift UE->SAT 37.148889 kHz
+[0m[HW]     Satellite velocity towards gNB: 6896.481400 m/s, acceleration towards gNB: 0.282092 m/s²
+[0m[HW]     Satellite orbit: time -334.361820 s, Position = (0.000000, -2472222.380133, 6525274.317082), Velocity = (0.000000, 7067.735837, 2677.744086)
+[0m[HW]     Uplink delay 16.522171 ms, Doppler shift UE->SAT 37.146157 kHz
+[0m[HW]     Satellite velocity towards gNB: 6895.975085 m/s, acceleration towards gNB: 0.288549 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 52/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00046 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 504/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.2 (+1.2) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -333.361820 s, Position = (0.000000, -2465153.195503, 6527948.232998), Velocity = (0.000000, 7070.632042, 2670.087224)
+[0m[HW]     Uplink delay 16.476168 ms, Doppler shift UE->SAT 37.143357 kHz
+[0m[HW]     Satellite velocity towards gNB: 6895.456404 m/s, acceleration towards gNB: 0.295067 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 53/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00042 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 516/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.2 (+2.2) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -332.361820 s, Position = (0.000000, -2458081.118814, 6530614.490485), Velocity = (0.000000, 7073.519952, 2662.427228)
+[0m[HW]     Uplink delay 16.430169 ms, Doppler shift UE->SAT 37.140490 kHz
+[0m[HW]     Satellite velocity towards gNB: 6894.925243 m/s, acceleration towards gNB: 0.301648 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 54/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00038 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 529/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.3 (+2.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -331.361820 s, Position = (0.000000, -2451006.158365, 6533273.086414), Velocity = (0.000000, 7076.399563, 2654.764110)
+[0m[HW]     Uplink delay 16.384174 ms, Doppler shift UE->SAT 37.137556 kHz
+[0m[HW]     Satellite velocity towards gNB: 6894.381484 m/s, acceleration towards gNB: 0.308291 m/s²
+[0m[HW]     Satellite orbit: time -330.361820 s, Position = (0.000000, -2443928.322455, 6535924.017666), Velocity = (0.000000, 7079.270873, 2647.097876)
+[0m[HW]     Uplink delay 16.338182 ms, Doppler shift UE->SAT 37.134553 kHz
+[0m[HW]     Satellite velocity towards gNB: 6893.825010 m/s, acceleration towards gNB: 0.314999 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 55/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00034 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 542/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.5 (+1.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -329.361820 s, Position = (0.000000, -2436847.619388, 6538567.281131), Velocity = (0.000000, 7082.133877, 2639.428538)
+[0m[HW]     Uplink delay 16.292194 ms, Doppler shift UE->SAT 37.131480 kHz
+[0m[HW]     Satellite velocity towards gNB: 6893.255702 m/s, acceleration towards gNB: 0.321771 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 57/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00027 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 555/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.5 (+1.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -328.361820 s, Position = (0.000000, -2429764.057471, 6541202.873709), Velocity = (0.000000, 7084.988573, 2631.756103)
+[0m[HW]     Uplink delay 16.246210 ms, Doppler shift UE->SAT 37.128338 kHz
+[0m[HW]     Satellite velocity towards gNB: 6892.673436 m/s, acceleration towards gNB: 0.328609 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 58/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00025 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 568/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.6 (+1.6) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -327.361820 s, Position = (0.000000, -2422677.645014, 6543830.792307), Velocity = (0.000000, 7087.834956, 2624.080580)
+[0m[HW]     Uplink delay 16.200230 ms, Doppler shift UE->SAT 37.125125 kHz
+[0m[HW]     Satellite velocity towards gNB: 6892.078091 m/s, acceleration towards gNB: 0.335513 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 59/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00022 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 580/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.6 (+2.6) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -326.361820 s, Position = (0.000000, -2415588.390330, 6546451.033843), Velocity = (0.000000, 7090.673025, 2616.401979)
+[0m[HW]     Uplink delay 16.154254 ms, Doppler shift UE->SAT 37.121841 kHz
+[0m[HW]     Satellite velocity towards gNB: 6891.469541 m/s, acceleration towards gNB: 0.342485 m/s²
+[0m[HW]     Satellite orbit: time -325.361820 s, Position = (0.000000, -2408496.301737, 6549063.595242), Velocity = (0.000000, 7093.502774, 2608.720308)
+[0m[HW]     Uplink delay 16.108281 ms, Doppler shift UE->SAT 37.118485 kHz
+[0m[HW]     Satellite velocity towards gNB: 6890.847660 m/s, acceleration towards gNB: 0.349526 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 60/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00020 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 593/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.7 (+2.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -324.361820 s, Position = (0.000000, -2401401.387555, 6551668.473438), Velocity = (0.000000, 7096.324202, 2601.035577)
+[0m[HW]     Uplink delay 16.062314 ms, Doppler shift UE->SAT 37.115056 kHz
+[0m[HW]     Satellite velocity towards gNB: 6890.212320 m/s, acceleration towards gNB: 0.356636 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 62/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00016 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 606/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -323.361820 s, Position = (0.000000, -2394303.656108, 6554265.665378), Velocity = (0.000000, 7099.137305, 2593.347794)
+[0m[HW]     Uplink delay 16.016350 ms, Doppler shift UE->SAT 37.111554 kHz
+[0m[HW]     Satellite velocity towards gNB: 6889.563389 m/s, acceleration towards gNB: 0.363816 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 63/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00015 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 619/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -322.361820 s, Position = (0.000000, -2387203.115721, 6556855.168012), Velocity = (0.000000, 7101.942079, 2585.656969)
+[0m[HW]     Uplink delay 15.970391 ms, Doppler shift UE->SAT 37.107978 kHz
+[0m[HW]     Satellite velocity towards gNB: 6888.900737 m/s, acceleration towards gNB: 0.371068 m/s²
+[0m[HW]     Satellite orbit: time -321.361820 s, Position = (0.000000, -2380099.774727, 6559436.978304), Velocity = (0.000000, 7104.738521, 2577.963110)
+[0m[HW]     Uplink delay 15.924436 ms, Doppler shift UE->SAT 37.104328 kHz
+[0m[HW]     Satellite velocity towards gNB: 6888.224230 m/s, acceleration towards gNB: 0.378393 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 64/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00013 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 632/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.0 (+2.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -320.361820 s, Position = (0.000000, -2372993.641457, 6562011.093225), Velocity = (0.000000, 7107.526629, 2570.266227)
+[0m[HW]     Uplink delay 15.878486 ms, Doppler shift UE->SAT 37.100602 kHz
+[0m[HW]     Satellite velocity towards gNB: 6887.533731 m/s, acceleration towards gNB: 0.385791 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 66/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00011 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 644/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.0 (+2.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -319.361820 s, Position = (0.000000, -2365884.724249, 6564577.509754), Velocity = (0.000000, 7110.306397, 2562.566329)
+[0m[HW]     Uplink delay 15.832540 ms, Doppler shift UE->SAT 37.096800 kHz
+[0m[HW]     Satellite velocity towards gNB: 6886.829103 m/s, acceleration towards gNB: 0.393264 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 67/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00010 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 657/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.1 (+2.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -318.361820 s, Position = (0.000000, -2358773.031443, 6567136.224881), Velocity = (0.000000, 7113.077825, 2554.863424)
+[0m[HW]     Uplink delay 15.786600 ms, Doppler shift UE->SAT 37.092920 kHz
+[0m[HW]     Satellite velocity towards gNB: 6886.110206 m/s, acceleration towards gNB: 0.400812 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 68/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00009 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 670/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.3 (+1.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 2.5 dB
+[0m[PHY]    prach_I0 = 2.1 dB
+[0m[PHY]    prach_I0 = 1.8 dB
+[0m[PHY]    prach_I0 = 1.5 dB
+[0m[PHY]    prach_I0 = 1.3 dB
+[0m[PHY]    prach_I0 = 1.1 dB
+[0m[HW]     Satellite orbit: time -317.361820 s, Position = (0.000000, -2351658.571381, 6569687.235603), Velocity = (0.000000, 7115.840907, 2547.157522)
+[0m[HW]     Uplink delay 15.740664 ms, Doppler shift UE->SAT 37.088963 kHz
+[0m[HW]     Satellite velocity towards gNB: 6885.376900 m/s, acceleration towards gNB: 0.408437 m/s²
+[0m[HW]     Satellite orbit: time -316.361820 s, Position = (0.000000, -2344541.352411, 6572230.538929), Velocity = (0.000000, 7118.595641, 2539.448632)
+[0m[HW]     Uplink delay 15.694733 ms, Doppler shift UE->SAT 37.084928 kHz
+[0m[HW]     Satellite velocity towards gNB: 6884.629039 m/s, acceleration towards gNB: 0.416140 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 69/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00008 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 683/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.3 (+1.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -315.361820 s, Position = (0.000000, -2337421.382883, 6574766.131874), Velocity = (0.000000, 7121.342024, 2531.736763)
+[0m[HW]     Uplink delay 15.648807 ms, Doppler shift UE->SAT 37.080813 kHz
+[0m[HW]     Satellite velocity towards gNB: 6883.866479 m/s, acceleration towards gNB: 0.423922 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 71/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00006 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 696/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.4 (+1.4) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -314.361820 s, Position = (0.000000, -2330298.671149, 6577294.011464), Velocity = (0.000000, 7124.080052, 2524.021923)
+[0m[HW]     Uplink delay 15.602886 ms, Doppler shift UE->SAT 37.076618 kHz
+[0m[HW]     Satellite velocity towards gNB: 6883.089072 m/s, acceleration towards gNB: 0.431784 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 72/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00006 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 708/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.4 (+2.4) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -313.361820 s, Position = (0.000000, -2323173.225565, 6579814.174733), Velocity = (0.000000, 7126.809723, 2516.304122)
+[0m[HW]     Uplink delay 15.556970 ms, Doppler shift UE->SAT 37.072343 kHz
+[0m[HW]     Satellite velocity towards gNB: 6882.296668 m/s, acceleration towards gNB: 0.439728 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 73/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00005 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 721/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.5 (+2.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -312.361820 s, Position = (0.000000, -2316045.054491, 6582326.618725), Velocity = (0.000000, 7129.531032, 2508.583369)
+[0m[HW]     Uplink delay 15.511060 ms, Doppler shift UE->SAT 37.067985 kHz
+[0m[HW]     Satellite velocity towards gNB: 6881.489114 m/s, acceleration towards gNB: 0.447754 m/s²
+[0m[HW]     Satellite orbit: time -311.361820 s, Position = (0.000000, -2308914.166289, 6584831.340491), Velocity = (0.000000, 7132.243977, 2500.859674)
+[0m[HW]     Uplink delay 15.465156 ms, Doppler shift UE->SAT 37.063545 kHz
+[0m[HW]     Satellite velocity towards gNB: 6880.666257 m/s, acceleration towards gNB: 0.455864 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 75/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00004 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 734/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -310.361820 s, Position = (0.000000, -2301780.569325, 6587328.337094), Velocity = (0.000000, 7134.948555, 2493.133044)
+[0m[HW]     Uplink delay 15.419256 ms, Doppler shift UE->SAT 37.059022 kHz
+[0m[HW]     Satellite velocity towards gNB: 6879.827940 m/s, acceleration towards gNB: 0.464059 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 76/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00004 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 747/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -309.361820 s, Position = (0.000000, -2294644.271969, 6589817.605603), Velocity = (0.000000, 7137.644762, 2485.403489)
+[0m[HW]     Uplink delay 15.373363 ms, Doppler shift UE->SAT 37.054414 kHz
+[0m[HW]     Satellite velocity towards gNB: 6878.974005 m/s, acceleration towards gNB: 0.472340 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 77/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00003 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 760/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.8 (+1.8) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -308.361820 s, Position = (0.000000, -2287505.282592, 6592299.143100), Velocity = (0.000000, 7140.332596, 2477.671019)
+[0m[HW]     Uplink delay 15.327475 ms, Doppler shift UE->SAT 37.049722 kHz
+[0m[HW]     Satellite velocity towards gNB: 6878.104289 m/s, acceleration towards gNB: 0.480708 m/s²
+[0m[HW]     Satellite orbit: time -307.361820 s, Position = (0.000000, -2280363.609570, 6594772.946672), Velocity = (0.000000, 7143.012053, 2469.935641)
+[0m[HW]     Uplink delay 15.281593 ms, Doppler shift UE->SAT 37.044943 kHz
+[0m[HW]     Satellite velocity towards gNB: 6877.218631 m/s, acceleration towards gNB: 0.489166 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 78/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00003 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 772/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.8 (+2.8) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -306.361820 s, Position = (0.000000, -2273219.261280, 6597239.013417), Velocity = (0.000000, 7145.683129, 2462.197366)
+[0m[HW]     Uplink delay 15.235717 ms, Doppler shift UE->SAT 37.040078 kHz
+[0m[HW]     Satellite velocity towards gNB: 6876.316863 m/s, acceleration towards gNB: 0.497713 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 80/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00002 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 785/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -305.361820 s, Position = (0.000000, -2266072.246105, 6599697.340442), Velocity = (0.000000, 7148.345823, 2454.456203)
+[0m[HW]     Uplink delay 15.189847 ms, Doppler shift UE->SAT 37.035124 kHz
+[0m[HW]     Satellite velocity towards gNB: 6875.398819 m/s, acceleration towards gNB: 0.506352 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 81/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00002 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 798/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.1 (+1.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -304.361820 s, Position = (0.000000, -2258922.572430, 6602147.924863), Velocity = (0.000000, 7151.000130, 2446.712160)
+[0m[HW]     Uplink delay 15.143984 ms, Doppler shift UE->SAT 37.030082 kHz
+[0m[HW]     Satellite velocity towards gNB: 6874.464326 m/s, acceleration towards gNB: 0.515084 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 82/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00002 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 811/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.1 (+1.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -303.361820 s, Position = (0.000000, -2251770.248641, 6604590.763805), Velocity = (0.000000, 7153.646048, 2438.965247)
+[0m[HW]     Uplink delay 15.098126 ms, Doppler shift UE->SAT 37.024950 kHz
+[0m[HW]     Satellite velocity towards gNB: 6873.513213 m/s, acceleration towards gNB: 0.523910 m/s²
+[0m[HW]     Satellite orbit: time -302.361820 s, Position = (0.000000, -2244615.283131, 6607025.854402), Velocity = (0.000000, 7156.283574, 2431.215472)
+[0m[HW]     Uplink delay 15.052275 ms, Doppler shift UE->SAT 37.019728 kHz
+[0m[HW]     Satellite velocity towards gNB: 6872.545302 m/s, acceleration towards gNB: 0.532831 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 84/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00002 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 824/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.2 (+1.2) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -301.361820 s, Position = (0.000000, -2237457.684293, 6609453.193797), Velocity = (0.000000, 7158.912703, 2423.462845)
+[0m[HW]     Uplink delay 15.006431 ms, Doppler shift UE->SAT 37.014414 kHz
+[0m[HW]     Satellite velocity towards gNB: 6871.560416 m/s, acceleration towards gNB: 0.541850 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 85/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00001 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 836/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.2 (+2.2) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -300.361820 s, Position = (0.000000, -2230297.460524, 6611872.779144), Velocity = (0.000000, 7161.533435, 2415.707375)
+[0m[HW]     Uplink delay 14.960593 ms, Doppler shift UE->SAT 37.009008 kHz
+[0m[HW]     Satellite velocity towards gNB: 6870.558374 m/s, acceleration towards gNB: 0.550967 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 86/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00001 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 849/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.3 (+2.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -299.361820 s, Position = (0.000000, -2223134.620224, 6614284.607602), Velocity = (0.000000, 7164.145764, 2407.949070)
+[0m[HW]     Uplink delay 14.914762 ms, Doppler shift UE->SAT 37.003508 kHz
+[0m[HW]     Satellite velocity towards gNB: 6869.538991 m/s, acceleration towards gNB: 0.560184 m/s²
+[0m[HW]     Satellite orbit: time -298.361820 s, Position = (0.000000, -2215969.171797, 6616688.676343), Velocity = (0.000000, 7166.749689, 2400.187941)
+[0m[HW]     Uplink delay 14.868938 ms, Doppler shift UE->SAT 36.997913 kHz
+[0m[HW]     Satellite velocity towards gNB: 6868.502082 m/s, acceleration towards gNB: 0.569503 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 87/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00001 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 862/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.5 (+1.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -297.361820 s, Position = (0.000000, -2208801.123649, 6619084.982546), Velocity = (0.000000, 7169.345206, 2392.423996)
+[0m[HW]     Uplink delay 14.823121 ms, Doppler shift UE->SAT 36.992223 kHz
+[0m[HW]     Satellite velocity towards gNB: 6867.447457 m/s, acceleration towards gNB: 0.578925 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 89/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00001 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 875/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.5 (+1.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -296.361820 s, Position = (0.000000, -2201630.484189, 6621473.523400), Velocity = (0.000000, 7171.932312, 2384.657245)
+[0m[HW]     Uplink delay 14.777311 ms, Doppler shift UE->SAT 36.986436 kHz
+[0m[HW]     Satellite velocity towards gNB: 6866.374924 m/s, acceleration towards gNB: 0.588451 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 90/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00001 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 888/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.6 (+1.6) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -295.361820 s, Position = (0.000000, -2194457.261830, 6623854.296103), Velocity = (0.000000, 7174.511004, 2376.887695)
+[0m[HW]     Uplink delay 14.731508 ms, Doppler shift UE->SAT 36.980552 kHz
+[0m[HW]     Satellite velocity towards gNB: 6865.284288 m/s, acceleration towards gNB: 0.598084 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 91/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00001 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 900/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.6 (+2.6) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -294.361820 s, Position = (0.000000, -2187281.464988, 6626227.297861), Velocity = (0.000000, 7177.081279, 2369.115357)
+[0m[HW]     Uplink delay 14.685713 ms, Doppler shift UE->SAT 36.974569 kHz
+[0m[HW]     Satellite velocity towards gNB: 6864.175351 m/s, acceleration towards gNB: 0.607825 m/s²
+[0m[HW]     Satellite orbit: time -293.361820 s, Position = (0.000000, -2180103.102080, 6628592.525891), Velocity = (0.000000, 7179.643134, 2361.340240)
+[0m[HW]     Uplink delay 14.639924 ms, Doppler shift UE->SAT 36.968486 kHz
+[0m[HW]     Satellite velocity towards gNB: 6863.047911 m/s, acceleration towards gNB: 0.617675 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 92/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00001 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 913/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.7 (+2.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -292.361820 s, Position = (0.000000, -2172922.181528, 6630949.977418), Velocity = (0.000000, 7182.196566, 2353.562353)
+[0m[HW]     Uplink delay 14.594144 ms, Doppler shift UE->SAT 36.962302 kHz
+[0m[HW]     Satellite velocity towards gNB: 6861.901766 m/s, acceleration towards gNB: 0.627636 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 94/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00001 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 926/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -291.361820 s, Position = (0.000000, -2165738.711757, 6633299.649676), Velocity = (0.000000, 7184.741572, 2345.781704)
+[0m[HW]     Uplink delay 14.548371 ms, Doppler shift UE->SAT 36.956016 kHz
+[0m[HW]     Satellite velocity towards gNB: 6860.736707 m/s, acceleration towards gNB: 0.637711 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 95/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 939/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -290.361820 s, Position = (0.000000, -2158552.701194, 6635641.539909), Velocity = (0.000000, 7187.278149, 2337.998303)
+[0m[HW]     Uplink delay 14.502607 ms, Doppler shift UE->SAT 36.949627 kHz
+[0m[HW]     Satellite velocity towards gNB: 6859.552525 m/s, acceleration towards gNB: 0.647900 m/s²
+[0m[HW]     Satellite orbit: time -289.361820 s, Position = (0.000000, -2151364.158270, 6637975.645369), Velocity = (0.000000, 7189.806294, 2330.212160)
+[0m[HW]     Uplink delay 14.456850 ms, Doppler shift UE->SAT 36.943134 kHz
+[0m[HW]     Satellite velocity towards gNB: 6858.349007 m/s, acceleration towards gNB: 0.658206 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 96/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 952/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.0 (+2.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -288.361820 s, Position = (0.000000, -2144173.091418, 6640301.963318), Velocity = (0.000000, 7192.326004, 2322.423283)
+[0m[HW]     Uplink delay 14.411101 ms, Doppler shift UE->SAT 36.936535 kHz
+[0m[HW]     Satellite velocity towards gNB: 6857.125934 m/s, acceleration towards gNB: 0.668630 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 98/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 964/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.0 (+2.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -287.361820 s, Position = (0.000000, -2136979.509074, 6642620.491026), Velocity = (0.000000, 7194.837277, 2314.631681)
+[0m[HW]     Uplink delay 14.365360 ms, Doppler shift UE->SAT 36.929829 kHz
+[0m[HW]     Satellite velocity towards gNB: 6855.883087 m/s, acceleration towards gNB: 0.679174 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 99/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 977/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.1 (+2.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.2 dB
+[0m[PHY]    prach_I0 = 0.1 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -286.361820 s, Position = (0.000000, -2129783.419678, 6644931.225774), Velocity = (0.000000, 7197.340108, 2306.837363)
+[0m[HW]     Uplink delay 14.319628 ms, Doppler shift UE->SAT 36.923016 kHz
+[0m[HW]     Satellite velocity towards gNB: 6854.620243 m/s, acceleration towards gNB: 0.689840 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 100/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 990/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.3 (+1.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -285.361820 s, Position = (0.000000, -2122584.831672, 6647234.164851), Velocity = (0.000000, 7199.834496, 2299.040340)
+[0m[HW]     Uplink delay 14.273905 ms, Doppler shift UE->SAT 36.916093 kHz
+[0m[HW]     Satellite velocity towards gNB: 6853.337175 m/s, acceleration towards gNB: 0.700630 m/s²
+[0m[HW]     Satellite orbit: time -284.361820 s, Position = (0.000000, -2115383.753501, 6649529.305554), Velocity = (0.000000, 7202.320437, 2291.240619)
+[0m[HW]     Uplink delay 14.228190 ms, Doppler shift UE->SAT 36.909060 kHz
+[0m[HW]     Satellite velocity towards gNB: 6852.033652 m/s, acceleration towards gNB: 0.711546 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 101/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1003/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.3 (+1.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -283.361820 s, Position = (0.000000, -2108180.193614, 6651816.645192), Velocity = (0.000000, 7204.797929, 2283.438210)
+[0m[HW]     Uplink delay 14.182483 ms, Doppler shift UE->SAT 36.901916 kHz
+[0m[HW]     Satellite velocity towards gNB: 6850.709439 m/s, acceleration towards gNB: 0.722590 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 103/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1016/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.4 (+1.4) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -282.361820 s, Position = (0.000000, -2100974.160461, 6654096.181081), Velocity = (0.000000, 7207.266968, 2275.633122)
+[0m[HW]     Uplink delay 14.136786 ms, Doppler shift UE->SAT 36.894658 kHz
+[0m[HW]     Satellite velocity towards gNB: 6849.364301 m/s, acceleration towards gNB: 0.733764 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 104/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1028/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.4 (+2.4) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -281.361820 s, Position = (0.000000, -2093765.662496, 6656367.910546), Velocity = (0.000000, 7209.727552, 2267.825365)
+[0m[HW]     Uplink delay 14.091098 ms, Doppler shift UE->SAT 36.887287 kHz
+[0m[HW]     Satellite velocity towards gNB: 6847.997994 m/s, acceleration towards gNB: 0.745069 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 105/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1041/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.5 (+2.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -280.361820 s, Position = (0.000000, -2086554.708177, 6658631.830923), Velocity = (0.000000, 7212.179677, 2260.014947)
+[0m[HW]     Uplink delay 14.045419 ms, Doppler shift UE->SAT 36.879800 kHz
+[0m[HW]     Satellite velocity towards gNB: 6846.610274 m/s, acceleration towards gNB: 0.756509 m/s²
+[0m[HW]     Satellite orbit: time -279.361820 s, Position = (0.000000, -2079341.305962, 6660887.939556), Velocity = (0.000000, 7214.623342, 2252.201877)
+[0m[HW]     Uplink delay 13.999749 ms, Doppler shift UE->SAT 36.872196 kHz
+[0m[HW]     Satellite velocity towards gNB: 6845.200891 m/s, acceleration towards gNB: 0.768086 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 107/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1054/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -278.361820 s, Position = (0.000000, -2072125.464315, 6663136.233797), Velocity = (0.000000, 7217.058542, 2244.386165)
+[0m[HW]     Uplink delay 13.954089 ms, Doppler shift UE->SAT 36.864473 kHz
+[0m[HW]     Satellite velocity towards gNB: 6843.769593 m/s, acceleration towards gNB: 0.779800 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 108/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1067/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -277.361820 s, Position = (0.000000, -2064907.191701, 6665376.711009), Velocity = (0.000000, 7219.485275, 2236.567821)
+[0m[HW]     Uplink delay 13.908438 ms, Doppler shift UE->SAT 36.856631 kHz
+[0m[HW]     Satellite velocity towards gNB: 6842.316123 m/s, acceleration towards gNB: 0.791655 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 109/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1080/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.8 (+1.8) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -276.361820 s, Position = (0.000000, -2057686.496588, 6667609.368564), Velocity = (0.000000, 7221.903539, 2228.746852)
+[0m[HW]     Uplink delay 13.862797 ms, Doppler shift UE->SAT 36.848668 kHz
+[0m[HW]     Satellite velocity towards gNB: 6840.840219 m/s, acceleration towards gNB: 0.803653 m/s²
+[0m[HW]     Satellite orbit: time -275.361820 s, Position = (0.000000, -2050463.387447, 6669834.203842), Velocity = (0.000000, 7224.313330, 2220.923269)
+[0m[HW]     Uplink delay 13.817167 ms, Doppler shift UE->SAT 36.840583 kHz
+[0m[HW]     Satellite velocity towards gNB: 6839.341617 m/s, acceleration towards gNB: 0.815797 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 110/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1092/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.8 (+2.8) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -274.361820 s, Position = (0.000000, -2043237.872753, 6672051.214233), Velocity = (0.000000, 7226.714646, 2213.097080)
+[0m[HW]     Uplink delay 13.771546 ms, Doppler shift UE->SAT 36.832374 kHz
+[0m[HW]     Satellite velocity towards gNB: 6837.820046 m/s, acceleration towards gNB: 0.828088 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 112/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1105/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -273.361820 s, Position = (0.000000, -2036009.960982, 6674260.397136), Velocity = (0.000000, 7229.107483, 2205.268295)
+[0m[HW]     Uplink delay 13.725935 ms, Doppler shift UE->SAT 36.824039 kHz
+[0m[HW]     Satellite velocity towards gNB: 6836.275234 m/s, acceleration towards gNB: 0.840529 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 113/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1118/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.1 (+1.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -272.361820 s, Position = (0.000000, -2028779.660613, 6676461.749960), Velocity = (0.000000, 7231.491840, 2197.436922)
+[0m[HW]     Uplink delay 13.680335 ms, Doppler shift UE->SAT 36.815577 kHz
+[0m[HW]     Satellite velocity towards gNB: 6834.706901 m/s, acceleration towards gNB: 0.853122 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 114/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1131/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.1 (+1.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -271.361820 s, Position = (0.000000, -2021546.980130, 6678655.270122), Velocity = (0.000000, 7233.867712, 2189.602972)
+[0m[HW]     Uplink delay 13.634746 ms, Doppler shift UE->SAT 36.806987 kHz
+[0m[HW]     Satellite velocity towards gNB: 6833.114766 m/s, acceleration towards gNB: 0.865870 m/s²
+[0m[HW]     Satellite orbit: time -270.361820 s, Position = (0.000000, -2014311.928017, 6680840.955048), Velocity = (0.000000, 7236.235099, 2181.766453)
+[0m[HW]     Uplink delay 13.589167 ms, Doppler shift UE->SAT 36.798267 kHz
+[0m[HW]     Satellite velocity towards gNB: 6831.498542 m/s, acceleration towards gNB: 0.878775 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 116/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1144/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.2 (+1.2) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -269.361820 s, Position = (0.000000, -2007074.512763, 6683018.802174), Velocity = (0.000000, 7238.593995, 2173.927374)
+[0m[HW]     Uplink delay 13.543599 ms, Doppler shift UE->SAT 36.789415 kHz
+[0m[HW]     Satellite velocity towards gNB: 6829.857935 m/s, acceleration towards gNB: 0.891841 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 117/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1156/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.2 (+2.2) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -268.361820 s, Position = (0.000000, -1999834.742858, 6685188.808946), Velocity = (0.000000, 7240.944400, 2166.085745)
+[0m[HW]     Uplink delay 13.498042 ms, Doppler shift UE->SAT 36.780430 kHz
+[0m[HW]     Satellite velocity towards gNB: 6828.192651 m/s, acceleration towards gNB: 0.905069 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 118/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1169/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.3 (+2.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -267.361820 s, Position = (0.000000, -1992592.626795, 6687350.972817), Velocity = (0.000000, 7243.286309, 2158.241575)
+[0m[HW]     Uplink delay 13.452496 ms, Doppler shift UE->SAT 36.771311 kHz
+[0m[HW]     Satellite velocity towards gNB: 6826.502388 m/s, acceleration towards gNB: 0.918463 m/s²
+[0m[HW]     Satellite orbit: time -266.361820 s, Position = (0.000000, -1985348.173071, 6689505.291252), Velocity = (0.000000, 7245.619722, 2150.394872)
+[0m[HW]     Uplink delay 13.406962 ms, Doppler shift UE->SAT 36.762055 kHz
+[0m[HW]     Satellite velocity towards gNB: 6824.786839 m/s, acceleration towards gNB: 0.932024 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 119/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1182/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.5 (+1.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 2.2 dB
+[0m[PHY]    prach_I0 = 1.9 dB
+[0m[PHY]    prach_I0 = 1.6 dB
+[0m[PHY]    prach_I0 = 1.4 dB
+[0m[PHY]    prach_I0 = 1.2 dB
+[0m[PHY]    prach_I0 = 1.0 dB
+[0m[HW]     Satellite orbit: time -265.361820 s, Position = (0.000000, -1978101.390185, 6691651.761721), Velocity = (0.000000, 7247.944633, 2142.545647)
+[0m[HW]     Uplink delay 13.361439 ms, Doppler shift UE->SAT 36.752660 kHz
+[0m[HW]     Satellite velocity towards gNB: 6823.045693 m/s, acceleration towards gNB: 0.945756 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 121/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1195/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.5 (+1.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -264.361820 s, Position = (0.000000, -1970852.286639, 6693790.381708), Velocity = (0.000000, 7250.261042, 2134.693909)
+[0m[HW]     Uplink delay 13.315928 ms, Doppler shift UE->SAT 36.743126 kHz
+[0m[HW]     Satellite velocity towards gNB: 6821.278634 m/s, acceleration towards gNB: 0.959662 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 122/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1208/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.6 (+1.6) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -263.361820 s, Position = (0.000000, -1963600.870937, 6695921.148704), Velocity = (0.000000, 7252.568944, 2126.839665)
+[0m[HW]     Uplink delay 13.270429 ms, Doppler shift UE->SAT 36.733451 kHz
+[0m[HW]     Satellite velocity towards gNB: 6819.485340 m/s, acceleration towards gNB: 0.973745 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 123/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1220/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.6 (+2.6) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -262.361820 s, Position = (0.000000, -1956347.151586, 6698044.060207), Velocity = (0.000000, 7254.868339, 2118.982927)
+[0m[HW]     Uplink delay 13.224942 ms, Doppler shift UE->SAT 36.723632 kHz
+[0m[HW]     Satellite velocity towards gNB: 6817.665485 m/s, acceleration towards gNB: 0.988007 m/s²
+[0m[HW]     Satellite orbit: time -261.361820 s, Position = (0.000000, -1949091.137097, 6700159.113729), Velocity = (0.000000, 7257.159222, 2111.123703)
+[0m[HW]     Uplink delay 13.179467 ms, Doppler shift UE->SAT 36.713668 kHz
+[0m[HW]     Satellite velocity towards gNB: 6815.818737 m/s, acceleration towards gNB: 1.002452 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 124/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1233/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.7 (+2.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -260.361820 s, Position = (0.000000, -1941832.835981, 6702266.306788), Velocity = (0.000000, 7259.441591, 2103.262002)
+[0m[HW]     Uplink delay 13.134004 ms, Doppler shift UE->SAT 36.703556 kHz
+[0m[HW]     Satellite velocity towards gNB: 6813.944757 m/s, acceleration towards gNB: 1.017082 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 126/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1246/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -259.361820 s, Position = (0.000000, -1934572.256755, 6704365.636911), Velocity = (0.000000, 7261.715443, 2095.397834)
+[0m[HW]     Uplink delay 13.088555 ms, Doppler shift UE->SAT 36.693297 kHz
+[0m[HW]     Satellite velocity towards gNB: 6812.043203 m/s, acceleration towards gNB: 1.031901 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 127/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1259/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -258.361820 s, Position = (0.000000, -1927309.407935, 6706457.101636), Velocity = (0.000000, 7263.980776, 2087.531207)
+[0m[HW]     Uplink delay 13.043118 ms, Doppler shift UE->SAT 36.682886 kHz
+[0m[HW]     Satellite velocity towards gNB: 6810.113725 m/s, acceleration towards gNB: 1.046912 m/s²
+[0m[HW]     Satellite orbit: time -257.361820 s, Position = (0.000000, -1920044.298043, 6708540.698509), Velocity = (0.000000, 7266.237587, 2079.662131)
+[0m[HW]     Uplink delay 12.997694 ms, Doppler shift UE->SAT 36.672323 kHz
+[0m[HW]     Satellite velocity towards gNB: 6808.155969 m/s, acceleration towards gNB: 1.062118 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 128/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1272/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.0 (+2.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -256.361820 s, Position = (0.000000, -1912776.935602, 6710616.425086), Velocity = (0.000000, 7268.485874, 2071.790616)
+[0m[HW]     Uplink delay 12.952283 ms, Doppler shift UE->SAT 36.661605 kHz
+[0m[HW]     Satellite velocity towards gNB: 6806.169573 m/s, acceleration towards gNB: 1.077523 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 130/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1284/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.0 (+2.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -255.361820 s, Position = (0.000000, -1905507.329138, 6712684.278931), Velocity = (0.000000, 7270.725633, 2063.916670)
+[0m[HW]     Uplink delay 12.906885 ms, Doppler shift UE->SAT 36.650731 kHz
+[0m[HW]     Satellite velocity towards gNB: 6804.154172 m/s, acceleration towards gNB: 1.093129 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 131/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1297/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.1 (+2.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -254.361820 s, Position = (0.000000, -1898235.487179, 6714744.257618), Velocity = (0.000000, 7272.956863, 2056.040302)
+[0m[HW]     Uplink delay 12.861501 ms, Doppler shift UE->SAT 36.639698 kHz
+[0m[HW]     Satellite velocity towards gNB: 6802.109392 m/s, acceleration towards gNB: 1.108941 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 132/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1310/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.3 (+1.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -253.361820 s, Position = (0.000000, -1890961.418256, 6716796.358731), Velocity = (0.000000, 7275.179560, 2048.161523)
+[0m[HW]     Uplink delay 12.816131 ms, Doppler shift UE->SAT 36.628504 kHz
+[0m[HW]     Satellite velocity towards gNB: 6800.034854 m/s, acceleration towards gNB: 1.124961 m/s²
+[0m[HW]     Satellite orbit: time -252.361820 s, Position = (0.000000, -1883685.130903, 6718840.579863), Velocity = (0.000000, 7277.393722, 2040.280341)
+[0m[HW]     Uplink delay 12.770775 ms, Doppler shift UE->SAT 36.617148 kHz
+[0m[HW]     Satellite velocity towards gNB: 6797.930172 m/s, acceleration towards gNB: 1.141194 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 133/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1323/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.3 (+1.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -251.361820 s, Position = (0.000000, -1876406.633657, 6720876.918615), Velocity = (0.000000, 7279.599347, 2032.396765)
+[0m[HW]     Uplink delay 12.725433 ms, Doppler shift UE->SAT 36.605627 kHz
+[0m[HW]     Satellite velocity towards gNB: 6795.794954 m/s, acceleration towards gNB: 1.157644 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 135/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1336/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.4 (+1.4) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -250.361820 s, Position = (0.000000, -1869125.935057, 6722905.372597), Velocity = (0.000000, 7281.796431, 2024.510804)
+[0m[HW]     Uplink delay 12.680105 ms, Doppler shift UE->SAT 36.593939 kHz
+[0m[HW]     Satellite velocity towards gNB: 6793.628801 m/s, acceleration towards gNB: 1.174313 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 136/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1348/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.4 (+2.4) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -249.361820 s, Position = (0.000000, -1861843.043643, 6724925.939431), Velocity = (0.000000, 7283.984972, 2016.622469)
+[0m[HW]     Uplink delay 12.634792 ms, Doppler shift UE->SAT 36.582082 kHz
+[0m[HW]     Satellite velocity towards gNB: 6791.431307 m/s, acceleration towards gNB: 1.191205 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 137/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1361/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.5 (+2.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -248.361820 s, Position = (0.000000, -1854557.967961, 6726938.616746), Velocity = (0.000000, 7286.164968, 2008.731767)
+[0m[HW]     Uplink delay 12.589494 ms, Doppler shift UE->SAT 36.570054 kHz
+[0m[HW]     Satellite velocity towards gNB: 6789.202060 m/s, acceleration towards gNB: 1.208325 m/s²
+[0m[HW]     Satellite orbit: time -247.361820 s, Position = (0.000000, -1847270.716557, 6728943.402181), Velocity = (0.000000, 7288.336416, 2000.838710)
+[0m[HW]     Uplink delay 12.544211 ms, Doppler shift UE->SAT 36.557851 kHz
+[0m[HW]     Satellite velocity towards gNB: 6786.940641 m/s, acceleration towards gNB: 1.225677 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 139/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1374/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -246.361820 s, Position = (0.000000, -1839981.297979, 6730940.293383), Velocity = (0.000000, 7290.499314, 1992.943304)
+[0m[HW]     Uplink delay 12.498943 ms, Doppler shift UE->SAT 36.545473 kHz
+[0m[HW]     Satellite velocity towards gNB: 6784.646621 m/s, acceleration towards gNB: 1.243264 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 140/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1387/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -245.361820 s, Position = (0.000000, -1832689.720780, 6732929.288010), Velocity = (0.000000, 7292.653658, 1985.045561)
+[0m[HW]     Uplink delay 12.453690 ms, Doppler shift UE->SAT 36.532917 kHz
+[0m[HW]     Satellite velocity towards gNB: 6782.319568 m/s, acceleration towards gNB: 1.261091 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 141/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1400/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.8 (+1.8) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -244.361820 s, Position = (0.000000, -1825395.993515, 6734910.383729), Velocity = (0.000000, 7294.799447, 1977.145489)
+[0m[HW]     Uplink delay 12.408453 ms, Doppler shift UE->SAT 36.520180 kHz
+[0m[HW]     Satellite velocity towards gNB: 6779.959038 m/s, acceleration towards gNB: 1.279162 m/s²
+[0m[HW]     Satellite orbit: time -243.361820 s, Position = (0.000000, -1818100.124739, 6736883.578215), Velocity = (0.000000, 7296.936678, 1969.243097)
+[0m[HW]     Uplink delay 12.363232 ms, Doppler shift UE->SAT 36.507259 kHz
+[0m[HW]     Satellite velocity towards gNB: 6777.564584 m/s, acceleration towards gNB: 1.297481 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 142/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1412/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.8 (+2.8) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -242.361820 s, Position = (0.000000, -1810802.123013, 6738848.869154), Velocity = (0.000000, 7299.065348, 1961.338395)
+[0m[HW]     Uplink delay 12.318027 ms, Doppler shift UE->SAT 36.494154 kHz
+[0m[HW]     Satellite velocity towards gNB: 6775.135746 m/s, acceleration towards gNB: 1.316052 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 144/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1425/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -241.361820 s, Position = (0.000000, -1803501.996898, 6740806.254239), Velocity = (0.000000, 7301.185455, 1953.431393)
+[0m[HW]     Uplink delay 12.272839 ms, Doppler shift UE->SAT 36.480860 kHz
+[0m[HW]     Satellite velocity towards gNB: 6772.672061 m/s, acceleration towards gNB: 1.334881 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 145/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1438/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.1 (+1.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -240.361820 s, Position = (0.000000, -1796199.754958, 6742755.731175), Velocity = (0.000000, 7303.296997, 1945.522098)
+[0m[HW]     Uplink delay 12.227667 ms, Doppler shift UE->SAT 36.467375 kHz
+[0m[HW]     Satellite velocity towards gNB: 6770.173055 m/s, acceleration towards gNB: 1.353971 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 146/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1451/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.1 (+1.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -239.361820 s, Position = (0.000000, -1788895.405760, 6744697.297674), Velocity = (0.000000, 7305.399970, 1937.610521)
+[0m[HW]     Uplink delay 12.182512 ms, Doppler shift UE->SAT 36.453697 kHz
+[0m[HW]     Satellite velocity towards gNB: 6767.638246 m/s, acceleration towards gNB: 1.373327 m/s²
+[0m[HW]     Satellite orbit: time -238.361820 s, Position = (0.000000, -1781588.957874, 6746630.951459), Velocity = (0.000000, 7307.494373, 1929.696671)
+[0m[HW]     Uplink delay 12.137373 ms, Doppler shift UE->SAT 36.439823 kHz
+[0m[HW]     Satellite velocity towards gNB: 6765.067145 m/s, acceleration towards gNB: 1.392955 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 148/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1464/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.2 (+1.2) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -237.361820 s, Position = (0.000000, -1774280.419871, 6748556.690261), Velocity = (0.000000, 7309.580203, 1921.780557)
+[0m[HW]     Uplink delay 12.092253 ms, Doppler shift UE->SAT 36.425751 kHz
+[0m[HW]     Satellite velocity towards gNB: 6762.459252 m/s, acceleration towards gNB: 1.412858 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 149/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1476/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.2 (+2.2) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -236.361820 s, Position = (0.000000, -1766969.800326, 6750474.511820), Velocity = (0.000000, 7311.657458, 1913.862188)
+[0m[HW]     Uplink delay 12.047149 ms, Doppler shift UE->SAT 36.411477 kHz
+[0m[HW]     Satellite velocity towards gNB: 6759.814059 m/s, acceleration towards gNB: 1.433042 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 150/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1489/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.3 (+2.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.2 dB
+[0m[PHY]    prach_I0 = 0.1 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -235.361820 s, Position = (0.000000, -1759657.107815, 6752384.413888), Velocity = (0.000000, 7313.726135, 1905.941574)
+[0m[HW]     Uplink delay 12.002064 ms, Doppler shift UE->SAT 36.396999 kHz
+[0m[HW]     Satellite velocity towards gNB: 6757.131051 m/s, acceleration towards gNB: 1.453512 m/s²
+[0m[HW]     Satellite orbit: time -234.361820 s, Position = (0.000000, -1752342.350917, 6754286.394223), Velocity = (0.000000, 7315.786231, 1898.018724)
+[0m[HW]     Uplink delay 11.956997 ms, Doppler shift UE->SAT 36.382314 kHz
+[0m[HW]     Satellite velocity towards gNB: 6754.409702 m/s, acceleration towards gNB: 1.474273 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 151/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1502/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.5 (+1.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -233.361820 s, Position = (0.000000, -1745025.538213, 6756180.450594), Velocity = (0.000000, 7317.837745, 1890.093647)
+[0m[HW]     Uplink delay 11.911947 ms, Doppler shift UE->SAT 36.367419 kHz
+[0m[HW]     Satellite velocity towards gNB: 6751.649476 m/s, acceleration towards gNB: 1.495330 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 153/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1515/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.5 (+1.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -232.361820 s, Position = (0.000000, -1737706.678289, 6758066.580778), Velocity = (0.000000, 7319.880674, 1882.166353)
+[0m[HW]     Uplink delay 11.866917 ms, Doppler shift UE->SAT 36.352312 kHz
+[0m[HW]     Satellite velocity towards gNB: 6748.849829 m/s, acceleration towards gNB: 1.516689 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 154/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1528/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.6 (+1.6) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -231.361820 s, Position = (0.000000, -1730385.779729, 6759944.782564), Velocity = (0.000000, 7321.915015, 1874.236851)
+[0m[HW]     Uplink delay 11.821905 ms, Doppler shift UE->SAT 36.336988 kHz
+[0m[HW]     Satellite velocity towards gNB: 6746.010207 m/s, acceleration towards gNB: 1.538355 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 155/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1540/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.6 (+2.6) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -230.361820 s, Position = (0.000000, -1723062.851122, 6761815.053747), Velocity = (0.000000, 7323.940766, 1866.305150)
+[0m[HW]     Uplink delay 11.776913 ms, Doppler shift UE->SAT 36.321446 kHz
+[0m[HW]     Satellite velocity towards gNB: 6743.130045 m/s, acceleration towards gNB: 1.560334 m/s²
+[0m[HW]     Satellite orbit: time -229.361820 s, Position = (0.000000, -1715737.901061, 6763677.392134), Velocity = (0.000000, 7325.957925, 1858.371259)
+[0m[HW]     Uplink delay 11.731940 ms, Doppler shift UE->SAT 36.305682 kHz
+[0m[HW]     Satellite velocity towards gNB: 6740.208768 m/s, acceleration towards gNB: 1.582631 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 156/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1553/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.7 (+2.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -228.361820 s, Position = (0.000000, -1708410.938137, 6765531.795539), Velocity = (0.000000, 7327.966489, 1850.435189)
+[0m[HW]     Uplink delay 11.686986 ms, Doppler shift UE->SAT 36.289692 kHz
+[0m[HW]     Satellite velocity towards gNB: 6737.245792 m/s, acceleration towards gNB: 1.605253 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 158/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1566/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -227.361820 s, Position = (0.000000, -1701081.970948, 6767378.261788), Velocity = (0.000000, 7329.966457, 1842.496947)
+[0m[HW]     Uplink delay 11.642052 ms, Doppler shift UE->SAT 36.273474 kHz
+[0m[HW]     Satellite velocity towards gNB: 6734.240522 m/s, acceleration towards gNB: 1.628205 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 159/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1579/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.9 (+1.9) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -226.361820 s, Position = (0.000000, -1693751.008091, 6769216.788713), Velocity = (0.000000, 7331.957825, 1834.556544)
+[0m[HW]     Uplink delay 11.597139 ms, Doppler shift UE->SAT 36.257025 kHz
+[0m[HW]     Satellite velocity towards gNB: 6731.192350 m/s, acceleration towards gNB: 1.651494 m/s²
+[0m[HW]     Satellite orbit: time -225.361820 s, Position = (0.000000, -1686418.058166, 6771047.374158), Velocity = (0.000000, 7333.940591, 1826.613988)
+[0m[HW]     Uplink delay 11.552246 ms, Doppler shift UE->SAT 36.240340 kHz
+[0m[HW]     Satellite velocity towards gNB: 6728.100660 m/s, acceleration towards gNB: 1.675125 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 160/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1592/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.0 (+2.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[HW]     Satellite orbit: time -224.361820 s, Position = (0.000000, -1679083.129776, 6772870.015976), Velocity = (0.000000, 7335.914753, 1818.669290)
+[0m[HW]     Uplink delay 11.507374 ms, Doppler shift UE->SAT 36.223418 kHz
+[0m[HW]     Satellite velocity towards gNB: 6724.964823 m/s, acceleration towards gNB: 1.699105 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 162/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1604/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.0 (+2.0) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -223.361820 s, Position = (0.000000, -1671746.231528, 6774684.712027), Velocity = (0.000000, 7337.880309, 1810.722458)
+[0m[HW]     Uplink delay 11.462523 ms, Doppler shift UE->SAT 36.206253 kHz
+[0m[HW]     Satellite velocity towards gNB: 6721.784199 m/s, acceleration towards gNB: 1.723441 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 163/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1617/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.1 (+2.1) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -222.361820 s, Position = (0.000000, -1664407.372027, 6776491.460184), Velocity = (0.000000, 7339.837257, 1802.773502)
+[0m[HW]     Uplink delay 11.417694 ms, Doppler shift UE->SAT 36.188843 kHz
+[0m[HW]     Satellite velocity towards gNB: 6718.558136 m/s, acceleration towards gNB: 1.748139 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 164/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1630/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.3 (+1.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -221.361820 s, Position = (0.000000, -1657066.559884, 6778290.258326), Velocity = (0.000000, 7341.785593, 1794.822431)
+[0m[HW]     Uplink delay 11.372886 ms, Doppler shift UE->SAT 36.171184 kHz
+[0m[HW]     Satellite velocity towards gNB: 6715.285970 m/s, acceleration towards gNB: 1.773205 m/s²
+[0m[HW]     Satellite orbit: time -220.361820 s, Position = (0.000000, -1649723.803711, 6780081.104343), Velocity = (0.000000, 7343.725317, 1786.869254)
+[0m[HW]     Uplink delay 11.328100 ms, Doppler shift UE->SAT 36.153273 kHz
+[0m[HW]     Satellite velocity towards gNB: 6711.967025 m/s, acceleration towards gNB: 1.798648 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 165/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1643/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.3 (+1.3) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -219.361820 s, Position = (0.000000, -1642379.112123, 6781863.996134), Velocity = (0.000000, 7345.656424, 1778.913980)
+[0m[HW]     Uplink delay 11.283337 ms, Doppler shift UE->SAT 36.135105 kHz
+[0m[HW]     Satellite velocity towards gNB: 6708.600612 m/s, acceleration towards gNB: 1.824473 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 167/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1656/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.4 (+1.4) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -218.361820 s, Position = (0.000000, -1635032.493735, 6783638.931608), Velocity = (0.000000, 7347.578915, 1770.956620)
+[0m[HW]     Uplink delay 11.238596 ms, Doppler shift UE->SAT 36.116677 kHz
+[0m[HW]     Satellite velocity towards gNB: 6705.186031 m/s, acceleration towards gNB: 1.850689 m/s²
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 168/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1668/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.4 (+2.4) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -217.361820 s, Position = (0.000000, -1627683.957167, 6785405.908682), Velocity = (0.000000, 7349.492785, 1762.997182)
+[0m[HW]     Uplink delay 11.193879 ms, Doppler shift UE->SAT 36.097985 kHz
+[0m[HW]     Satellite velocity towards gNB: 6701.722565 m/s, acceleration towards gNB: 1.877302 m/s²
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 169/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1681/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 17.5 (+2.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -216.361820 s, Position = (0.000000, -1620333.511040, 6787164.925284), Velocity = (0.000000, 7351.398032, 1755.035676)
+[0m[HW]     Uplink delay 11.149184 ms, Doppler shift UE->SAT 36.079025 kHz
+[0m[HW]     Satellite velocity towards gNB: 6698.209489 m/s, acceleration towards gNB: 1.904320 m/s²
+[0m[HW]     Satellite orbit: time -215.361820 s, Position = (0.000000, -1612981.163977, 6788915.979349), Velocity = (0.000000, 7353.294656, 1747.072111)
+[0m[HW]     Uplink delay 11.104513 ms, Doppler shift UE->SAT 36.059793 kHz
+[0m[HW]     Satellite velocity towards gNB: 6694.646060 m/s, acceleration towards gNB: 1.931750 m/s²
+[0m[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 171/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1694/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 2.3 dB
+[0m[PHY]    prach_I0 = 2.0 dB
+[0m[PHY]    prach_I0 = 1.7 dB
+[0m[PHY]    prach_I0 = 1.4 dB
+[0m[PHY]    prach_I0 = 1.2 dB
+[0m[PHY]    prach_I0 = 1.0 dB
+[0m[HW]     Satellite orbit: time -214.361820 s, Position = (0.000000, -1605626.924604, 6790659.068823), Velocity = (0.000000, 7355.182652, 1739.106496)
+[0m[HW]     Uplink delay 11.059866 ms, Doppler shift UE->SAT 36.040286 kHz
+[0m[HW]     Satellite velocity towards gNB: 6691.031522 m/s, acceleration towards gNB: 1.959602 m/s²
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 172/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1707/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.7 (+1.7) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -213.361820 s, Position = (0.000000, -1598270.801549, 6792394.191661), Velocity = (0.000000, 7357.062020, 1731.138841)
+[0m[HW]     Uplink delay 11.015244 ms, Doppler shift UE->SAT 36.020498 kHz
+[0m[HW]     Satellite velocity towards gNB: 6687.365108 m/s, acceleration towards gNB: 1.987882 m/s²
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (32 meas)
+UE 38e7: dlsch_rounds 173/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1720/0/0/0, ulsch_errors 0, ulsch_DTX 0, BLER 0.00000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 16.8 (+1.8) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -212.361820 s, Position = (0.000000, -1590912.803441, 6794121.345829), Velocity = (0.000000, 7358.932757, 1723.169156)
+[0m[HW]     Uplink delay 10.970646 ms, Doppler shift UE->SAT 36.000425 kHz
+[0m[HW]     Satellite velocity towards gNB: 6683.646031 m/s, acceleration towards gNB: 2.016598 m/s²
+[0m[HW]     Satellite orbit: time -211.361820 s, Position = (0.000000, -1583552.938913, 6795840.529299), Velocity = (0.000000, 7360.794860, 1715.197448)
+[0m[HW]     Uplink delay 10.926073 ms, Doppler shift UE->SAT 35.980064 kHz
+[0m[HW]     Satellite velocity towards gNB: 6679.873494 m/s, acceleration towards gNB: 2.045760 m/s²
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 in-sync PH 45 dB PCMAX 20 dBm, average RSRP -43 (23 meas)
+UE 38e7: dlsch_rounds 174/0/0/0, dlsch_errors 0, pucch0_DTX 0 (SNR 20.0+0.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1730/2/2/1, ulsch_errors 1, ulsch_DTX 6, BLER 0.10000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 44.5 (+29.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[93m[NR_MAC]  406. 5 UE 38e7: Detected UL Failure on PUSCH after 10 PUSCH DTX, stopping scheduling
+[0m[HW]     Satellite orbit: time -210.361820 s, Position = (0.000000, -1576191.216600, 6797551.740054), Velocity = (0.000000, 7362.648328, 1707.223728)
+[0m[HW]     Uplink delay 10.881526 ms, Doppler shift UE->SAT 35.959410 kHz
+[0m[HW]     Satellite velocity towards gNB: 6676.046683 m/s, acceleration towards gNB: 2.075376 m/s²
+[0m[NR_MAC] Frame.Slot 512.0
+UE RNTI 38e7 CU-UE-ID 1 out-of-sync PH 45 dB PCMAX 20 dBm
+UE 38e7: dlsch_rounds 175/1/1/0, dlsch_errors 0, pucch0_DTX 3 (SNR 19.0-1.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1731/3/2/2, ulsch_errors 2, ulsch_DTX 10, BLER 0.19000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 45.5 (+30.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -209.361820 s, Position = (0.000000, -1568827.645137, 6799254.976088), Velocity = (0.000000, 7364.493158, 1699.248006)
+[0m[HW]     Uplink delay 10.837005 ms, Doppler shift UE->SAT 35.938458 kHz
+[0m[HW]     Satellite velocity towards gNB: 6672.164768 m/s, acceleration towards gNB: 2.105454 m/s²
+[0m[NR_MAC] Frame.Slot 640.0
+UE RNTI 38e7 CU-UE-ID 1 out-of-sync PH 45 dB PCMAX 20 dBm
+UE 38e7: dlsch_rounds 175/1/1/0, dlsch_errors 0, pucch0_DTX 3 (SNR 19.0-1.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1731/3/2/2, ulsch_errors 2, ulsch_DTX 10, BLER 0.19000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 45.5 (+30.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[HW]     Satellite orbit: time -208.361820 s, Position = (0.000000, -1561462.233164, 6800950.235401), Velocity = (0.000000, 7366.329348, 1691.270290)
+[0m[HW]     Uplink delay 10.792509 ms, Doppler shift UE->SAT 35.917204 kHz
+[0m[HW]     Satellite velocity towards gNB: 6668.226903 m/s, acceleration towards gNB: 2.136004 m/s²
+[0m[93m[HW]     Lost socket
+[0m[NR_MAC] Frame.Slot 768.0
+UE RNTI 38e7 CU-UE-ID 1 out-of-sync PH 45 dB PCMAX 20 dBm
+UE 38e7: dlsch_rounds 175/1/1/0, dlsch_errors 0, pucch0_DTX 3 (SNR 19.0-1.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1731/3/2/2, ulsch_errors 2, ulsch_DTX 10, BLER 0.19000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 45.5 (+30.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[NR_MAC] Frame.Slot 896.0
+UE RNTI 38e7 CU-UE-ID 1 out-of-sync PH 45 dB PCMAX 20 dBm
+UE 38e7: dlsch_rounds 175/1/1/0, dlsch_errors 0, pucch0_DTX 3 (SNR 19.0-1.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1731/3/2/2, ulsch_errors 2, ulsch_DTX 10, BLER 0.19000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 45.5 (+30.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0mT tracer: got mess 1
+T tracer: waiting for connection on 0.0.0.0:2021
+[NR_MAC] Frame.Slot 0.0
+UE RNTI 38e7 CU-UE-ID 1 out-of-sync PH 45 dB PCMAX 20 dBm
+UE 38e7: dlsch_rounds 175/1/1/0, dlsch_errors 0, pucch0_DTX 3 (SNR 19.0-1.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1731/3/2/2, ulsch_errors 2, ulsch_DTX 10, BLER 0.19000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 45.5 (+30.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[PHY]    prach_I0 = 0.0 dB
+[0m[NR_MAC] Frame.Slot 128.0
+UE RNTI 38e7 CU-UE-ID 1 out-of-sync PH 45 dB PCMAX 20 dBm
+UE 38e7: dlsch_rounds 175/1/1/0, dlsch_errors 0, pucch0_DTX 3 (SNR 19.0-1.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1731/3/2/2, ulsch_errors 2, ulsch_DTX 10, BLER 0.19000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 45.5 (+30.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[NR_MAC] Frame.Slot 256.0
+UE RNTI 38e7 CU-UE-ID 1 out-of-sync PH 45 dB PCMAX 20 dBm
+UE 38e7: dlsch_rounds 175/1/1/0, dlsch_errors 0, pucch0_DTX 3 (SNR 19.0-1.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1731/3/2/2, ulsch_errors 2, ulsch_DTX 10, BLER 0.19000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 45.5 (+30.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m[NR_MAC] Frame.Slot 384.0
+UE RNTI 38e7 CU-UE-ID 1 out-of-sync PH 45 dB PCMAX 20 dBm
+UE 38e7: dlsch_rounds 175/1/1/0, dlsch_errors 0, pucch0_DTX 3 (SNR 19.0-1.0 dB), BLER 0.00000 MCS (0) 0 CCE fail 0, goodput 0.00 Mbps
+UE 38e7: ulsch_rounds 1731/3/2/2, ulsch_errors 2, ulsch_DTX 10, BLER 0.19000 MCS (0) 0 (Qm 2 deltaMCS 0 dB) NPRB 5 SNR 45.5 (+30.5) dB CCE fail 0, goodput 0.00 Mbps
+UE 38e7: LCID 1: TX              3 RX             49 bytes
+
+[0m
