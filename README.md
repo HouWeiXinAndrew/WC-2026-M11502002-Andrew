@@ -64,10 +64,19 @@ In Lab 1, you observed UE registration with the 5GC and the establishment of dat
     - - delivery: [侯偉信 Assignment Lab5](https://hackmd.io/@andrewbartholomeo/S1JlasmJQe).
     -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLScz-Kt_9ArkXOl8sG99549xqGK7W7vAqoY4lbbc3ph03zvFaw/viewform?usp=publish-editor) (DL: 23:59, Oct.7)
  
-  - **LAB6 : NTN Initial Access and RRC Connection Setup**
+- **LAB6 : NTN Initial Access and RRC Connection Setup**
     -  Assignment Information: [Lab6](https://github.com/zongyi0311/WC-course-2026/tree/main/Lab6)
     -  **Deadline : 12:00, Oct. 5**
     - Goal:
 In this lab, you will use the OAI RFsimulator to create a transparent LEO satellite channel and observe how a UE performs synchronization, reads system information, completes Random Access, and establishes an RRC connection in an NTN environment with long propagation delay and Doppler shift.
     - - delivery: [侯偉信 Assignment Lab6](https://hackmd.io/@andrewbartholomeo/rkQOwJakmx).
+    -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLScz-Kt_9ArkXOl8sG99549xqGK7W7vAqoY4lbbc3ph03zvFaw/viewform?usp=publish-editor) (DL: 23:59, Oct.7)
+
+- **LAB7 : O-RAN Near-RT RIC and xApp**
+    -  Assignment Information: [Lab7](https://github.com/zongyi0311/WC-course-2026/blob/main/Lab7/Lab7.md)
+    -  **Deadline : 12:00, Oct. 5**
+    - Goal:
+In the earlier 5G labs you connected a UE, a gNB, and the 5G Core. This lab adds
+the O-RAN control plane and then uses it to observe live radio measurements.
+    - - delivery: [侯偉信 Assignment Lab7](https://hackmd.io/@andrewbartholomeo/HypGGXLg7g).
     -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLScz-Kt_9ArkXOl8sG99549xqGK7W7vAqoY4lbbc3ph03zvFaw/viewform?usp=publish-editor) (DL: 23:59, Oct.7)
